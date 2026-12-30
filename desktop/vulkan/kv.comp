@@ -1,0 +1,225 @@
+#version 450
+#extension GL_KHR_shader_subgroup_arithmetic : require
+
+// Nano Direct KV. Request one 64-lane subgroup for this 64-thread workgroup.
+// XSTORE dispatch 4. XREAD dispatch 16*max(1,s), where s=0 is direct output.
+// For 1<=s<=32 dispatch XREDUCE 16 with the same s and b5 remapped to b0.
+// Partial layout [16][32][260] = {log2 peak, denominator, 0, 0, numerator[256]}.
+// A storage-write to storage-read dependency is required between dispatches.
+layout(local_size_x=64,local_size_y=1,local_size_z=1) in;
+layout(push_constant) uniform Params { uint n; uint m; uint p; uint s; } pc;
+layout(set=0,binding=0,std430) readonly buffer QueryKeyValue { float v[]; } qkv;
+#ifndef XREDUCE
+#ifdef XSTORE
+layout(set=0,binding=1,std430) writeonly buffer PackedCache { uint v[]; } kv;
+layout(set=0,binding=2,std430) writeonly buffer RowScales { float v[]; } scales;
+#elif defined(XREAD)
+layout(set=0,binding=1,std430) readonly buffer PackedCache { uint v[]; } kv;
+layout(set=0,binding=2,std430) readonly buffer RowScales { float v[]; } scales;
+#else
+#error Select XSTORE or XREAD
+#endif
+layout(set=0,binding=3,std430) readonly buffer PageTable { uint v[]; } pages;
+layout(set=0,binding=4,std430) readonly buffer Selection { uint v[]; } ids;
+#endif
+layout(set=0,binding=5,std430) writeonly buffer OutputVectors { float v[]; } result;
+
+// Entries are aligned byte offsets with an FP8 flag in bit zero.
+// All KV buffer indexing below is in uint32 words. Scales use logical positions.
+uint rowBase(uint page, uint pos) {
+    return (page >> 2u) + (pos & 63u) * (((page & 1u) != 0u) ? 128u : 80u);
+}
+
+// Nearest-even E4M3FN rounding for finite inputs. The minimum spacing is 2^-9.
+// Construct power-of-two spacings from FP32 exponents to avoid log2 and division.
+vec4 roundE4M3(vec4 x) {
+    x = clamp(x, -448.0, 448.0);
+    uvec4 e = max(floatBitsToUint(abs(x)) & 0x7f800000u, uvec4(0x3c800000u));
+    uvec4 unit = e - 0x01800000u;
+    return roundEven(x * uintBitsToFloat(0x7f000000u - unit)) * uintBitsToFloat(unit);
+}
+
+#ifdef XSTORE
+shared uint encoded[64];
+
+uint packE4M3(float x) {
+    float a = min(abs(x), 448.0);
+    uint bits = floatBitsToUint(a);
+    uint signBit = (floatBitsToUint(x) >> 24u) & 128u;
+    uint rne = bits + 0x0007ffffu + ((bits >> 20u) & 1u);
+    uint code = a < 0.015625 ? uint(roundEven(a * 512.0)) : (rne >> 20u) - 960u;
+    return signBit | code;
+}
+
+void main() {
+    uint block = gl_WorkGroupID.x;
+    if (block >= 4u) return;
+    uint lane = gl_LocalInvocationID.x;
+    uint page = pages.v[pc.p >> 6u];
+    uint base = rowBase(page, pc.p);
+    uint src = 4096u + block * 128u + lane * 2u;
+    vec2 x = vec2(qkv.v[src], qkv.v[src+1u]);
+    float amax = subgroupMax(max(abs(x.x), abs(x.y)));
+    // Power of two rounded upward, matching the default zero scale floor.
+    float scale = uintBitsToFloat((floatBitsToUint(amax / 448.0) + 0x007fffffu) & 0x7f800000u);
+    if (lane == 0u) scales.v[pc.p * 4u + block] = scale;
+    x *= (scale > 0.0 ? 1.0 / scale : 0.0);
+    if ((page & 1u) != 0u) {
+        // One FP8 pair per lane, two adjacent pairs packed per word.
+        encoded[lane] = packE4M3(x.x) | (packE4M3(x.y) << 8u);
+        barrier();
+        if (lane < 32u)
+            kv.v[base + block * 32u + lane] = encoded[2u*lane] | (encoded[2u*lane+1u] << 16u);
+    } else {
+        // 4 independent groups of 32 channels per 128-value block.
+        // Within each 160-byte K or V section: 128 bytes of nibbles,
+        // then eight FP16 minima and eight FP16 quantization steps.
+        uint part = block >> 1u;
+        uint halfId = block & 1u;
+        uint section = base + part * 40u;
+        uint group = lane >> 4u;
+        vec2 y = roundE4M3(vec4(x,0.0,0.0)).xy;
+        vec4 lo = vec4(448.0);
+        vec4 hi = vec4(-448.0);
+        lo[group] = min(y.x,y.y);
+        hi[group] = max(y.x,y.y);
+        lo = subgroupMin(lo);
+        hi = subgroupMax(hi);
+        vec4 step4 = (hi - lo) * (1.0/15.0);
+        float stepSize = step4[group];
+        vec2 norm = (y - lo[group]) / (stepSize > 0.0 ? stepSize : 1.0);
+        uvec2 code = uvec2(clamp(norm + 0.5, 0.0, 15.0));
+        encoded[lane] = code.x | (code.y << 4u);
+        barrier();
+        if (lane < 16u) {
+            uint off = lane * 4u;
+            kv.v[section + halfId * 16u + lane] =
+                encoded[off] | (encoded[off+1u] << 8u) |
+                (encoded[off+2u] << 16u) | (encoded[off+3u] << 24u);
+        }
+        if (lane < 2u) {
+            uint pair = halfId * 2u + lane;
+            kv.v[section + 32u + pair] = packHalf2x16(lane == 0u ? lo.xy : lo.zw);
+            kv.v[section + 36u + pair] = packHalf2x16(lane == 0u ? step4.xy : step4.zw);
+        }
+    }
+}
+#endif
+
+#ifdef XREAD
+vec4 unpackE4M3(uint word) {
+    uvec4 code = (uvec4(word) >> uvec4(0u,8u,16u,24u)) & 255u;
+    uvec4 mag = code & 127u;
+    vec4 normal = uintBitsToFloat((mag + 960u) << 20u);
+    vec4 value = mix(normal, vec4(mag) * (1.0/512.0), lessThan(mag, uvec4(8u)));
+    return uintBitsToFloat(floatBitsToUint(value) | ((code & 128u) << 24u));
+}
+
+vec4 unpackCold(uint base, uint lane) {
+    uint word = kv.v[base + (lane >> 1u)] >> ((lane & 1u) * 16u);
+    vec4 code = vec4((uvec4(word) >> uvec4(0u,4u,8u,12u)) & 15u);
+    uint group = lane >> 3u;
+    float lo = unpackHalf2x16(kv.v[base + 32u + (group >> 1u)])[group & 1u];
+    float stepSize = unpackHalf2x16(kv.v[base + 36u + (group >> 1u)])[group & 1u];
+    return roundE4M3(fma(code, vec4(stepSize), vec4(lo)));
+}
+
+void main() {
+    uint head = gl_WorkGroupID.x & 15u;
+    uint splitId = gl_WorkGroupID.x >> 4u;
+    uint splits = max(pc.s,1u);
+    if (head >= pc.n || pc.s > 32u || splitId >= splits) return;
+    uint lane = gl_LocalInvocationID.x;
+    uint halfId = lane >> 5u;
+    uint index = head * 256u + lane * 4u;
+    vec4 q = vec4(qkv.v[index],qkv.v[index+1u],qkv.v[index+2u],qkv.v[index+3u]);
+    uint count = min(pc.p + 1u, 2048u);
+    vec4 acc = vec4(0.0);
+    float peak = -3.402823466e38;
+    float denom = 0.0;
+    uint width = (count + splits - 1u) / splits;
+    uint first = splitId * width;
+    uint end = min(first + width, count);
+    for (uint i = first; i < end; ++i) {
+        uint pos = i;
+        if (pc.p >= 2048u) pos = ids.v[i];
+        if (pos > pc.p) continue; // Includes UINT_MAX padding.
+        uint page = pages.v[pos >> 6u];
+        uint base = rowBase(page, pos);
+        vec4 k, v;
+        if ((page & 1u) != 0u) {
+            k = unpackE4M3(kv.v[base + lane]);
+            v = unpackE4M3(kv.v[base + 64u + lane]);
+        } else {
+            k = unpackCold(base, lane);
+            v = unpackCold(base + 40u, lane);
+        }
+        float sk = scales.v[pos*4u + halfId];
+        float sv = scales.v[pos*4u + 2u + halfId];
+        // Exponents use base 2. Include log2(e) and head_dim^-1/2 exactly once.
+        float score = subgroupAdd(dot(q,k)*sk) * (1.4426950408889634/16.0);
+        float nextPeak = max(peak,score);
+        float keep = exp2(peak-nextPeak);
+        float add = exp2(score-nextPeak);
+        denom = denom*keep + add;
+        acc = acc*keep + v*(add*sv);
+        peak = nextPeak;
+    }
+    vec4 outv;
+    if (pc.s == 0u) {
+        outv = acc / (denom > 0.0 ? denom : 1.0);
+    } else {
+        uint outBase = (head*32u + splitId)*260u;
+        if (lane == 0u) {
+            result.v[outBase] = peak;
+            result.v[outBase+1u] = denom;
+            result.v[outBase+2u] = 0.0;
+            result.v[outBase+3u] = 0.0;
+        }
+        outv = acc;
+        index = outBase + 4u + lane*4u;
+    }
+    result.v[index] = outv.x;
+    result.v[index+1u] = outv.y;
+    result.v[index+2u] = outv.z;
+    result.v[index+3u] = outv.w;
+}
+#endif
+
+#ifdef XREDUCE
+shared float weights[32];
+
+void main() {
+    uint head = gl_WorkGroupID.x;
+    if (head >= pc.n || head >= 16u || pc.s > 32u) return;
+    uint lane = gl_LocalInvocationID.x;
+    uint index = head*256u + lane*4u;
+    if (pc.s == 0u) {
+        for (uint j = 0u; j < 4u; ++j) result.v[index+j] = qkv.v[index+j];
+        return;
+    }
+    uint base = head*32u*260u;
+    float peak = -3.402823466e38;
+    float den = 0.0;
+    if (lane < pc.s) {
+        peak = qkv.v[base+lane*260u];
+        den = qkv.v[base+lane*260u+1u];
+    }
+    float top = subgroupMax(peak);
+    float w = den > 0.0 ? exp2(peak-top) : 0.0;
+    float total = subgroupAdd(den*w);
+    if (lane < pc.s) weights[lane] = w;
+    barrier();
+    vec4 sum = vec4(0.0);
+    for (uint i = 0u; i < pc.s; ++i) {
+        uint src = base+i*260u+4u+lane*4u;
+        vec4 acc = vec4(qkv.v[src],qkv.v[src+1u],qkv.v[src+2u],qkv.v[src+3u]);
+        sum += acc*weights[i];
+    }
+    vec4 outv = sum / (total > 0.0 ? total : 1.0);
+    result.v[index] = outv.x;
+    result.v[index+1u] = outv.y;
+    result.v[index+2u] = outv.z;
+    result.v[index+3u] = outv.w;
+}
+#endif

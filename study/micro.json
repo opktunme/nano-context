@@ -1,0 +1,58 @@
+[
+  {
+    "rows": 1,
+    "direct": {
+      "us": 154.7050029039383,
+      "peak_extra": 139776,
+      "output_bytes": 8192
+    },
+    "native": {
+      "us": 59.95500087738037,
+      "peak_extra": 536576,
+      "output_bytes": 8192
+    },
+    "relative_error": 0.002921987557783723
+  },
+  {
+    "rows": 32,
+    "direct": {
+      "us": 1133.8200569152832,
+      "peak_extra": 262144,
+      "output_bytes": 262144
+    },
+    "native": {
+      "us": 60.66599860787392,
+      "peak_extra": 8716288,
+      "output_bytes": 262144
+    },
+    "relative_error": 0.0032701778691262007
+  },
+  {
+    "rows": 256,
+    "direct": {
+      "us": 1418.720006942749,
+      "peak_extra": 2489344,
+      "output_bytes": 2097152
+    },
+    "native": {
+      "us": 120.89899927377701,
+      "peak_extra": 19397632,
+      "output_bytes": 2097152
+    },
+    "relative_error": 0.0032143602147698402
+  },
+  {
+    "rows": 2048,
+    "direct": {
+      "us": 9097.85270690918,
+      "peak_extra": 16777216,
+      "output_bytes": 16777216
+    },
+    "native": {
+      "us": 685.8590245246887,
+      "peak_extra": 16777216,
+      "output_bytes": 16777216
+    },
+    "relative_error": 0.0010473424335941672
+  }
+]

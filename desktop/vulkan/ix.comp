@@ -1,0 +1,165 @@
+#version 460
+#extension GL_KHR_shader_subgroup_basic : require
+#extension GL_KHR_shader_subgroup_arithmetic : require
+#extension GL_KHR_shader_subgroup_shuffle : require
+
+// One token per invocation of the dispatch chain, with a storage barrier between
+// stages. Required subgroup size is 64. Weight word offsets match ix_pack.py.
+layout(local_size_x=64, local_size_y=1, local_size_z=1) in;
+layout(set=0,binding=0,std430) readonly buffer IXInput {float v[];} x;
+layout(set=0,binding=1,std430) readonly buffer IXWeights {uint v[];} w;
+layout(set=0,binding=2,std430) buffer IXScratch {float v[];} tmp;
+layout(set=0,binding=3,std430) buffer IXQ {float v[];} q;
+layout(set=0,binding=4,std430) buffer IXK {uint v[];} k;
+layout(set=0,binding=5,std430) writeonly buffer IXLogits {float v[];} score;
+layout(push_constant) uniform IXParams {uint n;uint m;uint p;uint s;} pc;
+
+const uint WQ=0u, QS=393216u, WK=405504u, WG=602112u;
+const uint QN_W=608256u, QN_B=609792u, KN_W=611328u, KN_B=611392u;
+const uint PROJ=3072u;
+const float LN_EPS=1e-6;
+
+float bf(float value){
+    uint b=floatBitsToUint(value);
+    return uintBitsToFloat((b+32767u+((b>>16u)&1u))&0xffff0000u);
+}
+float bf_weight(uint base,uint i){
+    uint packed=w.v[base+(i>>1u)];
+    return uintBitsToFloat((packed << (16u-((i&1u)<<4u)))&0xffff0000u);
+}
+float fp8_scale(float amax){
+    // Upward UE8M0 power of two for the E4M3FN max of 448.
+    float s=max(amax,1e-10)/448.0;
+    return uintBitsToFloat((floatBitsToUint(s)+0x007fffffu)&0x7f800000u);
+}
+uint encode8(float v){
+    float a=min(abs(v),448.0);
+    uint b=floatBitsToUint(a);
+    uint normal=((b+0x7ffffu+((b>>20u)&1u))>>20u)-960u;
+    uint t=(a<0.015625)?uint(roundEven(a*512.0)):normal;
+    return ((floatBitsToUint(v)>>24u)&128u)|t;
+}
+float decode8(uint code){
+    uint a=code&127u;
+    uint bits=(a<8u)?floatBitsToUint(float(a)*(1.0/512.0)):((a<<20u)+(120u<<23u));
+    return uintBitsToFloat(bits|((code&128u)<<24u));
+}
+vec4 decode4(uint packed){
+    return vec4(decode8(packed),decode8(packed>>8u),decode8(packed>>16u),decode8(packed>>24u));
+}
+uint pack4(uint v){
+    // Four consecutive lanes contribute one byte each. Result used by lanes 0 mod 4.
+    uint pair=v|(subgroupShuffleXor(v,1u)<<8u);
+    return pair|(subgroupShuffleXor(pair,2u)<<16u);
+}
+
+#if defined(IX_NORM)
+// Dispatch 1 group. Only Wq_b sees the learned input LayerNorm and MXFP8 activation.
+void main(){
+    uint lane=gl_SubgroupInvocationID;
+    float sum=0.0;
+    for(uint i=lane;i<3072u;i+=64u)sum+=bf(x.v[i]);
+    float mean=subgroupAdd(sum)/3072.0;
+    float sq=0.0;
+    for(uint i=lane;i<3072u;i+=64u){
+        float d=bf(x.v[i])-mean;
+        sq=fma(d,d,sq);
+    }
+    float inv=inversesqrt(subgroupAdd(sq)/3072.0+LN_EPS);
+    for(uint i=lane;i<3072u;i+=64u){
+        float a=bf(fma((bf(x.v[i])-mean)*inv,bf_weight(QN_W,i),bf_weight(QN_B,i)));
+        float mx=abs(a);
+        // Two independent contiguous 32-value MX blocks per wave.
+        mx=max(mx,subgroupShuffleXor(mx,16u));
+        mx=max(mx,subgroupShuffleXor(mx,8u));
+        mx=max(mx,subgroupShuffleXor(mx,4u));
+        mx=max(mx,subgroupShuffleXor(mx,2u));
+        mx=max(mx,subgroupShuffleXor(mx,1u));
+        float scale=fp8_scale(mx);
+        tmp.v[i]=decode8(encode8(a/scale))*scale;
+    }
+}
+#elif defined(IX_PROJ)
+// Dispatch 644 groups. The final 132 projections use unnormalized BF16 inputs.
+void main(){
+    uint row=gl_WorkGroupID.x;
+    uint lane=gl_SubgroupInvocationID;
+    float acc=0.0;
+    if(row<512u){
+        for(uint c=lane;c<768u;c+=64u){
+            uint sc=w.v[QS+row*24u+(c>>5u)];
+            uint exp8=(sc>>(((c>>3u)&3u)*8u))&255u;
+            vec4 wt=decode4(w.v[WQ+row*768u+c])*uintBitsToFloat(exp8<<23u);
+            uint i=c*4u;
+            vec4 input4=vec4(tmp.v[i],tmp.v[i+1u],tmp.v[i+2u],tmp.v[i+3u]);
+            acc+=dot(wt,input4);
+        }
+    }else{
+        uint start=(row<640u)?WK+(row-512u)*1536u:WG+(row-640u)*1536u;
+        for(uint c=lane;c<1536u;c+=64u){
+            uint b=w.v[start+c];
+            acc=fma(bf(x.v[c*2u]),uintBitsToFloat(b<<16u),acc);
+            acc=fma(bf(x.v[c*2u+1u]),uintBitsToFloat(b&0xffff0000u),acc);
+        }
+    }
+    float reduced=subgroupAdd(acc);
+    if(lane==0u)tmp.v[PROJ+row]=bf(reduced);
+}
+#elif defined(IX_QUANT)
+// Dispatch 5 groups. The K row is 128 bytes of E4M3FN followed by a float scale.
+void main(){
+    uint head=gl_WorkGroupID.x;
+    uint lane=gl_SubgroupInvocationID;
+    uint idx=head*128u+lane;
+    vec2 pair=vec2(tmp.v[PROJ+idx],tmp.v[PROJ+idx+64u]);
+    if(head==4u){
+        float mean=subgroupAdd(pair.x+pair.y)/128.0;
+        vec2 delta=pair-vec2(mean);
+        float inv=inversesqrt(subgroupAdd(dot(delta,delta))/128.0+LN_EPS);
+        pair.x=bf(fma(delta.x*inv,bf_weight(KN_W,lane),bf_weight(KN_B,lane)));
+        pair.y=bf(fma(delta.y*inv,bf_weight(KN_W,lane+64u),bf_weight(KN_B,lane+64u)));
+    }
+    float scale=fp8_scale(subgroupMax(max(abs(pair.x),abs(pair.y))));
+    uint a=encode8(pair.x/scale), b=encode8(pair.y/scale);
+    if(head==4u){
+        uint base=pc.p*33u;
+        uint at=pack4(a),bt=pack4(b);
+        if((lane&3u)==0u){
+            k.v[base+(lane>>2u)]=at;
+            k.v[base+16u+(lane>>2u)]=bt;
+        }
+        if(lane==0u)k.v[base+32u]=floatBitsToUint(scale);
+    }else{
+        q.v[idx]=decode8(a);
+        q.v[idx+64u]=decode8(b);
+        if(lane==0u)q.v[512u+head]=(tmp.v[PROJ+640u+head]*0.04419417382415922)*scale;
+    }
+}
+#elif defined(IX_SCORE)
+// Dispatch ceil((p+1)/8) groups, wrapping X at 32768. Eight lanes per key.
+// All four dot products must be rectified *before* the signed weighted sum.
+void main(){
+    uint base=(gl_WorkGroupID.x+32768u*gl_WorkGroupID.y)*8u;
+    if(base>pc.p)return;
+    uint lane=gl_SubgroupInvocationID;
+    uint pos=base+(lane>>3u);
+    uint start=min(pc.p,pos)*33u;
+    vec4 dots=vec4(0.0);
+    for(uint c=lane&7u;c<32u;c+=8u){
+        vec4 key=decode4(k.v[start+c]);
+        for(uint h=0u;h<4u;++h){
+            uint i=h*128u+c*4u;
+            dots[h]+=dot(key,vec4(q.v[i],q.v[i+1u],q.v[i+2u],q.v[i+3u]));
+        }
+    }
+    dots+=subgroupShuffleXor(dots,4u);
+    dots+=subgroupShuffleXor(dots,2u);
+    dots+=subgroupShuffleXor(dots,1u);
+    if((lane&7u)==0u&&pos<=pc.p){
+        vec4 gates=vec4(q.v[512u],q.v[513u],q.v[514u],q.v[515u]);
+        score.v[pos]=dot(max(dots,vec4(0.0)),gates)*uintBitsToFloat(k.v[start+32u]);
+    }
+}
+#else
+#error IX_NORM, IX_PROJ, IX_QUANT or IX_SCORE required
+#endif

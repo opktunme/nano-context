@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+terms.txt
+terms.npy
+priority.json
+tekken.json
+*.gz

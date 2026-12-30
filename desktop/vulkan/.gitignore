@@ -1,0 +1,4 @@
+*.spv
+*.bin
+ix_layout.json
+__pycache__/

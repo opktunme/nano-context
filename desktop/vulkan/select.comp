@@ -1,0 +1,91 @@
+#version 460
+#extension GL_KHR_shader_subgroup_arithmetic : require
+#extension GL_KHR_shader_subgroup_basic : require
+// Exact top 2048. The threshold is the 2048th greatest ordered float.
+// Then compact greater scores in causal order, tie-breaking by position.
+layout(local_size_x=64) in;
+layout(push_constant) uniform Args {uint count;uint pass;uint groups;uint reserved;};
+layout(binding=0,std430) readonly buffer Scores {float logits[];};
+layout(binding=1,std430) buffer State {uint cutoff;uint rank;uint keep;uint pad;uint hist[256];uvec2 scan[];};
+layout(binding=2,std430) writeonly buffer Ids {uint ids[];};
+#define lane gl_LocalInvocationID.x
+#define blockId gl_WorkGroupID.x
+uint code(uint i){
+  float v=logits[i];if(isnan(v))return 0u;
+  uint b=floatBitsToUint(v==0.0?0.0:v);
+  return (b>>31u)==0u ? b^0x80000000u : ~b;
+}
+#ifdef RAD0
+void main(){
+  if(lane==0){cutoff=0;rank=2048;}
+  for(uint i=lane;i<256;i+=64)hist[i]=0;
+}
+#elif defined(RADH)
+shared uint bins[256];
+void main(){
+  for(uint j=lane;j<256;j+=64)bins[j]=0;
+  barrier();
+  uint shift=24u-pass*8u;
+  uint mask=~(0xffffffffu>>pass*8u);
+  uint ref=cutoff;
+  for(uint k=0;k<8;k++){
+    uint i=blockId*512u+64u*k+lane;
+    if(i<count){
+       uint x=code(i);
+       if((x&mask)==ref)atomicAdd(bins[(x>>shift)&255u],1u);
+    }
+  }
+  barrier();
+  for(uint j=lane;j<256;j+=64)if(bins[j]!=0)atomicAdd(hist[j],bins[j]);
+}
+#elif defined(RADD)
+void main(){
+  uint wanted=rank,ref=cutoff;
+  uint total=0;
+  for(uint j=0;j<4;j++){
+    uint i=255u-j*64u-lane;
+    uint v=hist[i];hist[i]=0;
+    uint begin=total+subgroupExclusiveAdd(v);
+    total+=subgroupAdd(v);
+    if(begin<wanted&&wanted<=begin+v){
+       rank=wanted-begin;cutoff=ref|(i<<(24u-pass*8u));
+    }
+  }
+}
+#elif defined(COUNT)
+void main(){
+ uvec2 sum=uvec2(0);
+ uint t=cutoff;
+ for(uint k=0;k<8;k++){
+    uint i=blockId*512u+64u*k+lane;
+    if(i<count){uint v=code(i);sum+=uvec2(v>t,v==t);}
+ }
+ sum=subgroupAdd(sum);
+ if(lane==0)scan[blockId]=sum;
+}
+#elif defined(PREFIX)
+void main(){
+  uvec2 total=uvec2(0);
+  for(uint i=0;i<groups;i+=64){
+    uint j=i+lane;
+    uvec2 add=j<groups?scan[j]:uvec2(0);
+    uvec2 here=total+subgroupExclusiveAdd(add);
+    total+=subgroupAdd(add);
+    if(j<groups)scan[j]=here;
+  }
+  if(lane==0){keep=total.x;pad=total.y;}
+}
+#elif defined(EMIT)
+void main(){
+  uvec2 base=scan[blockId];uint t=cutoff;
+  for(uint k=0;k<8;k++){
+    uint i=blockId*512u+64u*k+lane;
+    uint v=i<count?code(i):0u;
+    uvec2 add=uvec2(i<count&&v>t,i<count&&v==t);
+    uvec2 j=base+subgroupExclusiveAdd(add);
+    if(add.x!=0u && j.x<2048u)ids[j.x]=i;
+    if(add.y!=0u && keep+j.y<2048u)ids[keep+j.y]=i;
+    base+=subgroupAdd(add);
+  }
+}
+#endif

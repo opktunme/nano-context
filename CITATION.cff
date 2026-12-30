@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If this research is useful, please cite the paper and state the version you used."
+type: software
+title: "Where the Memory Goes: Context Selection and Mixed-Precision Attention on Mistral Nano"
+authors:
+  - family-names: "Khan"
+    given-names: "Omar Parvez"
+version: "1.0.0"
+keywords:
+  - long-context inference
+  - KV cache
+  - sparse attention
+  - quantization
+preferred-citation:
+  type: unpublished
+  title: "Where the Memory Goes: Context Selection and Mixed-Precision Attention on Mistral Nano"
+  authors:
+    - family-names: "Khan"
+      given-names: "Omar Parvez"
+  year: 2026

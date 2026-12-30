@@ -1,0 +1,183 @@
+{
+  "server": {
+    "slots": 106560,
+    "scratch": 0,
+    "packed_capacity": 427819008,
+    "placeholder": 512,
+    "routing": 433568,
+    "index": 112527360,
+    "scale": 13639680,
+    "shared_layers": 8,
+    "shape": [
+      106560,
+      1,
+      256
+    ],
+    "split": 131584,
+    "heads": 16
+  },
+  "layout_measured": true,
+  "pool_total": 554551200,
+  "pool_retained": 554419616,
+  "allocation_tokens": {
+    "a": {
+      "0": 17623488,
+      "1": 17623488,
+      "2": 106496,
+      "3": 106496,
+      "4": 106496,
+      "5": 106496,
+      "6": 106496,
+      "7": 106496
+    },
+    "b": {
+      "0": 17623488,
+      "1": 17623488,
+      "2": 106496,
+      "3": 106496,
+      "4": 106496,
+      "5": 106496,
+      "6": 106496,
+      "7": 106496
+    }
+  },
+  "packed_worker_ids": {
+    "a": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "b": [
+      4,
+      5,
+      6,
+      7
+    ]
+  },
+  "fp8_equal_capacity": 562636800,
+  "conversations": 1047,
+  "selected_physical_capacity": 104448,
+  "observed_slot_pages": 1665,
+  "shared_word_vectors": 32659703,
+  "max_sample_gap": 1.058,
+  "verified_logical_writes": 1051424640,
+  "verified_read_rows": 1051424640,
+  "counters_by_arm": {
+    "direct": {
+      "bad": 0,
+      "written": 352217704,
+      "stores": 28484912,
+      "read_rows": 352217704,
+      "last": 352217704,
+      "sampled_hot": 37656475522,
+      "sampled_cold": 20723435646,
+      "mixed_unsplit": 3478399,
+      "mixed_split": 1308417340
+    },
+    "rep2": {
+      "bad": 0,
+      "written": 29048480,
+      "stores": 2961656,
+      "read_rows": 29048480,
+      "last": 29048480,
+      "sampled_hot": 3906451788,
+      "sampled_cold": 2163295924,
+      "mixed_unsplit": 313988,
+      "mixed_split": 118202706
+    },
+    "rep3": {
+      "bad": 0,
+      "written": 28890696,
+      "stores": 2803872,
+      "read_rows": 28890696,
+      "last": 28890696,
+      "sampled_hot": 3709816806,
+      "sampled_cold": 2036789274,
+      "mixed_unsplit": 313953,
+      "mixed_split": 110453923
+    },
+    "shuffle": {
+      "bad": 0,
+      "written": 347023048,
+      "stores": 26530680,
+      "read_rows": 347023048,
+      "last": 347023048,
+      "sampled_hot": 34028971451,
+      "sampled_cold": 20348672581,
+      "mixed_unsplit": 3874788,
+      "mixed_split": 1306679581
+    },
+    "uniform": {
+      "bad": 0,
+      "written": 72384944,
+      "stores": 5856144,
+      "read_rows": 72384944,
+      "last": 72384944,
+      "sampled_hot": 7579837164,
+      "sampled_cold": 4422032660,
+      "mixed_unsplit": 812438,
+      "mixed_split": 288588213
+    },
+    "recent": {
+      "bad": 0,
+      "written": 72515344,
+      "stores": 5986544,
+      "read_rows": 72515344,
+      "last": 72515344,
+      "sampled_hot": 7910280104,
+      "sampled_cold": 4358648920,
+      "mixed_unsplit": 184266,
+      "mixed_split": 234617433
+    },
+    "cold": {
+      "bad": 0,
+      "written": 72417040,
+      "stores": 5888240,
+      "read_rows": 72417040,
+      "last": 72417040,
+      "sampled_hot": 0,
+      "sampled_cold": 12067602432,
+      "mixed_unsplit": 0,
+      "mixed_split": 0
+    },
+    "fp8": {
+      "bad": 0,
+      "written": 76927384,
+      "stores": 7158160,
+      "read_rows": 76927384,
+      "last": 76927384,
+      "sampled_hot": 14668398592,
+      "sampled_cold": 0,
+      "mixed_unsplit": 0,
+      "mixed_split": 0
+    }
+  },
+  "checks": {
+    "within_input_cap": {
+      "passed": 1204,
+      "n": 1204
+    },
+    "equal_fit": {
+      "passed": 947,
+      "n": 947
+    },
+    "reserve_worst_fit": {
+      "passed": 257,
+      "n": 257
+    },
+    "mixed_quota_match": {
+      "passed": 1655,
+      "n": 1655
+    }
+  },
+  "partial": false,
+  "packed_calls": 3200,
+  "measured_calls": 6398,
+  "expected_calls": 6398,
+  "server_records_verified": 6398,
+  "telemetry_verified": 6398,
+  "recurrent_slot_bytes": 28409856,
+  "max_fp8_pages": 512,
+  "manifest_sha256": "ab5f0eb8e03f4cb27b8268ff2e35dc81a36ca464ce621514c489dab3aa778fea"
+}

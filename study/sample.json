@@ -1,0 +1,7578 @@
+[
+ {
+  "id": "ba_qa10_128k_000",
+  "suite": "ba",
+  "group": "qa10",
+  "n": 124433,
+  "bin": 131072,
+  "cluster": "ba_qa10_000"
+ },
+ {
+  "id": "ba_qa10_128k_001",
+  "suite": "ba",
+  "group": "qa10",
+  "n": 121956,
+  "bin": 131072,
+  "cluster": "ba_qa10_001"
+ },
+ {
+  "id": "ba_qa10_128k_002",
+  "suite": "ba",
+  "group": "qa10",
+  "n": 127969,
+  "bin": 131072,
+  "cluster": "ba_qa10_002"
+ },
+ {
+  "id": "ba_qa10_128k_003",
+  "suite": "ba",
+  "group": "qa10",
+  "n": 127723,
+  "bin": 131072,
+  "cluster": "ba_qa10_003"
+ },
+ {
+  "id": "ba_qa10_128k_004",
+  "suite": "ba",
+  "group": "qa10",
+  "n": 125853,
+  "bin": 131072,
+  "cluster": "ba_qa10_004"
+ },
+ {
+  "id": "ba_qa10_128k_005",
+  "suite": "ba",
+  "group": "qa10",
+  "n": 121266,
+  "bin": 131072,
+  "cluster": "ba_qa10_005"
+ },
+ {
+  "id": "ba_qa10_128k_006",
+  "suite": "ba",
+  "group": "qa10",
+  "n": 125494,
+  "bin": 131072,
+  "cluster": "ba_qa10_006"
+ },
+ {
+  "id": "ba_qa10_128k_007",
+  "suite": "ba",
+  "group": "qa10",
+  "n": 125786,
+  "bin": 131072,
+  "cluster": "ba_qa10_007"
+ },
+ {
+  "id": "ba_qa10_128k_008",
+  "suite": "ba",
+  "group": "qa10",
+  "n": 125605,
+  "bin": 131072,
+  "cluster": "ba_qa10_008"
+ },
+ {
+  "id": "ba_qa10_128k_009",
+  "suite": "ba",
+  "group": "qa10",
+  "n": 129185,
+  "bin": 131072,
+  "cluster": "ba_qa10_009"
+ },
+ {
+  "id": "ba_qa10_1M_000",
+  "suite": "ba",
+  "group": "qa10",
+  "n": 963171,
+  "bin": 1000000,
+  "cluster": "ba_qa10_000"
+ },
+ {
+  "id": "ba_qa10_1M_001",
+  "suite": "ba",
+  "group": "qa10",
+  "n": 989118,
+  "bin": 1000000,
+  "cluster": "ba_qa10_001"
+ },
+ {
+  "id": "ba_qa10_1M_002",
+  "suite": "ba",
+  "group": "qa10",
+  "n": 979417,
+  "bin": 1000000,
+  "cluster": "ba_qa10_002"
+ },
+ {
+  "id": "ba_qa10_1M_003",
+  "suite": "ba",
+  "group": "qa10",
+  "n": 984078,
+  "bin": 1000000,
+  "cluster": "ba_qa10_003"
+ },
+ {
+  "id": "ba_qa10_1M_004",
+  "suite": "ba",
+  "group": "qa10",
+  "n": 985341,
+  "bin": 1000000,
+  "cluster": "ba_qa10_004"
+ },
+ {
+  "id": "ba_qa10_1M_005",
+  "suite": "ba",
+  "group": "qa10",
+  "n": 988532,
+  "bin": 1000000,
+  "cluster": "ba_qa10_005"
+ },
+ {
+  "id": "ba_qa10_1M_006",
+  "suite": "ba",
+  "group": "qa10",
+  "n": 962585,
+  "bin": 1000000,
+  "cluster": "ba_qa10_006"
+ },
+ {
+  "id": "ba_qa10_1M_007",
+  "suite": "ba",
+  "group": "qa10",
+  "n": 976982,
+  "bin": 1000000,
+  "cluster": "ba_qa10_007"
+ },
+ {
+  "id": "ba_qa10_1M_008",
+  "suite": "ba",
+  "group": "qa10",
+  "n": 992842,
+  "bin": 1000000,
+  "cluster": "ba_qa10_008"
+ },
+ {
+  "id": "ba_qa10_1M_009",
+  "suite": "ba",
+  "group": "qa10",
+  "n": 992425,
+  "bin": 1000000,
+  "cluster": "ba_qa10_009"
+ },
+ {
+  "id": "ba_qa10_256k_000",
+  "suite": "ba",
+  "group": "qa10",
+  "n": 248024,
+  "bin": 262144,
+  "cluster": "ba_qa10_000"
+ },
+ {
+  "id": "ba_qa10_256k_001",
+  "suite": "ba",
+  "group": "qa10",
+  "n": 244398,
+  "bin": 262144,
+  "cluster": "ba_qa10_001"
+ },
+ {
+  "id": "ba_qa10_256k_002",
+  "suite": "ba",
+  "group": "qa10",
+  "n": 252869,
+  "bin": 262144,
+  "cluster": "ba_qa10_002"
+ },
+ {
+  "id": "ba_qa10_256k_003",
+  "suite": "ba",
+  "group": "qa10",
+  "n": 254862,
+  "bin": 262144,
+  "cluster": "ba_qa10_003"
+ },
+ {
+  "id": "ba_qa10_256k_004",
+  "suite": "ba",
+  "group": "qa10",
+  "n": 251375,
+  "bin": 262144,
+  "cluster": "ba_qa10_004"
+ },
+ {
+  "id": "ba_qa10_256k_005",
+  "suite": "ba",
+  "group": "qa10",
+  "n": 250624,
+  "bin": 262144,
+  "cluster": "ba_qa10_005"
+ },
+ {
+  "id": "ba_qa10_256k_006",
+  "suite": "ba",
+  "group": "qa10",
+  "n": 247582,
+  "bin": 262144,
+  "cluster": "ba_qa10_006"
+ },
+ {
+  "id": "ba_qa10_256k_007",
+  "suite": "ba",
+  "group": "qa10",
+  "n": 250574,
+  "bin": 262144,
+  "cluster": "ba_qa10_007"
+ },
+ {
+  "id": "ba_qa10_256k_008",
+  "suite": "ba",
+  "group": "qa10",
+  "n": 232499,
+  "bin": 262144,
+  "cluster": "ba_qa10_008"
+ },
+ {
+  "id": "ba_qa10_256k_009",
+  "suite": "ba",
+  "group": "qa10",
+  "n": 244652,
+  "bin": 262144,
+  "cluster": "ba_qa10_009"
+ },
+ {
+  "id": "ba_qa10_512k_000",
+  "suite": "ba",
+  "group": "qa10",
+  "n": 499810,
+  "bin": 524288,
+  "cluster": "ba_qa10_000"
+ },
+ {
+  "id": "ba_qa10_512k_001",
+  "suite": "ba",
+  "group": "qa10",
+  "n": 507289,
+  "bin": 524288,
+  "cluster": "ba_qa10_001"
+ },
+ {
+  "id": "ba_qa10_512k_002",
+  "suite": "ba",
+  "group": "qa10",
+  "n": 510914,
+  "bin": 524288,
+  "cluster": "ba_qa10_002"
+ },
+ {
+  "id": "ba_qa10_512k_003",
+  "suite": "ba",
+  "group": "qa10",
+  "n": 487248,
+  "bin": 524288,
+  "cluster": "ba_qa10_003"
+ },
+ {
+  "id": "ba_qa10_512k_004",
+  "suite": "ba",
+  "group": "qa10",
+  "n": 512097,
+  "bin": 524288,
+  "cluster": "ba_qa10_004"
+ },
+ {
+  "id": "ba_qa10_512k_005",
+  "suite": "ba",
+  "group": "qa10",
+  "n": 506292,
+  "bin": 524288,
+  "cluster": "ba_qa10_005"
+ },
+ {
+  "id": "ba_qa10_512k_006",
+  "suite": "ba",
+  "group": "qa10",
+  "n": 496732,
+  "bin": 524288,
+  "cluster": "ba_qa10_006"
+ },
+ {
+  "id": "ba_qa10_512k_007",
+  "suite": "ba",
+  "group": "qa10",
+  "n": 479219,
+  "bin": 524288,
+  "cluster": "ba_qa10_007"
+ },
+ {
+  "id": "ba_qa10_512k_008",
+  "suite": "ba",
+  "group": "qa10",
+  "n": 504783,
+  "bin": 524288,
+  "cluster": "ba_qa10_008"
+ },
+ {
+  "id": "ba_qa10_512k_009",
+  "suite": "ba",
+  "group": "qa10",
+  "n": 485307,
+  "bin": 524288,
+  "cluster": "ba_qa10_009"
+ },
+ {
+  "id": "ba_qa1_128k_000",
+  "suite": "ba",
+  "group": "qa1",
+  "n": 126481,
+  "bin": 131072,
+  "cluster": "ba_qa1_000"
+ },
+ {
+  "id": "ba_qa1_128k_001",
+  "suite": "ba",
+  "group": "qa1",
+  "n": 126528,
+  "bin": 131072,
+  "cluster": "ba_qa1_001"
+ },
+ {
+  "id": "ba_qa1_128k_002",
+  "suite": "ba",
+  "group": "qa1",
+  "n": 111188,
+  "bin": 131072,
+  "cluster": "ba_qa1_002"
+ },
+ {
+  "id": "ba_qa1_128k_003",
+  "suite": "ba",
+  "group": "qa1",
+  "n": 127063,
+  "bin": 131072,
+  "cluster": "ba_qa1_003"
+ },
+ {
+  "id": "ba_qa1_128k_004",
+  "suite": "ba",
+  "group": "qa1",
+  "n": 126796,
+  "bin": 131072,
+  "cluster": "ba_qa1_004"
+ },
+ {
+  "id": "ba_qa1_128k_005",
+  "suite": "ba",
+  "group": "qa1",
+  "n": 126151,
+  "bin": 131072,
+  "cluster": "ba_qa1_005"
+ },
+ {
+  "id": "ba_qa1_128k_006",
+  "suite": "ba",
+  "group": "qa1",
+  "n": 122778,
+  "bin": 131072,
+  "cluster": "ba_qa1_006"
+ },
+ {
+  "id": "ba_qa1_128k_007",
+  "suite": "ba",
+  "group": "qa1",
+  "n": 125258,
+  "bin": 131072,
+  "cluster": "ba_qa1_007"
+ },
+ {
+  "id": "ba_qa1_128k_008",
+  "suite": "ba",
+  "group": "qa1",
+  "n": 126219,
+  "bin": 131072,
+  "cluster": "ba_qa1_008"
+ },
+ {
+  "id": "ba_qa1_128k_009",
+  "suite": "ba",
+  "group": "qa1",
+  "n": 129312,
+  "bin": 131072,
+  "cluster": "ba_qa1_009"
+ },
+ {
+  "id": "ba_qa1_1M_000",
+  "suite": "ba",
+  "group": "qa1",
+  "n": 982677,
+  "bin": 1000000,
+  "cluster": "ba_qa1_000"
+ },
+ {
+  "id": "ba_qa1_1M_001",
+  "suite": "ba",
+  "group": "qa1",
+  "n": 982198,
+  "bin": 1000000,
+  "cluster": "ba_qa1_001"
+ },
+ {
+  "id": "ba_qa1_1M_002",
+  "suite": "ba",
+  "group": "qa1",
+  "n": 969025,
+  "bin": 1000000,
+  "cluster": "ba_qa1_002"
+ },
+ {
+  "id": "ba_qa1_1M_003",
+  "suite": "ba",
+  "group": "qa1",
+  "n": 985138,
+  "bin": 1000000,
+  "cluster": "ba_qa1_003"
+ },
+ {
+  "id": "ba_qa1_1M_004",
+  "suite": "ba",
+  "group": "qa1",
+  "n": 977340,
+  "bin": 1000000,
+  "cluster": "ba_qa1_004"
+ },
+ {
+  "id": "ba_qa1_1M_005",
+  "suite": "ba",
+  "group": "qa1",
+  "n": 978618,
+  "bin": 1000000,
+  "cluster": "ba_qa1_005"
+ },
+ {
+  "id": "ba_qa1_1M_006",
+  "suite": "ba",
+  "group": "qa1",
+  "n": 966684,
+  "bin": 1000000,
+  "cluster": "ba_qa1_006"
+ },
+ {
+  "id": "ba_qa1_1M_007",
+  "suite": "ba",
+  "group": "qa1",
+  "n": 986605,
+  "bin": 1000000,
+  "cluster": "ba_qa1_007"
+ },
+ {
+  "id": "ba_qa1_1M_008",
+  "suite": "ba",
+  "group": "qa1",
+  "n": 976916,
+  "bin": 1000000,
+  "cluster": "ba_qa1_008"
+ },
+ {
+  "id": "ba_qa1_1M_009",
+  "suite": "ba",
+  "group": "qa1",
+  "n": 987372,
+  "bin": 1000000,
+  "cluster": "ba_qa1_009"
+ },
+ {
+  "id": "ba_qa1_256k_000",
+  "suite": "ba",
+  "group": "qa1",
+  "n": 242832,
+  "bin": 262144,
+  "cluster": "ba_qa1_000"
+ },
+ {
+  "id": "ba_qa1_256k_001",
+  "suite": "ba",
+  "group": "qa1",
+  "n": 242293,
+  "bin": 262144,
+  "cluster": "ba_qa1_001"
+ },
+ {
+  "id": "ba_qa1_256k_002",
+  "suite": "ba",
+  "group": "qa1",
+  "n": 251457,
+  "bin": 262144,
+  "cluster": "ba_qa1_002"
+ },
+ {
+  "id": "ba_qa1_256k_003",
+  "suite": "ba",
+  "group": "qa1",
+  "n": 252938,
+  "bin": 262144,
+  "cluster": "ba_qa1_003"
+ },
+ {
+  "id": "ba_qa1_256k_004",
+  "suite": "ba",
+  "group": "qa1",
+  "n": 252009,
+  "bin": 262144,
+  "cluster": "ba_qa1_004"
+ },
+ {
+  "id": "ba_qa1_256k_005",
+  "suite": "ba",
+  "group": "qa1",
+  "n": 250038,
+  "bin": 262144,
+  "cluster": "ba_qa1_005"
+ },
+ {
+  "id": "ba_qa1_256k_006",
+  "suite": "ba",
+  "group": "qa1",
+  "n": 251811,
+  "bin": 262144,
+  "cluster": "ba_qa1_006"
+ },
+ {
+  "id": "ba_qa1_256k_007",
+  "suite": "ba",
+  "group": "qa1",
+  "n": 248186,
+  "bin": 262144,
+  "cluster": "ba_qa1_007"
+ },
+ {
+  "id": "ba_qa1_256k_008",
+  "suite": "ba",
+  "group": "qa1",
+  "n": 237756,
+  "bin": 262144,
+  "cluster": "ba_qa1_008"
+ },
+ {
+  "id": "ba_qa1_256k_009",
+  "suite": "ba",
+  "group": "qa1",
+  "n": 255035,
+  "bin": 262144,
+  "cluster": "ba_qa1_009"
+ },
+ {
+  "id": "ba_qa1_512k_000",
+  "suite": "ba",
+  "group": "qa1",
+  "n": 507035,
+  "bin": 524288,
+  "cluster": "ba_qa1_000"
+ },
+ {
+  "id": "ba_qa1_512k_001",
+  "suite": "ba",
+  "group": "qa1",
+  "n": 475678,
+  "bin": 524288,
+  "cluster": "ba_qa1_001"
+ },
+ {
+  "id": "ba_qa1_512k_002",
+  "suite": "ba",
+  "group": "qa1",
+  "n": 511199,
+  "bin": 524288,
+  "cluster": "ba_qa1_002"
+ },
+ {
+  "id": "ba_qa1_512k_003",
+  "suite": "ba",
+  "group": "qa1",
+  "n": 463435,
+  "bin": 524288,
+  "cluster": "ba_qa1_003"
+ },
+ {
+  "id": "ba_qa1_512k_004",
+  "suite": "ba",
+  "group": "qa1",
+  "n": 490179,
+  "bin": 524288,
+  "cluster": "ba_qa1_004"
+ },
+ {
+  "id": "ba_qa1_512k_005",
+  "suite": "ba",
+  "group": "qa1",
+  "n": 497635,
+  "bin": 524288,
+  "cluster": "ba_qa1_005"
+ },
+ {
+  "id": "ba_qa1_512k_006",
+  "suite": "ba",
+  "group": "qa1",
+  "n": 496703,
+  "bin": 524288,
+  "cluster": "ba_qa1_006"
+ },
+ {
+  "id": "ba_qa1_512k_007",
+  "suite": "ba",
+  "group": "qa1",
+  "n": 496046,
+  "bin": 524288,
+  "cluster": "ba_qa1_007"
+ },
+ {
+  "id": "ba_qa1_512k_008",
+  "suite": "ba",
+  "group": "qa1",
+  "n": 508853,
+  "bin": 524288,
+  "cluster": "ba_qa1_008"
+ },
+ {
+  "id": "ba_qa1_512k_009",
+  "suite": "ba",
+  "group": "qa1",
+  "n": 481319,
+  "bin": 524288,
+  "cluster": "ba_qa1_009"
+ },
+ {
+  "id": "ba_qa2_128k_000",
+  "suite": "ba",
+  "group": "qa2",
+  "n": 122876,
+  "bin": 131072,
+  "cluster": "ba_qa2_000"
+ },
+ {
+  "id": "ba_qa2_128k_001",
+  "suite": "ba",
+  "group": "qa2",
+  "n": 125715,
+  "bin": 131072,
+  "cluster": "ba_qa2_001"
+ },
+ {
+  "id": "ba_qa2_128k_002",
+  "suite": "ba",
+  "group": "qa2",
+  "n": 125046,
+  "bin": 131072,
+  "cluster": "ba_qa2_002"
+ },
+ {
+  "id": "ba_qa2_128k_003",
+  "suite": "ba",
+  "group": "qa2",
+  "n": 123452,
+  "bin": 131072,
+  "cluster": "ba_qa2_003"
+ },
+ {
+  "id": "ba_qa2_128k_004",
+  "suite": "ba",
+  "group": "qa2",
+  "n": 117931,
+  "bin": 131072,
+  "cluster": "ba_qa2_004"
+ },
+ {
+  "id": "ba_qa2_128k_005",
+  "suite": "ba",
+  "group": "qa2",
+  "n": 124336,
+  "bin": 131072,
+  "cluster": "ba_qa2_005"
+ },
+ {
+  "id": "ba_qa2_128k_006",
+  "suite": "ba",
+  "group": "qa2",
+  "n": 125645,
+  "bin": 131072,
+  "cluster": "ba_qa2_006"
+ },
+ {
+  "id": "ba_qa2_128k_007",
+  "suite": "ba",
+  "group": "qa2",
+  "n": 121585,
+  "bin": 131072,
+  "cluster": "ba_qa2_007"
+ },
+ {
+  "id": "ba_qa2_128k_008",
+  "suite": "ba",
+  "group": "qa2",
+  "n": 124853,
+  "bin": 131072,
+  "cluster": "ba_qa2_008"
+ },
+ {
+  "id": "ba_qa2_128k_009",
+  "suite": "ba",
+  "group": "qa2",
+  "n": 128918,
+  "bin": 131072,
+  "cluster": "ba_qa2_009"
+ },
+ {
+  "id": "ba_qa2_1M_000",
+  "suite": "ba",
+  "group": "qa2",
+  "n": 947036,
+  "bin": 1000000,
+  "cluster": "ba_qa2_000"
+ },
+ {
+  "id": "ba_qa2_1M_001",
+  "suite": "ba",
+  "group": "qa2",
+  "n": 978732,
+  "bin": 1000000,
+  "cluster": "ba_qa2_001"
+ },
+ {
+  "id": "ba_qa2_1M_002",
+  "suite": "ba",
+  "group": "qa2",
+  "n": 987585,
+  "bin": 1000000,
+  "cluster": "ba_qa2_002"
+ },
+ {
+  "id": "ba_qa2_1M_003",
+  "suite": "ba",
+  "group": "qa2",
+  "n": 989140,
+  "bin": 1000000,
+  "cluster": "ba_qa2_003"
+ },
+ {
+  "id": "ba_qa2_1M_004",
+  "suite": "ba",
+  "group": "qa2",
+  "n": 965934,
+  "bin": 1000000,
+  "cluster": "ba_qa2_004"
+ },
+ {
+  "id": "ba_qa2_1M_005",
+  "suite": "ba",
+  "group": "qa2",
+  "n": 981848,
+  "bin": 1000000,
+  "cluster": "ba_qa2_005"
+ },
+ {
+  "id": "ba_qa2_1M_006",
+  "suite": "ba",
+  "group": "qa2",
+  "n": 984772,
+  "bin": 1000000,
+  "cluster": "ba_qa2_006"
+ },
+ {
+  "id": "ba_qa2_1M_007",
+  "suite": "ba",
+  "group": "qa2",
+  "n": 947379,
+  "bin": 1000000,
+  "cluster": "ba_qa2_007"
+ },
+ {
+  "id": "ba_qa2_1M_008",
+  "suite": "ba",
+  "group": "qa2",
+  "n": 980236,
+  "bin": 1000000,
+  "cluster": "ba_qa2_008"
+ },
+ {
+  "id": "ba_qa2_1M_009",
+  "suite": "ba",
+  "group": "qa2",
+  "n": 987677,
+  "bin": 1000000,
+  "cluster": "ba_qa2_009"
+ },
+ {
+  "id": "ba_qa2_256k_000",
+  "suite": "ba",
+  "group": "qa2",
+  "n": 243908,
+  "bin": 262144,
+  "cluster": "ba_qa2_000"
+ },
+ {
+  "id": "ba_qa2_256k_001",
+  "suite": "ba",
+  "group": "qa2",
+  "n": 257831,
+  "bin": 262144,
+  "cluster": "ba_qa2_001"
+ },
+ {
+  "id": "ba_qa2_256k_002",
+  "suite": "ba",
+  "group": "qa2",
+  "n": 254830,
+  "bin": 262144,
+  "cluster": "ba_qa2_002"
+ },
+ {
+  "id": "ba_qa2_256k_003",
+  "suite": "ba",
+  "group": "qa2",
+  "n": 244238,
+  "bin": 262144,
+  "cluster": "ba_qa2_003"
+ },
+ {
+  "id": "ba_qa2_256k_004",
+  "suite": "ba",
+  "group": "qa2",
+  "n": 251238,
+  "bin": 262144,
+  "cluster": "ba_qa2_004"
+ },
+ {
+  "id": "ba_qa2_256k_005",
+  "suite": "ba",
+  "group": "qa2",
+  "n": 256274,
+  "bin": 262144,
+  "cluster": "ba_qa2_005"
+ },
+ {
+  "id": "ba_qa2_256k_006",
+  "suite": "ba",
+  "group": "qa2",
+  "n": 254150,
+  "bin": 262144,
+  "cluster": "ba_qa2_006"
+ },
+ {
+  "id": "ba_qa2_256k_007",
+  "suite": "ba",
+  "group": "qa2",
+  "n": 253463,
+  "bin": 262144,
+  "cluster": "ba_qa2_007"
+ },
+ {
+  "id": "ba_qa2_256k_008",
+  "suite": "ba",
+  "group": "qa2",
+  "n": 256257,
+  "bin": 262144,
+  "cluster": "ba_qa2_008"
+ },
+ {
+  "id": "ba_qa2_256k_009",
+  "suite": "ba",
+  "group": "qa2",
+  "n": 244252,
+  "bin": 262144,
+  "cluster": "ba_qa2_009"
+ },
+ {
+  "id": "ba_qa2_512k_000",
+  "suite": "ba",
+  "group": "qa2",
+  "n": 488830,
+  "bin": 524288,
+  "cluster": "ba_qa2_000"
+ },
+ {
+  "id": "ba_qa2_512k_001",
+  "suite": "ba",
+  "group": "qa2",
+  "n": 497460,
+  "bin": 524288,
+  "cluster": "ba_qa2_001"
+ },
+ {
+  "id": "ba_qa2_512k_002",
+  "suite": "ba",
+  "group": "qa2",
+  "n": 499591,
+  "bin": 524288,
+  "cluster": "ba_qa2_002"
+ },
+ {
+  "id": "ba_qa2_512k_003",
+  "suite": "ba",
+  "group": "qa2",
+  "n": 468978,
+  "bin": 524288,
+  "cluster": "ba_qa2_003"
+ },
+ {
+  "id": "ba_qa2_512k_004",
+  "suite": "ba",
+  "group": "qa2",
+  "n": 501703,
+  "bin": 524288,
+  "cluster": "ba_qa2_004"
+ },
+ {
+  "id": "ba_qa2_512k_005",
+  "suite": "ba",
+  "group": "qa2",
+  "n": 486743,
+  "bin": 524288,
+  "cluster": "ba_qa2_005"
+ },
+ {
+  "id": "ba_qa2_512k_006",
+  "suite": "ba",
+  "group": "qa2",
+  "n": 500155,
+  "bin": 524288,
+  "cluster": "ba_qa2_006"
+ },
+ {
+  "id": "ba_qa2_512k_007",
+  "suite": "ba",
+  "group": "qa2",
+  "n": 491987,
+  "bin": 524288,
+  "cluster": "ba_qa2_007"
+ },
+ {
+  "id": "ba_qa2_512k_008",
+  "suite": "ba",
+  "group": "qa2",
+  "n": 507960,
+  "bin": 524288,
+  "cluster": "ba_qa2_008"
+ },
+ {
+  "id": "ba_qa2_512k_009",
+  "suite": "ba",
+  "group": "qa2",
+  "n": 470065,
+  "bin": 524288,
+  "cluster": "ba_qa2_009"
+ },
+ {
+  "id": "ba_qa3_128k_000",
+  "suite": "ba",
+  "group": "qa3",
+  "n": 127431,
+  "bin": 131072,
+  "cluster": "ba_qa3_000"
+ },
+ {
+  "id": "ba_qa3_128k_001",
+  "suite": "ba",
+  "group": "qa3",
+  "n": 120268,
+  "bin": 131072,
+  "cluster": "ba_qa3_001"
+ },
+ {
+  "id": "ba_qa3_128k_002",
+  "suite": "ba",
+  "group": "qa3",
+  "n": 124756,
+  "bin": 131072,
+  "cluster": "ba_qa3_002"
+ },
+ {
+  "id": "ba_qa3_128k_003",
+  "suite": "ba",
+  "group": "qa3",
+  "n": 124129,
+  "bin": 131072,
+  "cluster": "ba_qa3_003"
+ },
+ {
+  "id": "ba_qa3_128k_004",
+  "suite": "ba",
+  "group": "qa3",
+  "n": 127916,
+  "bin": 131072,
+  "cluster": "ba_qa3_004"
+ },
+ {
+  "id": "ba_qa3_128k_005",
+  "suite": "ba",
+  "group": "qa3",
+  "n": 128175,
+  "bin": 131072,
+  "cluster": "ba_qa3_005"
+ },
+ {
+  "id": "ba_qa3_128k_006",
+  "suite": "ba",
+  "group": "qa3",
+  "n": 126137,
+  "bin": 131072,
+  "cluster": "ba_qa3_006"
+ },
+ {
+  "id": "ba_qa3_128k_007",
+  "suite": "ba",
+  "group": "qa3",
+  "n": 120237,
+  "bin": 131072,
+  "cluster": "ba_qa3_007"
+ },
+ {
+  "id": "ba_qa3_128k_008",
+  "suite": "ba",
+  "group": "qa3",
+  "n": 127240,
+  "bin": 131072,
+  "cluster": "ba_qa3_008"
+ },
+ {
+  "id": "ba_qa3_128k_009",
+  "suite": "ba",
+  "group": "qa3",
+  "n": 127460,
+  "bin": 131072,
+  "cluster": "ba_qa3_009"
+ },
+ {
+  "id": "ba_qa3_1M_000",
+  "suite": "ba",
+  "group": "qa3",
+  "n": 976291,
+  "bin": 1000000,
+  "cluster": "ba_qa3_000"
+ },
+ {
+  "id": "ba_qa3_1M_001",
+  "suite": "ba",
+  "group": "qa3",
+  "n": 989369,
+  "bin": 1000000,
+  "cluster": "ba_qa3_001"
+ },
+ {
+  "id": "ba_qa3_1M_002",
+  "suite": "ba",
+  "group": "qa3",
+  "n": 988506,
+  "bin": 1000000,
+  "cluster": "ba_qa3_002"
+ },
+ {
+  "id": "ba_qa3_1M_003",
+  "suite": "ba",
+  "group": "qa3",
+  "n": 954341,
+  "bin": 1000000,
+  "cluster": "ba_qa3_003"
+ },
+ {
+  "id": "ba_qa3_1M_004",
+  "suite": "ba",
+  "group": "qa3",
+  "n": 953903,
+  "bin": 1000000,
+  "cluster": "ba_qa3_004"
+ },
+ {
+  "id": "ba_qa3_1M_005",
+  "suite": "ba",
+  "group": "qa3",
+  "n": 980497,
+  "bin": 1000000,
+  "cluster": "ba_qa3_005"
+ },
+ {
+  "id": "ba_qa3_1M_006",
+  "suite": "ba",
+  "group": "qa3",
+  "n": 992748,
+  "bin": 1000000,
+  "cluster": "ba_qa3_006"
+ },
+ {
+  "id": "ba_qa3_1M_007",
+  "suite": "ba",
+  "group": "qa3",
+  "n": 949585,
+  "bin": 1000000,
+  "cluster": "ba_qa3_007"
+ },
+ {
+  "id": "ba_qa3_1M_008",
+  "suite": "ba",
+  "group": "qa3",
+  "n": 995394,
+  "bin": 1000000,
+  "cluster": "ba_qa3_008"
+ },
+ {
+  "id": "ba_qa3_1M_009",
+  "suite": "ba",
+  "group": "qa3",
+  "n": 979033,
+  "bin": 1000000,
+  "cluster": "ba_qa3_009"
+ },
+ {
+  "id": "ba_qa3_256k_000",
+  "suite": "ba",
+  "group": "qa3",
+  "n": 255892,
+  "bin": 262144,
+  "cluster": "ba_qa3_000"
+ },
+ {
+  "id": "ba_qa3_256k_001",
+  "suite": "ba",
+  "group": "qa3",
+  "n": 245390,
+  "bin": 262144,
+  "cluster": "ba_qa3_001"
+ },
+ {
+  "id": "ba_qa3_256k_002",
+  "suite": "ba",
+  "group": "qa3",
+  "n": 239977,
+  "bin": 262144,
+  "cluster": "ba_qa3_002"
+ },
+ {
+  "id": "ba_qa3_256k_003",
+  "suite": "ba",
+  "group": "qa3",
+  "n": 250567,
+  "bin": 262144,
+  "cluster": "ba_qa3_003"
+ },
+ {
+  "id": "ba_qa3_256k_004",
+  "suite": "ba",
+  "group": "qa3",
+  "n": 249960,
+  "bin": 262144,
+  "cluster": "ba_qa3_004"
+ },
+ {
+  "id": "ba_qa3_256k_005",
+  "suite": "ba",
+  "group": "qa3",
+  "n": 252031,
+  "bin": 262144,
+  "cluster": "ba_qa3_005"
+ },
+ {
+  "id": "ba_qa3_256k_006",
+  "suite": "ba",
+  "group": "qa3",
+  "n": 256706,
+  "bin": 262144,
+  "cluster": "ba_qa3_006"
+ },
+ {
+  "id": "ba_qa3_256k_007",
+  "suite": "ba",
+  "group": "qa3",
+  "n": 247748,
+  "bin": 262144,
+  "cluster": "ba_qa3_007"
+ },
+ {
+  "id": "ba_qa3_256k_008",
+  "suite": "ba",
+  "group": "qa3",
+  "n": 249042,
+  "bin": 262144,
+  "cluster": "ba_qa3_008"
+ },
+ {
+  "id": "ba_qa3_256k_009",
+  "suite": "ba",
+  "group": "qa3",
+  "n": 253828,
+  "bin": 262144,
+  "cluster": "ba_qa3_009"
+ },
+ {
+  "id": "ba_qa3_512k_000",
+  "suite": "ba",
+  "group": "qa3",
+  "n": 493555,
+  "bin": 524288,
+  "cluster": "ba_qa3_000"
+ },
+ {
+  "id": "ba_qa3_512k_001",
+  "suite": "ba",
+  "group": "qa3",
+  "n": 502712,
+  "bin": 524288,
+  "cluster": "ba_qa3_001"
+ },
+ {
+  "id": "ba_qa3_512k_002",
+  "suite": "ba",
+  "group": "qa3",
+  "n": 504962,
+  "bin": 524288,
+  "cluster": "ba_qa3_002"
+ },
+ {
+  "id": "ba_qa3_512k_003",
+  "suite": "ba",
+  "group": "qa3",
+  "n": 505168,
+  "bin": 524288,
+  "cluster": "ba_qa3_003"
+ },
+ {
+  "id": "ba_qa3_512k_004",
+  "suite": "ba",
+  "group": "qa3",
+  "n": 489949,
+  "bin": 524288,
+  "cluster": "ba_qa3_004"
+ },
+ {
+  "id": "ba_qa3_512k_005",
+  "suite": "ba",
+  "group": "qa3",
+  "n": 505857,
+  "bin": 524288,
+  "cluster": "ba_qa3_005"
+ },
+ {
+  "id": "ba_qa3_512k_006",
+  "suite": "ba",
+  "group": "qa3",
+  "n": 508761,
+  "bin": 524288,
+  "cluster": "ba_qa3_006"
+ },
+ {
+  "id": "ba_qa3_512k_007",
+  "suite": "ba",
+  "group": "qa3",
+  "n": 503924,
+  "bin": 524288,
+  "cluster": "ba_qa3_007"
+ },
+ {
+  "id": "ba_qa3_512k_008",
+  "suite": "ba",
+  "group": "qa3",
+  "n": 503137,
+  "bin": 524288,
+  "cluster": "ba_qa3_008"
+ },
+ {
+  "id": "ba_qa3_512k_009",
+  "suite": "ba",
+  "group": "qa3",
+  "n": 498414,
+  "bin": 524288,
+  "cluster": "ba_qa3_009"
+ },
+ {
+  "id": "ba_qa4_128k_000",
+  "suite": "ba",
+  "group": "qa4",
+  "n": 127931,
+  "bin": 131072,
+  "cluster": "ba_qa4_000"
+ },
+ {
+  "id": "ba_qa4_128k_001",
+  "suite": "ba",
+  "group": "qa4",
+  "n": 123278,
+  "bin": 131072,
+  "cluster": "ba_qa4_001"
+ },
+ {
+  "id": "ba_qa4_128k_002",
+  "suite": "ba",
+  "group": "qa4",
+  "n": 124090,
+  "bin": 131072,
+  "cluster": "ba_qa4_002"
+ },
+ {
+  "id": "ba_qa4_128k_003",
+  "suite": "ba",
+  "group": "qa4",
+  "n": 126290,
+  "bin": 131072,
+  "cluster": "ba_qa4_003"
+ },
+ {
+  "id": "ba_qa4_128k_004",
+  "suite": "ba",
+  "group": "qa4",
+  "n": 125410,
+  "bin": 131072,
+  "cluster": "ba_qa4_004"
+ },
+ {
+  "id": "ba_qa4_128k_005",
+  "suite": "ba",
+  "group": "qa4",
+  "n": 126911,
+  "bin": 131072,
+  "cluster": "ba_qa4_005"
+ },
+ {
+  "id": "ba_qa4_128k_006",
+  "suite": "ba",
+  "group": "qa4",
+  "n": 125896,
+  "bin": 131072,
+  "cluster": "ba_qa4_006"
+ },
+ {
+  "id": "ba_qa4_128k_007",
+  "suite": "ba",
+  "group": "qa4",
+  "n": 128522,
+  "bin": 131072,
+  "cluster": "ba_qa4_007"
+ },
+ {
+  "id": "ba_qa4_128k_008",
+  "suite": "ba",
+  "group": "qa4",
+  "n": 128673,
+  "bin": 131072,
+  "cluster": "ba_qa4_008"
+ },
+ {
+  "id": "ba_qa4_128k_009",
+  "suite": "ba",
+  "group": "qa4",
+  "n": 122512,
+  "bin": 131072,
+  "cluster": "ba_qa4_009"
+ },
+ {
+  "id": "ba_qa4_1M_000",
+  "suite": "ba",
+  "group": "qa4",
+  "n": 976041,
+  "bin": 1000000,
+  "cluster": "ba_qa4_000"
+ },
+ {
+  "id": "ba_qa4_1M_001",
+  "suite": "ba",
+  "group": "qa4",
+  "n": 980308,
+  "bin": 1000000,
+  "cluster": "ba_qa4_001"
+ },
+ {
+  "id": "ba_qa4_1M_002",
+  "suite": "ba",
+  "group": "qa4",
+  "n": 980953,
+  "bin": 1000000,
+  "cluster": "ba_qa4_002"
+ },
+ {
+  "id": "ba_qa4_1M_003",
+  "suite": "ba",
+  "group": "qa4",
+  "n": 949737,
+  "bin": 1000000,
+  "cluster": "ba_qa4_003"
+ },
+ {
+  "id": "ba_qa4_1M_004",
+  "suite": "ba",
+  "group": "qa4",
+  "n": 985688,
+  "bin": 1000000,
+  "cluster": "ba_qa4_004"
+ },
+ {
+  "id": "ba_qa4_1M_005",
+  "suite": "ba",
+  "group": "qa4",
+  "n": 974714,
+  "bin": 1000000,
+  "cluster": "ba_qa4_005"
+ },
+ {
+  "id": "ba_qa4_1M_006",
+  "suite": "ba",
+  "group": "qa4",
+  "n": 986542,
+  "bin": 1000000,
+  "cluster": "ba_qa4_006"
+ },
+ {
+  "id": "ba_qa4_1M_007",
+  "suite": "ba",
+  "group": "qa4",
+  "n": 990718,
+  "bin": 1000000,
+  "cluster": "ba_qa4_007"
+ },
+ {
+  "id": "ba_qa4_1M_008",
+  "suite": "ba",
+  "group": "qa4",
+  "n": 969990,
+  "bin": 1000000,
+  "cluster": "ba_qa4_008"
+ },
+ {
+  "id": "ba_qa4_1M_009",
+  "suite": "ba",
+  "group": "qa4",
+  "n": 996476,
+  "bin": 1000000,
+  "cluster": "ba_qa4_009"
+ },
+ {
+  "id": "ba_qa4_256k_000",
+  "suite": "ba",
+  "group": "qa4",
+  "n": 248689,
+  "bin": 262144,
+  "cluster": "ba_qa4_000"
+ },
+ {
+  "id": "ba_qa4_256k_001",
+  "suite": "ba",
+  "group": "qa4",
+  "n": 256066,
+  "bin": 262144,
+  "cluster": "ba_qa4_001"
+ },
+ {
+  "id": "ba_qa4_256k_002",
+  "suite": "ba",
+  "group": "qa4",
+  "n": 249287,
+  "bin": 262144,
+  "cluster": "ba_qa4_002"
+ },
+ {
+  "id": "ba_qa4_256k_003",
+  "suite": "ba",
+  "group": "qa4",
+  "n": 253966,
+  "bin": 262144,
+  "cluster": "ba_qa4_003"
+ },
+ {
+  "id": "ba_qa4_256k_004",
+  "suite": "ba",
+  "group": "qa4",
+  "n": 255062,
+  "bin": 262144,
+  "cluster": "ba_qa4_004"
+ },
+ {
+  "id": "ba_qa4_256k_005",
+  "suite": "ba",
+  "group": "qa4",
+  "n": 244461,
+  "bin": 262144,
+  "cluster": "ba_qa4_005"
+ },
+ {
+  "id": "ba_qa4_256k_006",
+  "suite": "ba",
+  "group": "qa4",
+  "n": 243775,
+  "bin": 262144,
+  "cluster": "ba_qa4_006"
+ },
+ {
+  "id": "ba_qa4_256k_007",
+  "suite": "ba",
+  "group": "qa4",
+  "n": 226815,
+  "bin": 262144,
+  "cluster": "ba_qa4_007"
+ },
+ {
+  "id": "ba_qa4_256k_008",
+  "suite": "ba",
+  "group": "qa4",
+  "n": 247586,
+  "bin": 262144,
+  "cluster": "ba_qa4_008"
+ },
+ {
+  "id": "ba_qa4_256k_009",
+  "suite": "ba",
+  "group": "qa4",
+  "n": 245678,
+  "bin": 262144,
+  "cluster": "ba_qa4_009"
+ },
+ {
+  "id": "ba_qa4_512k_000",
+  "suite": "ba",
+  "group": "qa4",
+  "n": 506695,
+  "bin": 524288,
+  "cluster": "ba_qa4_000"
+ },
+ {
+  "id": "ba_qa4_512k_001",
+  "suite": "ba",
+  "group": "qa4",
+  "n": 515226,
+  "bin": 524288,
+  "cluster": "ba_qa4_001"
+ },
+ {
+  "id": "ba_qa4_512k_002",
+  "suite": "ba",
+  "group": "qa4",
+  "n": 501701,
+  "bin": 524288,
+  "cluster": "ba_qa4_002"
+ },
+ {
+  "id": "ba_qa4_512k_003",
+  "suite": "ba",
+  "group": "qa4",
+  "n": 492938,
+  "bin": 524288,
+  "cluster": "ba_qa4_003"
+ },
+ {
+  "id": "ba_qa4_512k_004",
+  "suite": "ba",
+  "group": "qa4",
+  "n": 501148,
+  "bin": 524288,
+  "cluster": "ba_qa4_004"
+ },
+ {
+  "id": "ba_qa4_512k_005",
+  "suite": "ba",
+  "group": "qa4",
+  "n": 498531,
+  "bin": 524288,
+  "cluster": "ba_qa4_005"
+ },
+ {
+  "id": "ba_qa4_512k_006",
+  "suite": "ba",
+  "group": "qa4",
+  "n": 469217,
+  "bin": 524288,
+  "cluster": "ba_qa4_006"
+ },
+ {
+  "id": "ba_qa4_512k_007",
+  "suite": "ba",
+  "group": "qa4",
+  "n": 498026,
+  "bin": 524288,
+  "cluster": "ba_qa4_007"
+ },
+ {
+  "id": "ba_qa4_512k_008",
+  "suite": "ba",
+  "group": "qa4",
+  "n": 499366,
+  "bin": 524288,
+  "cluster": "ba_qa4_008"
+ },
+ {
+  "id": "ba_qa4_512k_009",
+  "suite": "ba",
+  "group": "qa4",
+  "n": 505520,
+  "bin": 524288,
+  "cluster": "ba_qa4_009"
+ },
+ {
+  "id": "ba_qa5_128k_000",
+  "suite": "ba",
+  "group": "qa5",
+  "n": 127925,
+  "bin": 131072,
+  "cluster": "ba_qa5_000"
+ },
+ {
+  "id": "ba_qa5_128k_001",
+  "suite": "ba",
+  "group": "qa5",
+  "n": 125897,
+  "bin": 131072,
+  "cluster": "ba_qa5_001"
+ },
+ {
+  "id": "ba_qa5_128k_002",
+  "suite": "ba",
+  "group": "qa5",
+  "n": 128521,
+  "bin": 131072,
+  "cluster": "ba_qa5_002"
+ },
+ {
+  "id": "ba_qa5_128k_003",
+  "suite": "ba",
+  "group": "qa5",
+  "n": 124033,
+  "bin": 131072,
+  "cluster": "ba_qa5_003"
+ },
+ {
+  "id": "ba_qa5_128k_004",
+  "suite": "ba",
+  "group": "qa5",
+  "n": 129090,
+  "bin": 131072,
+  "cluster": "ba_qa5_004"
+ },
+ {
+  "id": "ba_qa5_128k_005",
+  "suite": "ba",
+  "group": "qa5",
+  "n": 121757,
+  "bin": 131072,
+  "cluster": "ba_qa5_005"
+ },
+ {
+  "id": "ba_qa5_128k_006",
+  "suite": "ba",
+  "group": "qa5",
+  "n": 122837,
+  "bin": 131072,
+  "cluster": "ba_qa5_006"
+ },
+ {
+  "id": "ba_qa5_128k_007",
+  "suite": "ba",
+  "group": "qa5",
+  "n": 126133,
+  "bin": 131072,
+  "cluster": "ba_qa5_007"
+ },
+ {
+  "id": "ba_qa5_128k_008",
+  "suite": "ba",
+  "group": "qa5",
+  "n": 125252,
+  "bin": 131072,
+  "cluster": "ba_qa5_008"
+ },
+ {
+  "id": "ba_qa5_128k_009",
+  "suite": "ba",
+  "group": "qa5",
+  "n": 123338,
+  "bin": 131072,
+  "cluster": "ba_qa5_009"
+ },
+ {
+  "id": "ba_qa5_1M_000",
+  "suite": "ba",
+  "group": "qa5",
+  "n": 975006,
+  "bin": 1000000,
+  "cluster": "ba_qa5_000"
+ },
+ {
+  "id": "ba_qa5_1M_001",
+  "suite": "ba",
+  "group": "qa5",
+  "n": 982696,
+  "bin": 1000000,
+  "cluster": "ba_qa5_001"
+ },
+ {
+  "id": "ba_qa5_1M_002",
+  "suite": "ba",
+  "group": "qa5",
+  "n": 980148,
+  "bin": 1000000,
+  "cluster": "ba_qa5_002"
+ },
+ {
+  "id": "ba_qa5_1M_003",
+  "suite": "ba",
+  "group": "qa5",
+  "n": 958902,
+  "bin": 1000000,
+  "cluster": "ba_qa5_003"
+ },
+ {
+  "id": "ba_qa5_1M_004",
+  "suite": "ba",
+  "group": "qa5",
+  "n": 973692,
+  "bin": 1000000,
+  "cluster": "ba_qa5_004"
+ },
+ {
+  "id": "ba_qa5_1M_005",
+  "suite": "ba",
+  "group": "qa5",
+  "n": 995668,
+  "bin": 1000000,
+  "cluster": "ba_qa5_005"
+ },
+ {
+  "id": "ba_qa5_1M_006",
+  "suite": "ba",
+  "group": "qa5",
+  "n": 972179,
+  "bin": 1000000,
+  "cluster": "ba_qa5_006"
+ },
+ {
+  "id": "ba_qa5_1M_007",
+  "suite": "ba",
+  "group": "qa5",
+  "n": 987709,
+  "bin": 1000000,
+  "cluster": "ba_qa5_007"
+ },
+ {
+  "id": "ba_qa5_1M_008",
+  "suite": "ba",
+  "group": "qa5",
+  "n": 984396,
+  "bin": 1000000,
+  "cluster": "ba_qa5_008"
+ },
+ {
+  "id": "ba_qa5_1M_009",
+  "suite": "ba",
+  "group": "qa5",
+  "n": 920765,
+  "bin": 1000000,
+  "cluster": "ba_qa5_009"
+ },
+ {
+  "id": "ba_qa5_256k_000",
+  "suite": "ba",
+  "group": "qa5",
+  "n": 255708,
+  "bin": 262144,
+  "cluster": "ba_qa5_000"
+ },
+ {
+  "id": "ba_qa5_256k_001",
+  "suite": "ba",
+  "group": "qa5",
+  "n": 253412,
+  "bin": 262144,
+  "cluster": "ba_qa5_001"
+ },
+ {
+  "id": "ba_qa5_256k_002",
+  "suite": "ba",
+  "group": "qa5",
+  "n": 245030,
+  "bin": 262144,
+  "cluster": "ba_qa5_002"
+ },
+ {
+  "id": "ba_qa5_256k_003",
+  "suite": "ba",
+  "group": "qa5",
+  "n": 247945,
+  "bin": 262144,
+  "cluster": "ba_qa5_003"
+ },
+ {
+  "id": "ba_qa5_256k_004",
+  "suite": "ba",
+  "group": "qa5",
+  "n": 243788,
+  "bin": 262144,
+  "cluster": "ba_qa5_004"
+ },
+ {
+  "id": "ba_qa5_256k_005",
+  "suite": "ba",
+  "group": "qa5",
+  "n": 250210,
+  "bin": 262144,
+  "cluster": "ba_qa5_005"
+ },
+ {
+  "id": "ba_qa5_256k_006",
+  "suite": "ba",
+  "group": "qa5",
+  "n": 247939,
+  "bin": 262144,
+  "cluster": "ba_qa5_006"
+ },
+ {
+  "id": "ba_qa5_256k_007",
+  "suite": "ba",
+  "group": "qa5",
+  "n": 252906,
+  "bin": 262144,
+  "cluster": "ba_qa5_007"
+ },
+ {
+  "id": "ba_qa5_256k_008",
+  "suite": "ba",
+  "group": "qa5",
+  "n": 250458,
+  "bin": 262144,
+  "cluster": "ba_qa5_008"
+ },
+ {
+  "id": "ba_qa5_256k_009",
+  "suite": "ba",
+  "group": "qa5",
+  "n": 243632,
+  "bin": 262144,
+  "cluster": "ba_qa5_009"
+ },
+ {
+  "id": "ba_qa5_512k_000",
+  "suite": "ba",
+  "group": "qa5",
+  "n": 507979,
+  "bin": 524288,
+  "cluster": "ba_qa5_000"
+ },
+ {
+  "id": "ba_qa5_512k_001",
+  "suite": "ba",
+  "group": "qa5",
+  "n": 512120,
+  "bin": 524288,
+  "cluster": "ba_qa5_001"
+ },
+ {
+  "id": "ba_qa5_512k_002",
+  "suite": "ba",
+  "group": "qa5",
+  "n": 491765,
+  "bin": 524288,
+  "cluster": "ba_qa5_002"
+ },
+ {
+  "id": "ba_qa5_512k_003",
+  "suite": "ba",
+  "group": "qa5",
+  "n": 508262,
+  "bin": 524288,
+  "cluster": "ba_qa5_003"
+ },
+ {
+  "id": "ba_qa5_512k_004",
+  "suite": "ba",
+  "group": "qa5",
+  "n": 495985,
+  "bin": 524288,
+  "cluster": "ba_qa5_004"
+ },
+ {
+  "id": "ba_qa5_512k_005",
+  "suite": "ba",
+  "group": "qa5",
+  "n": 509787,
+  "bin": 524288,
+  "cluster": "ba_qa5_005"
+ },
+ {
+  "id": "ba_qa5_512k_006",
+  "suite": "ba",
+  "group": "qa5",
+  "n": 497636,
+  "bin": 524288,
+  "cluster": "ba_qa5_006"
+ },
+ {
+  "id": "ba_qa5_512k_007",
+  "suite": "ba",
+  "group": "qa5",
+  "n": 509355,
+  "bin": 524288,
+  "cluster": "ba_qa5_007"
+ },
+ {
+  "id": "ba_qa5_512k_008",
+  "suite": "ba",
+  "group": "qa5",
+  "n": 505204,
+  "bin": 524288,
+  "cluster": "ba_qa5_008"
+ },
+ {
+  "id": "ba_qa5_512k_009",
+  "suite": "ba",
+  "group": "qa5",
+  "n": 505708,
+  "bin": 524288,
+  "cluster": "ba_qa5_009"
+ },
+ {
+  "id": "ba_qa6_128k_000",
+  "suite": "ba",
+  "group": "qa6",
+  "n": 119007,
+  "bin": 131072,
+  "cluster": "ba_qa6_000"
+ },
+ {
+  "id": "ba_qa6_128k_001",
+  "suite": "ba",
+  "group": "qa6",
+  "n": 127852,
+  "bin": 131072,
+  "cluster": "ba_qa6_001"
+ },
+ {
+  "id": "ba_qa6_128k_002",
+  "suite": "ba",
+  "group": "qa6",
+  "n": 127417,
+  "bin": 131072,
+  "cluster": "ba_qa6_002"
+ },
+ {
+  "id": "ba_qa6_128k_003",
+  "suite": "ba",
+  "group": "qa6",
+  "n": 126280,
+  "bin": 131072,
+  "cluster": "ba_qa6_003"
+ },
+ {
+  "id": "ba_qa6_128k_004",
+  "suite": "ba",
+  "group": "qa6",
+  "n": 128119,
+  "bin": 131072,
+  "cluster": "ba_qa6_004"
+ },
+ {
+  "id": "ba_qa6_128k_005",
+  "suite": "ba",
+  "group": "qa6",
+  "n": 126022,
+  "bin": 131072,
+  "cluster": "ba_qa6_005"
+ },
+ {
+  "id": "ba_qa6_128k_006",
+  "suite": "ba",
+  "group": "qa6",
+  "n": 125444,
+  "bin": 131072,
+  "cluster": "ba_qa6_006"
+ },
+ {
+  "id": "ba_qa6_128k_007",
+  "suite": "ba",
+  "group": "qa6",
+  "n": 126656,
+  "bin": 131072,
+  "cluster": "ba_qa6_007"
+ },
+ {
+  "id": "ba_qa6_128k_008",
+  "suite": "ba",
+  "group": "qa6",
+  "n": 123859,
+  "bin": 131072,
+  "cluster": "ba_qa6_008"
+ },
+ {
+  "id": "ba_qa6_128k_009",
+  "suite": "ba",
+  "group": "qa6",
+  "n": 124659,
+  "bin": 131072,
+  "cluster": "ba_qa6_009"
+ },
+ {
+  "id": "ba_qa6_1M_000",
+  "suite": "ba",
+  "group": "qa6",
+  "n": 970049,
+  "bin": 1000000,
+  "cluster": "ba_qa6_000"
+ },
+ {
+  "id": "ba_qa6_1M_001",
+  "suite": "ba",
+  "group": "qa6",
+  "n": 992019,
+  "bin": 1000000,
+  "cluster": "ba_qa6_001"
+ },
+ {
+  "id": "ba_qa6_1M_002",
+  "suite": "ba",
+  "group": "qa6",
+  "n": 976238,
+  "bin": 1000000,
+  "cluster": "ba_qa6_002"
+ },
+ {
+  "id": "ba_qa6_1M_003",
+  "suite": "ba",
+  "group": "qa6",
+  "n": 980745,
+  "bin": 1000000,
+  "cluster": "ba_qa6_003"
+ },
+ {
+  "id": "ba_qa6_1M_004",
+  "suite": "ba",
+  "group": "qa6",
+  "n": 986659,
+  "bin": 1000000,
+  "cluster": "ba_qa6_004"
+ },
+ {
+  "id": "ba_qa6_1M_005",
+  "suite": "ba",
+  "group": "qa6",
+  "n": 987880,
+  "bin": 1000000,
+  "cluster": "ba_qa6_005"
+ },
+ {
+  "id": "ba_qa6_1M_006",
+  "suite": "ba",
+  "group": "qa6",
+  "n": 968333,
+  "bin": 1000000,
+  "cluster": "ba_qa6_006"
+ },
+ {
+  "id": "ba_qa6_1M_007",
+  "suite": "ba",
+  "group": "qa6",
+  "n": 982926,
+  "bin": 1000000,
+  "cluster": "ba_qa6_007"
+ },
+ {
+  "id": "ba_qa6_1M_008",
+  "suite": "ba",
+  "group": "qa6",
+  "n": 982410,
+  "bin": 1000000,
+  "cluster": "ba_qa6_008"
+ },
+ {
+  "id": "ba_qa6_1M_009",
+  "suite": "ba",
+  "group": "qa6",
+  "n": 986740,
+  "bin": 1000000,
+  "cluster": "ba_qa6_009"
+ },
+ {
+  "id": "ba_qa6_256k_000",
+  "suite": "ba",
+  "group": "qa6",
+  "n": 232589,
+  "bin": 262144,
+  "cluster": "ba_qa6_000"
+ },
+ {
+  "id": "ba_qa6_256k_001",
+  "suite": "ba",
+  "group": "qa6",
+  "n": 247445,
+  "bin": 262144,
+  "cluster": "ba_qa6_001"
+ },
+ {
+  "id": "ba_qa6_256k_002",
+  "suite": "ba",
+  "group": "qa6",
+  "n": 248637,
+  "bin": 262144,
+  "cluster": "ba_qa6_002"
+ },
+ {
+  "id": "ba_qa6_256k_003",
+  "suite": "ba",
+  "group": "qa6",
+  "n": 250571,
+  "bin": 262144,
+  "cluster": "ba_qa6_003"
+ },
+ {
+  "id": "ba_qa6_256k_004",
+  "suite": "ba",
+  "group": "qa6",
+  "n": 254888,
+  "bin": 262144,
+  "cluster": "ba_qa6_004"
+ },
+ {
+  "id": "ba_qa6_256k_005",
+  "suite": "ba",
+  "group": "qa6",
+  "n": 248999,
+  "bin": 262144,
+  "cluster": "ba_qa6_005"
+ },
+ {
+  "id": "ba_qa6_256k_006",
+  "suite": "ba",
+  "group": "qa6",
+  "n": 248631,
+  "bin": 262144,
+  "cluster": "ba_qa6_006"
+ },
+ {
+  "id": "ba_qa6_256k_007",
+  "suite": "ba",
+  "group": "qa6",
+  "n": 252523,
+  "bin": 262144,
+  "cluster": "ba_qa6_007"
+ },
+ {
+  "id": "ba_qa6_256k_008",
+  "suite": "ba",
+  "group": "qa6",
+  "n": 247447,
+  "bin": 262144,
+  "cluster": "ba_qa6_008"
+ },
+ {
+  "id": "ba_qa6_256k_009",
+  "suite": "ba",
+  "group": "qa6",
+  "n": 256721,
+  "bin": 262144,
+  "cluster": "ba_qa6_009"
+ },
+ {
+  "id": "ba_qa6_512k_000",
+  "suite": "ba",
+  "group": "qa6",
+  "n": 471759,
+  "bin": 524288,
+  "cluster": "ba_qa6_000"
+ },
+ {
+  "id": "ba_qa6_512k_001",
+  "suite": "ba",
+  "group": "qa6",
+  "n": 510784,
+  "bin": 524288,
+  "cluster": "ba_qa6_001"
+ },
+ {
+  "id": "ba_qa6_512k_002",
+  "suite": "ba",
+  "group": "qa6",
+  "n": 511182,
+  "bin": 524288,
+  "cluster": "ba_qa6_002"
+ },
+ {
+  "id": "ba_qa6_512k_003",
+  "suite": "ba",
+  "group": "qa6",
+  "n": 511724,
+  "bin": 524288,
+  "cluster": "ba_qa6_003"
+ },
+ {
+  "id": "ba_qa6_512k_004",
+  "suite": "ba",
+  "group": "qa6",
+  "n": 503698,
+  "bin": 524288,
+  "cluster": "ba_qa6_004"
+ },
+ {
+  "id": "ba_qa6_512k_005",
+  "suite": "ba",
+  "group": "qa6",
+  "n": 505792,
+  "bin": 524288,
+  "cluster": "ba_qa6_005"
+ },
+ {
+  "id": "ba_qa6_512k_006",
+  "suite": "ba",
+  "group": "qa6",
+  "n": 502746,
+  "bin": 524288,
+  "cluster": "ba_qa6_006"
+ },
+ {
+  "id": "ba_qa6_512k_007",
+  "suite": "ba",
+  "group": "qa6",
+  "n": 510242,
+  "bin": 524288,
+  "cluster": "ba_qa6_007"
+ },
+ {
+  "id": "ba_qa6_512k_008",
+  "suite": "ba",
+  "group": "qa6",
+  "n": 502664,
+  "bin": 524288,
+  "cluster": "ba_qa6_008"
+ },
+ {
+  "id": "ba_qa6_512k_009",
+  "suite": "ba",
+  "group": "qa6",
+  "n": 495990,
+  "bin": 524288,
+  "cluster": "ba_qa6_009"
+ },
+ {
+  "id": "ba_qa7_128k_000",
+  "suite": "ba",
+  "group": "qa7",
+  "n": 118989,
+  "bin": 131072,
+  "cluster": "ba_qa7_000"
+ },
+ {
+  "id": "ba_qa7_128k_001",
+  "suite": "ba",
+  "group": "qa7",
+  "n": 124344,
+  "bin": 131072,
+  "cluster": "ba_qa7_001"
+ },
+ {
+  "id": "ba_qa7_128k_002",
+  "suite": "ba",
+  "group": "qa7",
+  "n": 123966,
+  "bin": 131072,
+  "cluster": "ba_qa7_002"
+ },
+ {
+  "id": "ba_qa7_128k_003",
+  "suite": "ba",
+  "group": "qa7",
+  "n": 126250,
+  "bin": 131072,
+  "cluster": "ba_qa7_003"
+ },
+ {
+  "id": "ba_qa7_128k_004",
+  "suite": "ba",
+  "group": "qa7",
+  "n": 127392,
+  "bin": 131072,
+  "cluster": "ba_qa7_004"
+ },
+ {
+  "id": "ba_qa7_128k_005",
+  "suite": "ba",
+  "group": "qa7",
+  "n": 126616,
+  "bin": 131072,
+  "cluster": "ba_qa7_005"
+ },
+ {
+  "id": "ba_qa7_128k_006",
+  "suite": "ba",
+  "group": "qa7",
+  "n": 124972,
+  "bin": 131072,
+  "cluster": "ba_qa7_006"
+ },
+ {
+  "id": "ba_qa7_128k_007",
+  "suite": "ba",
+  "group": "qa7",
+  "n": 123912,
+  "bin": 131072,
+  "cluster": "ba_qa7_007"
+ },
+ {
+  "id": "ba_qa7_128k_008",
+  "suite": "ba",
+  "group": "qa7",
+  "n": 127950,
+  "bin": 131072,
+  "cluster": "ba_qa7_008"
+ },
+ {
+  "id": "ba_qa7_128k_009",
+  "suite": "ba",
+  "group": "qa7",
+  "n": 128463,
+  "bin": 131072,
+  "cluster": "ba_qa7_009"
+ },
+ {
+  "id": "ba_qa7_1M_000",
+  "suite": "ba",
+  "group": "qa7",
+  "n": 957409,
+  "bin": 1000000,
+  "cluster": "ba_qa7_000"
+ },
+ {
+  "id": "ba_qa7_1M_001",
+  "suite": "ba",
+  "group": "qa7",
+  "n": 978169,
+  "bin": 1000000,
+  "cluster": "ba_qa7_001"
+ },
+ {
+  "id": "ba_qa7_1M_002",
+  "suite": "ba",
+  "group": "qa7",
+  "n": 985854,
+  "bin": 1000000,
+  "cluster": "ba_qa7_002"
+ },
+ {
+  "id": "ba_qa7_1M_003",
+  "suite": "ba",
+  "group": "qa7",
+  "n": 970473,
+  "bin": 1000000,
+  "cluster": "ba_qa7_003"
+ },
+ {
+  "id": "ba_qa7_1M_004",
+  "suite": "ba",
+  "group": "qa7",
+  "n": 943468,
+  "bin": 1000000,
+  "cluster": "ba_qa7_004"
+ },
+ {
+  "id": "ba_qa7_1M_005",
+  "suite": "ba",
+  "group": "qa7",
+  "n": 979710,
+  "bin": 1000000,
+  "cluster": "ba_qa7_005"
+ },
+ {
+  "id": "ba_qa7_1M_006",
+  "suite": "ba",
+  "group": "qa7",
+  "n": 998977,
+  "bin": 1000000,
+  "cluster": "ba_qa7_006"
+ },
+ {
+  "id": "ba_qa7_1M_007",
+  "suite": "ba",
+  "group": "qa7",
+  "n": 981830,
+  "bin": 1000000,
+  "cluster": "ba_qa7_007"
+ },
+ {
+  "id": "ba_qa7_1M_008",
+  "suite": "ba",
+  "group": "qa7",
+  "n": 991686,
+  "bin": 1000000,
+  "cluster": "ba_qa7_008"
+ },
+ {
+  "id": "ba_qa7_1M_009",
+  "suite": "ba",
+  "group": "qa7",
+  "n": 991510,
+  "bin": 1000000,
+  "cluster": "ba_qa7_009"
+ },
+ {
+  "id": "ba_qa7_256k_000",
+  "suite": "ba",
+  "group": "qa7",
+  "n": 249545,
+  "bin": 262144,
+  "cluster": "ba_qa7_000"
+ },
+ {
+  "id": "ba_qa7_256k_001",
+  "suite": "ba",
+  "group": "qa7",
+  "n": 228892,
+  "bin": 262144,
+  "cluster": "ba_qa7_001"
+ },
+ {
+  "id": "ba_qa7_256k_002",
+  "suite": "ba",
+  "group": "qa7",
+  "n": 249065,
+  "bin": 262144,
+  "cluster": "ba_qa7_002"
+ },
+ {
+  "id": "ba_qa7_256k_003",
+  "suite": "ba",
+  "group": "qa7",
+  "n": 253650,
+  "bin": 262144,
+  "cluster": "ba_qa7_003"
+ },
+ {
+  "id": "ba_qa7_256k_004",
+  "suite": "ba",
+  "group": "qa7",
+  "n": 249952,
+  "bin": 262144,
+  "cluster": "ba_qa7_004"
+ },
+ {
+  "id": "ba_qa7_256k_005",
+  "suite": "ba",
+  "group": "qa7",
+  "n": 252429,
+  "bin": 262144,
+  "cluster": "ba_qa7_005"
+ },
+ {
+  "id": "ba_qa7_256k_006",
+  "suite": "ba",
+  "group": "qa7",
+  "n": 228259,
+  "bin": 262144,
+  "cluster": "ba_qa7_006"
+ },
+ {
+  "id": "ba_qa7_256k_007",
+  "suite": "ba",
+  "group": "qa7",
+  "n": 254049,
+  "bin": 262144,
+  "cluster": "ba_qa7_007"
+ },
+ {
+  "id": "ba_qa7_256k_008",
+  "suite": "ba",
+  "group": "qa7",
+  "n": 255459,
+  "bin": 262144,
+  "cluster": "ba_qa7_008"
+ },
+ {
+  "id": "ba_qa7_256k_009",
+  "suite": "ba",
+  "group": "qa7",
+  "n": 226561,
+  "bin": 262144,
+  "cluster": "ba_qa7_009"
+ },
+ {
+  "id": "ba_qa7_512k_000",
+  "suite": "ba",
+  "group": "qa7",
+  "n": 495217,
+  "bin": 524288,
+  "cluster": "ba_qa7_000"
+ },
+ {
+  "id": "ba_qa7_512k_001",
+  "suite": "ba",
+  "group": "qa7",
+  "n": 504480,
+  "bin": 524288,
+  "cluster": "ba_qa7_001"
+ },
+ {
+  "id": "ba_qa7_512k_002",
+  "suite": "ba",
+  "group": "qa7",
+  "n": 500002,
+  "bin": 524288,
+  "cluster": "ba_qa7_002"
+ },
+ {
+  "id": "ba_qa7_512k_003",
+  "suite": "ba",
+  "group": "qa7",
+  "n": 510334,
+  "bin": 524288,
+  "cluster": "ba_qa7_003"
+ },
+ {
+  "id": "ba_qa7_512k_004",
+  "suite": "ba",
+  "group": "qa7",
+  "n": 471794,
+  "bin": 524288,
+  "cluster": "ba_qa7_004"
+ },
+ {
+  "id": "ba_qa7_512k_005",
+  "suite": "ba",
+  "group": "qa7",
+  "n": 485186,
+  "bin": 524288,
+  "cluster": "ba_qa7_005"
+ },
+ {
+  "id": "ba_qa7_512k_006",
+  "suite": "ba",
+  "group": "qa7",
+  "n": 499672,
+  "bin": 524288,
+  "cluster": "ba_qa7_006"
+ },
+ {
+  "id": "ba_qa7_512k_007",
+  "suite": "ba",
+  "group": "qa7",
+  "n": 510375,
+  "bin": 524288,
+  "cluster": "ba_qa7_007"
+ },
+ {
+  "id": "ba_qa7_512k_008",
+  "suite": "ba",
+  "group": "qa7",
+  "n": 513436,
+  "bin": 524288,
+  "cluster": "ba_qa7_008"
+ },
+ {
+  "id": "ba_qa7_512k_009",
+  "suite": "ba",
+  "group": "qa7",
+  "n": 497506,
+  "bin": 524288,
+  "cluster": "ba_qa7_009"
+ },
+ {
+  "id": "ba_qa8_128k_000",
+  "suite": "ba",
+  "group": "qa8",
+  "n": 127668,
+  "bin": 131072,
+  "cluster": "ba_qa8_000"
+ },
+ {
+  "id": "ba_qa8_128k_001",
+  "suite": "ba",
+  "group": "qa8",
+  "n": 124068,
+  "bin": 131072,
+  "cluster": "ba_qa8_001"
+ },
+ {
+  "id": "ba_qa8_128k_002",
+  "suite": "ba",
+  "group": "qa8",
+  "n": 124624,
+  "bin": 131072,
+  "cluster": "ba_qa8_002"
+ },
+ {
+  "id": "ba_qa8_128k_003",
+  "suite": "ba",
+  "group": "qa8",
+  "n": 128701,
+  "bin": 131072,
+  "cluster": "ba_qa8_003"
+ },
+ {
+  "id": "ba_qa8_128k_004",
+  "suite": "ba",
+  "group": "qa8",
+  "n": 126918,
+  "bin": 131072,
+  "cluster": "ba_qa8_004"
+ },
+ {
+  "id": "ba_qa8_128k_005",
+  "suite": "ba",
+  "group": "qa8",
+  "n": 124820,
+  "bin": 131072,
+  "cluster": "ba_qa8_005"
+ },
+ {
+  "id": "ba_qa8_128k_006",
+  "suite": "ba",
+  "group": "qa8",
+  "n": 125562,
+  "bin": 131072,
+  "cluster": "ba_qa8_006"
+ },
+ {
+  "id": "ba_qa8_128k_007",
+  "suite": "ba",
+  "group": "qa8",
+  "n": 126277,
+  "bin": 131072,
+  "cluster": "ba_qa8_007"
+ },
+ {
+  "id": "ba_qa8_128k_008",
+  "suite": "ba",
+  "group": "qa8",
+  "n": 126914,
+  "bin": 131072,
+  "cluster": "ba_qa8_008"
+ },
+ {
+  "id": "ba_qa8_128k_009",
+  "suite": "ba",
+  "group": "qa8",
+  "n": 128276,
+  "bin": 131072,
+  "cluster": "ba_qa8_009"
+ },
+ {
+  "id": "ba_qa8_1M_000",
+  "suite": "ba",
+  "group": "qa8",
+  "n": 982980,
+  "bin": 1000000,
+  "cluster": "ba_qa8_000"
+ },
+ {
+  "id": "ba_qa8_1M_001",
+  "suite": "ba",
+  "group": "qa8",
+  "n": 979885,
+  "bin": 1000000,
+  "cluster": "ba_qa8_001"
+ },
+ {
+  "id": "ba_qa8_1M_002",
+  "suite": "ba",
+  "group": "qa8",
+  "n": 973136,
+  "bin": 1000000,
+  "cluster": "ba_qa8_002"
+ },
+ {
+  "id": "ba_qa8_1M_003",
+  "suite": "ba",
+  "group": "qa8",
+  "n": 977346,
+  "bin": 1000000,
+  "cluster": "ba_qa8_003"
+ },
+ {
+  "id": "ba_qa8_1M_004",
+  "suite": "ba",
+  "group": "qa8",
+  "n": 982546,
+  "bin": 1000000,
+  "cluster": "ba_qa8_004"
+ },
+ {
+  "id": "ba_qa8_1M_005",
+  "suite": "ba",
+  "group": "qa8",
+  "n": 973691,
+  "bin": 1000000,
+  "cluster": "ba_qa8_005"
+ },
+ {
+  "id": "ba_qa8_1M_006",
+  "suite": "ba",
+  "group": "qa8",
+  "n": 937994,
+  "bin": 1000000,
+  "cluster": "ba_qa8_006"
+ },
+ {
+  "id": "ba_qa8_1M_007",
+  "suite": "ba",
+  "group": "qa8",
+  "n": 984478,
+  "bin": 1000000,
+  "cluster": "ba_qa8_007"
+ },
+ {
+  "id": "ba_qa8_1M_008",
+  "suite": "ba",
+  "group": "qa8",
+  "n": 988770,
+  "bin": 1000000,
+  "cluster": "ba_qa8_008"
+ },
+ {
+  "id": "ba_qa8_1M_009",
+  "suite": "ba",
+  "group": "qa8",
+  "n": 995207,
+  "bin": 1000000,
+  "cluster": "ba_qa8_009"
+ },
+ {
+  "id": "ba_qa8_256k_000",
+  "suite": "ba",
+  "group": "qa8",
+  "n": 254832,
+  "bin": 262144,
+  "cluster": "ba_qa8_000"
+ },
+ {
+  "id": "ba_qa8_256k_001",
+  "suite": "ba",
+  "group": "qa8",
+  "n": 255826,
+  "bin": 262144,
+  "cluster": "ba_qa8_001"
+ },
+ {
+  "id": "ba_qa8_256k_002",
+  "suite": "ba",
+  "group": "qa8",
+  "n": 243580,
+  "bin": 262144,
+  "cluster": "ba_qa8_002"
+ },
+ {
+  "id": "ba_qa8_256k_003",
+  "suite": "ba",
+  "group": "qa8",
+  "n": 251555,
+  "bin": 262144,
+  "cluster": "ba_qa8_003"
+ },
+ {
+  "id": "ba_qa8_256k_004",
+  "suite": "ba",
+  "group": "qa8",
+  "n": 246148,
+  "bin": 262144,
+  "cluster": "ba_qa8_004"
+ },
+ {
+  "id": "ba_qa8_256k_005",
+  "suite": "ba",
+  "group": "qa8",
+  "n": 254905,
+  "bin": 262144,
+  "cluster": "ba_qa8_005"
+ },
+ {
+  "id": "ba_qa8_256k_006",
+  "suite": "ba",
+  "group": "qa8",
+  "n": 252679,
+  "bin": 262144,
+  "cluster": "ba_qa8_006"
+ },
+ {
+  "id": "ba_qa8_256k_007",
+  "suite": "ba",
+  "group": "qa8",
+  "n": 251208,
+  "bin": 262144,
+  "cluster": "ba_qa8_007"
+ },
+ {
+  "id": "ba_qa8_256k_008",
+  "suite": "ba",
+  "group": "qa8",
+  "n": 255443,
+  "bin": 262144,
+  "cluster": "ba_qa8_008"
+ },
+ {
+  "id": "ba_qa8_256k_009",
+  "suite": "ba",
+  "group": "qa8",
+  "n": 249323,
+  "bin": 262144,
+  "cluster": "ba_qa8_009"
+ },
+ {
+  "id": "ba_qa8_512k_000",
+  "suite": "ba",
+  "group": "qa8",
+  "n": 492954,
+  "bin": 524288,
+  "cluster": "ba_qa8_000"
+ },
+ {
+  "id": "ba_qa8_512k_001",
+  "suite": "ba",
+  "group": "qa8",
+  "n": 508522,
+  "bin": 524288,
+  "cluster": "ba_qa8_001"
+ },
+ {
+  "id": "ba_qa8_512k_002",
+  "suite": "ba",
+  "group": "qa8",
+  "n": 495458,
+  "bin": 524288,
+  "cluster": "ba_qa8_002"
+ },
+ {
+  "id": "ba_qa8_512k_003",
+  "suite": "ba",
+  "group": "qa8",
+  "n": 498176,
+  "bin": 524288,
+  "cluster": "ba_qa8_003"
+ },
+ {
+  "id": "ba_qa8_512k_004",
+  "suite": "ba",
+  "group": "qa8",
+  "n": 494240,
+  "bin": 524288,
+  "cluster": "ba_qa8_004"
+ },
+ {
+  "id": "ba_qa8_512k_005",
+  "suite": "ba",
+  "group": "qa8",
+  "n": 496367,
+  "bin": 524288,
+  "cluster": "ba_qa8_005"
+ },
+ {
+  "id": "ba_qa8_512k_006",
+  "suite": "ba",
+  "group": "qa8",
+  "n": 504956,
+  "bin": 524288,
+  "cluster": "ba_qa8_006"
+ },
+ {
+  "id": "ba_qa8_512k_007",
+  "suite": "ba",
+  "group": "qa8",
+  "n": 511369,
+  "bin": 524288,
+  "cluster": "ba_qa8_007"
+ },
+ {
+  "id": "ba_qa8_512k_008",
+  "suite": "ba",
+  "group": "qa8",
+  "n": 498308,
+  "bin": 524288,
+  "cluster": "ba_qa8_008"
+ },
+ {
+  "id": "ba_qa8_512k_009",
+  "suite": "ba",
+  "group": "qa8",
+  "n": 510453,
+  "bin": 524288,
+  "cluster": "ba_qa8_009"
+ },
+ {
+  "id": "ba_qa9_128k_000",
+  "suite": "ba",
+  "group": "qa9",
+  "n": 128833,
+  "bin": 131072,
+  "cluster": "ba_qa9_000"
+ },
+ {
+  "id": "ba_qa9_128k_001",
+  "suite": "ba",
+  "group": "qa9",
+  "n": 124960,
+  "bin": 131072,
+  "cluster": "ba_qa9_001"
+ },
+ {
+  "id": "ba_qa9_128k_002",
+  "suite": "ba",
+  "group": "qa9",
+  "n": 126928,
+  "bin": 131072,
+  "cluster": "ba_qa9_002"
+ },
+ {
+  "id": "ba_qa9_128k_003",
+  "suite": "ba",
+  "group": "qa9",
+  "n": 122828,
+  "bin": 131072,
+  "cluster": "ba_qa9_003"
+ },
+ {
+  "id": "ba_qa9_128k_004",
+  "suite": "ba",
+  "group": "qa9",
+  "n": 129319,
+  "bin": 131072,
+  "cluster": "ba_qa9_004"
+ },
+ {
+  "id": "ba_qa9_128k_005",
+  "suite": "ba",
+  "group": "qa9",
+  "n": 122364,
+  "bin": 131072,
+  "cluster": "ba_qa9_005"
+ },
+ {
+  "id": "ba_qa9_128k_006",
+  "suite": "ba",
+  "group": "qa9",
+  "n": 127287,
+  "bin": 131072,
+  "cluster": "ba_qa9_006"
+ },
+ {
+  "id": "ba_qa9_128k_007",
+  "suite": "ba",
+  "group": "qa9",
+  "n": 116094,
+  "bin": 131072,
+  "cluster": "ba_qa9_007"
+ },
+ {
+  "id": "ba_qa9_128k_008",
+  "suite": "ba",
+  "group": "qa9",
+  "n": 126469,
+  "bin": 131072,
+  "cluster": "ba_qa9_008"
+ },
+ {
+  "id": "ba_qa9_128k_009",
+  "suite": "ba",
+  "group": "qa9",
+  "n": 128051,
+  "bin": 131072,
+  "cluster": "ba_qa9_009"
+ },
+ {
+  "id": "ba_qa9_1M_000",
+  "suite": "ba",
+  "group": "qa9",
+  "n": 972241,
+  "bin": 1000000,
+  "cluster": "ba_qa9_000"
+ },
+ {
+  "id": "ba_qa9_1M_001",
+  "suite": "ba",
+  "group": "qa9",
+  "n": 976179,
+  "bin": 1000000,
+  "cluster": "ba_qa9_001"
+ },
+ {
+  "id": "ba_qa9_1M_002",
+  "suite": "ba",
+  "group": "qa9",
+  "n": 962384,
+  "bin": 1000000,
+  "cluster": "ba_qa9_002"
+ },
+ {
+  "id": "ba_qa9_1M_003",
+  "suite": "ba",
+  "group": "qa9",
+  "n": 989296,
+  "bin": 1000000,
+  "cluster": "ba_qa9_003"
+ },
+ {
+  "id": "ba_qa9_1M_004",
+  "suite": "ba",
+  "group": "qa9",
+  "n": 996225,
+  "bin": 1000000,
+  "cluster": "ba_qa9_004"
+ },
+ {
+  "id": "ba_qa9_1M_005",
+  "suite": "ba",
+  "group": "qa9",
+  "n": 985983,
+  "bin": 1000000,
+  "cluster": "ba_qa9_005"
+ },
+ {
+  "id": "ba_qa9_1M_006",
+  "suite": "ba",
+  "group": "qa9",
+  "n": 979409,
+  "bin": 1000000,
+  "cluster": "ba_qa9_006"
+ },
+ {
+  "id": "ba_qa9_1M_007",
+  "suite": "ba",
+  "group": "qa9",
+  "n": 980836,
+  "bin": 1000000,
+  "cluster": "ba_qa9_007"
+ },
+ {
+  "id": "ba_qa9_1M_008",
+  "suite": "ba",
+  "group": "qa9",
+  "n": 961182,
+  "bin": 1000000,
+  "cluster": "ba_qa9_008"
+ },
+ {
+  "id": "ba_qa9_1M_009",
+  "suite": "ba",
+  "group": "qa9",
+  "n": 979684,
+  "bin": 1000000,
+  "cluster": "ba_qa9_009"
+ },
+ {
+  "id": "ba_qa9_256k_000",
+  "suite": "ba",
+  "group": "qa9",
+  "n": 258155,
+  "bin": 262144,
+  "cluster": "ba_qa9_000"
+ },
+ {
+  "id": "ba_qa9_256k_001",
+  "suite": "ba",
+  "group": "qa9",
+  "n": 252265,
+  "bin": 262144,
+  "cluster": "ba_qa9_001"
+ },
+ {
+  "id": "ba_qa9_256k_002",
+  "suite": "ba",
+  "group": "qa9",
+  "n": 246027,
+  "bin": 262144,
+  "cluster": "ba_qa9_002"
+ },
+ {
+  "id": "ba_qa9_256k_003",
+  "suite": "ba",
+  "group": "qa9",
+  "n": 243643,
+  "bin": 262144,
+  "cluster": "ba_qa9_003"
+ },
+ {
+  "id": "ba_qa9_256k_004",
+  "suite": "ba",
+  "group": "qa9",
+  "n": 251195,
+  "bin": 262144,
+  "cluster": "ba_qa9_004"
+ },
+ {
+  "id": "ba_qa9_256k_005",
+  "suite": "ba",
+  "group": "qa9",
+  "n": 254768,
+  "bin": 262144,
+  "cluster": "ba_qa9_005"
+ },
+ {
+  "id": "ba_qa9_256k_006",
+  "suite": "ba",
+  "group": "qa9",
+  "n": 239058,
+  "bin": 262144,
+  "cluster": "ba_qa9_006"
+ },
+ {
+  "id": "ba_qa9_256k_007",
+  "suite": "ba",
+  "group": "qa9",
+  "n": 254612,
+  "bin": 262144,
+  "cluster": "ba_qa9_007"
+ },
+ {
+  "id": "ba_qa9_256k_008",
+  "suite": "ba",
+  "group": "qa9",
+  "n": 253388,
+  "bin": 262144,
+  "cluster": "ba_qa9_008"
+ },
+ {
+  "id": "ba_qa9_256k_009",
+  "suite": "ba",
+  "group": "qa9",
+  "n": 243018,
+  "bin": 262144,
+  "cluster": "ba_qa9_009"
+ },
+ {
+  "id": "ba_qa9_512k_000",
+  "suite": "ba",
+  "group": "qa9",
+  "n": 506897,
+  "bin": 524288,
+  "cluster": "ba_qa9_000"
+ },
+ {
+  "id": "ba_qa9_512k_001",
+  "suite": "ba",
+  "group": "qa9",
+  "n": 509659,
+  "bin": 524288,
+  "cluster": "ba_qa9_001"
+ },
+ {
+  "id": "ba_qa9_512k_002",
+  "suite": "ba",
+  "group": "qa9",
+  "n": 510210,
+  "bin": 524288,
+  "cluster": "ba_qa9_002"
+ },
+ {
+  "id": "ba_qa9_512k_003",
+  "suite": "ba",
+  "group": "qa9",
+  "n": 506113,
+  "bin": 524288,
+  "cluster": "ba_qa9_003"
+ },
+ {
+  "id": "ba_qa9_512k_004",
+  "suite": "ba",
+  "group": "qa9",
+  "n": 487275,
+  "bin": 524288,
+  "cluster": "ba_qa9_004"
+ },
+ {
+  "id": "ba_qa9_512k_005",
+  "suite": "ba",
+  "group": "qa9",
+  "n": 500889,
+  "bin": 524288,
+  "cluster": "ba_qa9_005"
+ },
+ {
+  "id": "ba_qa9_512k_006",
+  "suite": "ba",
+  "group": "qa9",
+  "n": 496346,
+  "bin": 524288,
+  "cluster": "ba_qa9_006"
+ },
+ {
+  "id": "ba_qa9_512k_007",
+  "suite": "ba",
+  "group": "qa9",
+  "n": 504017,
+  "bin": 524288,
+  "cluster": "ba_qa9_007"
+ },
+ {
+  "id": "ba_qa9_512k_008",
+  "suite": "ba",
+  "group": "qa9",
+  "n": 505098,
+  "bin": 524288,
+  "cluster": "ba_qa9_008"
+ },
+ {
+  "id": "ba_qa9_512k_009",
+  "suite": "ba",
+  "group": "qa9",
+  "n": 491802,
+  "bin": 524288,
+  "cluster": "ba_qa9_009"
+ },
+ {
+  "id": "lb000",
+  "suite": "lb",
+  "group": "Long In-context Learning",
+  "n": 272380,
+  "bin": 262144,
+  "cluster": "lb000"
+ },
+ {
+  "id": "lb002",
+  "suite": "lb",
+  "group": "Multi-Document QA",
+  "n": 465873,
+  "bin": 524288,
+  "cluster": "lb002"
+ },
+ {
+  "id": "lb003",
+  "suite": "lb",
+  "group": "Single-Document QA",
+  "n": 138039,
+  "bin": 131072,
+  "cluster": "lb003"
+ },
+ {
+  "id": "lb005",
+  "suite": "lb",
+  "group": "Single-Document QA",
+  "n": 141767,
+  "bin": 131072,
+  "cluster": "lb005"
+ },
+ {
+  "id": "lb007",
+  "suite": "lb",
+  "group": "Code Repository Understanding",
+  "n": 660749,
+  "bin": 524288,
+  "cluster": "lb007"
+ },
+ {
+  "id": "lb012",
+  "suite": "lb",
+  "group": "Single-Document QA",
+  "n": 325091,
+  "bin": 262144,
+  "cluster": "lb012"
+ },
+ {
+  "id": "lb014",
+  "suite": "lb",
+  "group": "Long In-context Learning",
+  "n": 170501,
+  "bin": 131072,
+  "cluster": "lb014"
+ },
+ {
+  "id": "lb016",
+  "suite": "lb",
+  "group": "Multi-Document QA",
+  "n": 230065,
+  "bin": 262144,
+  "cluster": "lb016"
+ },
+ {
+  "id": "lb017",
+  "suite": "lb",
+  "group": "Single-Document QA",
+  "n": 136973,
+  "bin": 131072,
+  "cluster": "lb017"
+ },
+ {
+  "id": "lb018",
+  "suite": "lb",
+  "group": "Multi-Document QA",
+  "n": 255575,
+  "bin": 262144,
+  "cluster": "lb018"
+ },
+ {
+  "id": "lb019",
+  "suite": "lb",
+  "group": "Multi-Document QA",
+  "n": 237316,
+  "bin": 262144,
+  "cluster": "lb019"
+ },
+ {
+  "id": "lb022",
+  "suite": "lb",
+  "group": "Long Structured Data Understanding",
+  "n": 321553,
+  "bin": 262144,
+  "cluster": "lb022"
+ },
+ {
+  "id": "lb023",
+  "suite": "lb",
+  "group": "Long In-context Learning",
+  "n": 147970,
+  "bin": 131072,
+  "cluster": "lb023"
+ },
+ {
+  "id": "lb028",
+  "suite": "lb",
+  "group": "Multi-Document QA",
+  "n": 429509,
+  "bin": 524288,
+  "cluster": "lb028"
+ },
+ {
+  "id": "lb031",
+  "suite": "lb",
+  "group": "Single-Document QA",
+  "n": 352928,
+  "bin": 262144,
+  "cluster": "lb031"
+ },
+ {
+  "id": "lb032",
+  "suite": "lb",
+  "group": "Long Structured Data Understanding",
+  "n": 178498,
+  "bin": 131072,
+  "cluster": "lb032"
+ },
+ {
+  "id": "lb034",
+  "suite": "lb",
+  "group": "Multi-Document QA",
+  "n": 211780,
+  "bin": 262144,
+  "cluster": "lb034"
+ },
+ {
+  "id": "lb037",
+  "suite": "lb",
+  "group": "Multi-Document QA",
+  "n": 201212,
+  "bin": 262144,
+  "cluster": "lb037"
+ },
+ {
+  "id": "lb042",
+  "suite": "lb",
+  "group": "Long In-context Learning",
+  "n": 148089,
+  "bin": 131072,
+  "cluster": "lb042"
+ },
+ {
+  "id": "lb044",
+  "suite": "lb",
+  "group": "Long Structured Data Understanding",
+  "n": 130741,
+  "bin": 131072,
+  "cluster": "lb044"
+ },
+ {
+  "id": "lb045",
+  "suite": "lb",
+  "group": "Single-Document QA",
+  "n": 309847,
+  "bin": 262144,
+  "cluster": "lb045"
+ },
+ {
+  "id": "lb046",
+  "suite": "lb",
+  "group": "Long In-context Learning",
+  "n": 622371,
+  "bin": 524288,
+  "cluster": "lb046"
+ },
+ {
+  "id": "lb053",
+  "suite": "lb",
+  "group": "Long In-context Learning",
+  "n": 272339,
+  "bin": 262144,
+  "cluster": "lb053"
+ },
+ {
+  "id": "lb057",
+  "suite": "lb",
+  "group": "Long Structured Data Understanding",
+  "n": 471773,
+  "bin": 524288,
+  "cluster": "lb057"
+ },
+ {
+  "id": "lb058",
+  "suite": "lb",
+  "group": "Code Repository Understanding",
+  "n": 388662,
+  "bin": 524288,
+  "cluster": "lb058"
+ },
+ {
+  "id": "lb062",
+  "suite": "lb",
+  "group": "Single-Document QA",
+  "n": 171460,
+  "bin": 131072,
+  "cluster": "lb062"
+ },
+ {
+  "id": "lb064",
+  "suite": "lb",
+  "group": "Single-Document QA",
+  "n": 162904,
+  "bin": 131072,
+  "cluster": "lb064"
+ },
+ {
+  "id": "lb068",
+  "suite": "lb",
+  "group": "Single-Document QA",
+  "n": 132398,
+  "bin": 131072,
+  "cluster": "lb068"
+ },
+ {
+  "id": "lb069",
+  "suite": "lb",
+  "group": "Multi-Document QA",
+  "n": 159337,
+  "bin": 131072,
+  "cluster": "lb069"
+ },
+ {
+  "id": "lb070",
+  "suite": "lb",
+  "group": "Single-Document QA",
+  "n": 196263,
+  "bin": 262144,
+  "cluster": "lb070"
+ },
+ {
+  "id": "lb076",
+  "suite": "lb",
+  "group": "Multi-Document QA",
+  "n": 205202,
+  "bin": 262144,
+  "cluster": "lb076"
+ },
+ {
+  "id": "lb082",
+  "suite": "lb",
+  "group": "Long Structured Data Understanding",
+  "n": 174447,
+  "bin": 131072,
+  "cluster": "lb082"
+ },
+ {
+  "id": "lb084",
+  "suite": "lb",
+  "group": "Long In-context Learning",
+  "n": 304547,
+  "bin": 262144,
+  "cluster": "lb084"
+ },
+ {
+  "id": "lb093",
+  "suite": "lb",
+  "group": "Multi-Document QA",
+  "n": 192631,
+  "bin": 262144,
+  "cluster": "lb093"
+ },
+ {
+  "id": "lb094",
+  "suite": "lb",
+  "group": "Multi-Document QA",
+  "n": 129925,
+  "bin": 131072,
+  "cluster": "lb094"
+ },
+ {
+  "id": "lb096",
+  "suite": "lb",
+  "group": "Single-Document QA",
+  "n": 275578,
+  "bin": 262144,
+  "cluster": "lb096"
+ },
+ {
+  "id": "lb101",
+  "suite": "lb",
+  "group": "Multi-Document QA",
+  "n": 191113,
+  "bin": 262144,
+  "cluster": "lb101"
+ },
+ {
+  "id": "lb102",
+  "suite": "lb",
+  "group": "Long In-context Learning",
+  "n": 383492,
+  "bin": 524288,
+  "cluster": "lb102"
+ },
+ {
+  "id": "lb104",
+  "suite": "lb",
+  "group": "Long In-context Learning",
+  "n": 147955,
+  "bin": 131072,
+  "cluster": "lb104"
+ },
+ {
+  "id": "lb107",
+  "suite": "lb",
+  "group": "Single-Document QA",
+  "n": 217772,
+  "bin": 262144,
+  "cluster": "lb107"
+ },
+ {
+  "id": "lb108",
+  "suite": "lb",
+  "group": "Long In-context Learning",
+  "n": 250342,
+  "bin": 262144,
+  "cluster": "lb108"
+ },
+ {
+  "id": "lb111",
+  "suite": "lb",
+  "group": "Multi-Document QA",
+  "n": 208833,
+  "bin": 262144,
+  "cluster": "lb111"
+ },
+ {
+  "id": "lb113",
+  "suite": "lb",
+  "group": "Long Structured Data Understanding",
+  "n": 249762,
+  "bin": 262144,
+  "cluster": "lb113"
+ },
+ {
+  "id": "lb115",
+  "suite": "lb",
+  "group": "Single-Document QA",
+  "n": 487187,
+  "bin": 524288,
+  "cluster": "lb115"
+ },
+ {
+  "id": "lb116",
+  "suite": "lb",
+  "group": "Long Structured Data Understanding",
+  "n": 437104,
+  "bin": 524288,
+  "cluster": "lb116"
+ },
+ {
+  "id": "lb120",
+  "suite": "lb",
+  "group": "Multi-Document QA",
+  "n": 276954,
+  "bin": 262144,
+  "cluster": "lb120"
+ },
+ {
+  "id": "lb124",
+  "suite": "lb",
+  "group": "Code Repository Understanding",
+  "n": 450476,
+  "bin": 524288,
+  "cluster": "lb124"
+ },
+ {
+  "id": "lb127",
+  "suite": "lb",
+  "group": "Single-Document QA",
+  "n": 342193,
+  "bin": 262144,
+  "cluster": "lb127"
+ },
+ {
+  "id": "lb129",
+  "suite": "lb",
+  "group": "Long In-context Learning",
+  "n": 272349,
+  "bin": 262144,
+  "cluster": "lb129"
+ },
+ {
+  "id": "lb132",
+  "suite": "lb",
+  "group": "Long Structured Data Understanding",
+  "n": 174441,
+  "bin": 131072,
+  "cluster": "lb132"
+ },
+ {
+  "id": "lb138",
+  "suite": "lb",
+  "group": "Single-Document QA",
+  "n": 583425,
+  "bin": 524288,
+  "cluster": "lb138"
+ },
+ {
+  "id": "lb140",
+  "suite": "lb",
+  "group": "Code Repository Understanding",
+  "n": 290225,
+  "bin": 262144,
+  "cluster": "lb140"
+ },
+ {
+  "id": "lb142",
+  "suite": "lb",
+  "group": "Long In-context Learning",
+  "n": 802537,
+  "bin": 1000000,
+  "cluster": "lb142"
+ },
+ {
+  "id": "lb147",
+  "suite": "lb",
+  "group": "Single-Document QA",
+  "n": 874557,
+  "bin": 1000000,
+  "cluster": "lb147"
+ },
+ {
+  "id": "lb148",
+  "suite": "lb",
+  "group": "Single-Document QA",
+  "n": 459658,
+  "bin": 524288,
+  "cluster": "lb148"
+ },
+ {
+  "id": "lb151",
+  "suite": "lb",
+  "group": "Long In-context Learning",
+  "n": 272358,
+  "bin": 262144,
+  "cluster": "lb151"
+ },
+ {
+  "id": "lb154",
+  "suite": "lb",
+  "group": "Long Structured Data Understanding",
+  "n": 306687,
+  "bin": 262144,
+  "cluster": "lb154"
+ },
+ {
+  "id": "lb156",
+  "suite": "lb",
+  "group": "Long Structured Data Understanding",
+  "n": 130194,
+  "bin": 131072,
+  "cluster": "lb156"
+ },
+ {
+  "id": "lb158",
+  "suite": "lb",
+  "group": "Multi-Document QA",
+  "n": 166597,
+  "bin": 131072,
+  "cluster": "lb158"
+ },
+ {
+  "id": "lb159",
+  "suite": "lb",
+  "group": "Code Repository Understanding",
+  "n": 407193,
+  "bin": 524288,
+  "cluster": "lb159"
+ },
+ {
+  "id": "lb161",
+  "suite": "lb",
+  "group": "Single-Document QA",
+  "n": 185980,
+  "bin": 262144,
+  "cluster": "lb161"
+ },
+ {
+  "id": "lb167",
+  "suite": "lb",
+  "group": "Long In-context Learning",
+  "n": 140378,
+  "bin": 131072,
+  "cluster": "lb167"
+ },
+ {
+  "id": "lb168",
+  "suite": "lb",
+  "group": "Multi-Document QA",
+  "n": 382372,
+  "bin": 524288,
+  "cluster": "lb168"
+ },
+ {
+  "id": "lb172",
+  "suite": "lb",
+  "group": "Single-Document QA",
+  "n": 133298,
+  "bin": 131072,
+  "cluster": "lb172"
+ },
+ {
+  "id": "lb174",
+  "suite": "lb",
+  "group": "Long Structured Data Understanding",
+  "n": 414860,
+  "bin": 524288,
+  "cluster": "lb174"
+ },
+ {
+  "id": "lb178",
+  "suite": "lb",
+  "group": "Long In-context Learning",
+  "n": 383450,
+  "bin": 524288,
+  "cluster": "lb178"
+ },
+ {
+  "id": "lb180",
+  "suite": "lb",
+  "group": "Multi-Document QA",
+  "n": 141540,
+  "bin": 131072,
+  "cluster": "lb180"
+ },
+ {
+  "id": "lb182",
+  "suite": "lb",
+  "group": "Long Structured Data Understanding",
+  "n": 131469,
+  "bin": 131072,
+  "cluster": "lb182"
+ },
+ {
+  "id": "lb184",
+  "suite": "lb",
+  "group": "Long In-context Learning",
+  "n": 272370,
+  "bin": 262144,
+  "cluster": "lb184"
+ },
+ {
+  "id": "lb186",
+  "suite": "lb",
+  "group": "Single-Document QA",
+  "n": 215379,
+  "bin": 262144,
+  "cluster": "lb186"
+ },
+ {
+  "id": "lb191",
+  "suite": "lb",
+  "group": "Code Repository Understanding",
+  "n": 568580,
+  "bin": 524288,
+  "cluster": "lb191"
+ },
+ {
+  "id": "lb192",
+  "suite": "lb",
+  "group": "Long Structured Data Understanding",
+  "n": 129901,
+  "bin": 131072,
+  "cluster": "lb192"
+ },
+ {
+  "id": "lb193",
+  "suite": "lb",
+  "group": "Code Repository Understanding",
+  "n": 709589,
+  "bin": 524288,
+  "cluster": "lb193"
+ },
+ {
+  "id": "lb194",
+  "suite": "lb",
+  "group": "Single-Document QA",
+  "n": 164247,
+  "bin": 131072,
+  "cluster": "lb194"
+ },
+ {
+  "id": "lb195",
+  "suite": "lb",
+  "group": "Single-Document QA",
+  "n": 205599,
+  "bin": 262144,
+  "cluster": "lb195"
+ },
+ {
+  "id": "lb198",
+  "suite": "lb",
+  "group": "Single-Document QA",
+  "n": 519713,
+  "bin": 524288,
+  "cluster": "lb198"
+ },
+ {
+  "id": "lb203",
+  "suite": "lb",
+  "group": "Single-Document QA",
+  "n": 169619,
+  "bin": 131072,
+  "cluster": "lb203"
+ },
+ {
+  "id": "lb204",
+  "suite": "lb",
+  "group": "Long Structured Data Understanding",
+  "n": 150569,
+  "bin": 131072,
+  "cluster": "lb204"
+ },
+ {
+  "id": "lb205",
+  "suite": "lb",
+  "group": "Long In-context Learning",
+  "n": 362343,
+  "bin": 262144,
+  "cluster": "lb205"
+ },
+ {
+  "id": "lb206",
+  "suite": "lb",
+  "group": "Single-Document QA",
+  "n": 151788,
+  "bin": 131072,
+  "cluster": "lb206"
+ },
+ {
+  "id": "lb212",
+  "suite": "lb",
+  "group": "Single-Document QA",
+  "n": 671769,
+  "bin": 524288,
+  "cluster": "lb212"
+ },
+ {
+  "id": "lb217",
+  "suite": "lb",
+  "group": "Single-Document QA",
+  "n": 557788,
+  "bin": 524288,
+  "cluster": "lb217"
+ },
+ {
+  "id": "lb218",
+  "suite": "lb",
+  "group": "Single-Document QA",
+  "n": 194826,
+  "bin": 262144,
+  "cluster": "lb218"
+ },
+ {
+  "id": "lb223",
+  "suite": "lb",
+  "group": "Multi-Document QA",
+  "n": 231830,
+  "bin": 262144,
+  "cluster": "lb223"
+ },
+ {
+  "id": "lb227",
+  "suite": "lb",
+  "group": "Multi-Document QA",
+  "n": 344730,
+  "bin": 262144,
+  "cluster": "lb227"
+ },
+ {
+  "id": "lb228",
+  "suite": "lb",
+  "group": "Long Structured Data Understanding",
+  "n": 181225,
+  "bin": 131072,
+  "cluster": "lb228"
+ },
+ {
+  "id": "lb231",
+  "suite": "lb",
+  "group": "Long In-context Learning",
+  "n": 147998,
+  "bin": 131072,
+  "cluster": "lb231"
+ },
+ {
+  "id": "lb233",
+  "suite": "lb",
+  "group": "Single-Document QA",
+  "n": 429178,
+  "bin": 524288,
+  "cluster": "lb233"
+ },
+ {
+  "id": "lb240",
+  "suite": "lb",
+  "group": "Multi-Document QA",
+  "n": 225371,
+  "bin": 262144,
+  "cluster": "lb240"
+ },
+ {
+  "id": "lb244",
+  "suite": "lb",
+  "group": "Single-Document QA",
+  "n": 141957,
+  "bin": 131072,
+  "cluster": "lb244"
+ },
+ {
+  "id": "lb253",
+  "suite": "lb",
+  "group": "Long In-context Learning",
+  "n": 141067,
+  "bin": 131072,
+  "cluster": "lb253"
+ },
+ {
+  "id": "lb262",
+  "suite": "lb",
+  "group": "Code Repository Understanding",
+  "n": 658152,
+  "bin": 524288,
+  "cluster": "lb262"
+ },
+ {
+  "id": "lb264",
+  "suite": "lb",
+  "group": "Single-Document QA",
+  "n": 351301,
+  "bin": 262144,
+  "cluster": "lb264"
+ },
+ {
+  "id": "lb266",
+  "suite": "lb",
+  "group": "Long Structured Data Understanding",
+  "n": 143330,
+  "bin": 131072,
+  "cluster": "lb266"
+ },
+ {
+  "id": "lb270",
+  "suite": "lb",
+  "group": "Long Structured Data Understanding",
+  "n": 589071,
+  "bin": 524288,
+  "cluster": "lb270"
+ },
+ {
+  "id": "lb274",
+  "suite": "lb",
+  "group": "Single-Document QA",
+  "n": 148370,
+  "bin": 131072,
+  "cluster": "lb274"
+ },
+ {
+  "id": "lb277",
+  "suite": "lb",
+  "group": "Single-Document QA",
+  "n": 172854,
+  "bin": 131072,
+  "cluster": "lb277"
+ },
+ {
+  "id": "lb279",
+  "suite": "lb",
+  "group": "Long In-context Learning",
+  "n": 239417,
+  "bin": 262144,
+  "cluster": "lb279"
+ },
+ {
+  "id": "lb283",
+  "suite": "lb",
+  "group": "Multi-Document QA",
+  "n": 560037,
+  "bin": 524288,
+  "cluster": "lb283"
+ },
+ {
+  "id": "lb284",
+  "suite": "lb",
+  "group": "Single-Document QA",
+  "n": 133651,
+  "bin": 131072,
+  "cluster": "lb284"
+ },
+ {
+  "id": "lb286",
+  "suite": "lb",
+  "group": "Single-Document QA",
+  "n": 202328,
+  "bin": 262144,
+  "cluster": "lb286"
+ },
+ {
+  "id": "lb290",
+  "suite": "lb",
+  "group": "Long In-context Learning",
+  "n": 155359,
+  "bin": 131072,
+  "cluster": "lb290"
+ },
+ {
+  "id": "lb297",
+  "suite": "lb",
+  "group": "Long In-context Learning",
+  "n": 305923,
+  "bin": 262144,
+  "cluster": "lb297"
+ },
+ {
+  "id": "lb299",
+  "suite": "lb",
+  "group": "Multi-Document QA",
+  "n": 145142,
+  "bin": 131072,
+  "cluster": "lb299"
+ },
+ {
+  "id": "lb300",
+  "suite": "lb",
+  "group": "Long Structured Data Understanding",
+  "n": 138843,
+  "bin": 131072,
+  "cluster": "lb300"
+ },
+ {
+  "id": "lb302",
+  "suite": "lb",
+  "group": "Long Structured Data Understanding",
+  "n": 201906,
+  "bin": 262144,
+  "cluster": "lb302"
+ },
+ {
+  "id": "lb307",
+  "suite": "lb",
+  "group": "Long Structured Data Understanding",
+  "n": 185696,
+  "bin": 262144,
+  "cluster": "lb307"
+ },
+ {
+  "id": "lb314",
+  "suite": "lb",
+  "group": "Long In-context Learning",
+  "n": 148842,
+  "bin": 131072,
+  "cluster": "lb314"
+ },
+ {
+  "id": "lb321",
+  "suite": "lb",
+  "group": "Code Repository Understanding",
+  "n": 161391,
+  "bin": 131072,
+  "cluster": "lb321"
+ },
+ {
+  "id": "lb322",
+  "suite": "lb",
+  "group": "Code Repository Understanding",
+  "n": 202480,
+  "bin": 262144,
+  "cluster": "lb322"
+ },
+ {
+  "id": "lb330",
+  "suite": "lb",
+  "group": "Multi-Document QA",
+  "n": 131090,
+  "bin": 131072,
+  "cluster": "lb330"
+ },
+ {
+  "id": "lb331",
+  "suite": "lb",
+  "group": "Multi-Document QA",
+  "n": 407486,
+  "bin": 524288,
+  "cluster": "lb331"
+ },
+ {
+  "id": "lb335",
+  "suite": "lb",
+  "group": "Long Structured Data Understanding",
+  "n": 1018752,
+  "bin": 1000000,
+  "cluster": "lb335"
+ },
+ {
+  "id": "lb342",
+  "suite": "lb",
+  "group": "Long In-context Learning",
+  "n": 148041,
+  "bin": 131072,
+  "cluster": "lb342"
+ },
+ {
+  "id": "lb346",
+  "suite": "lb",
+  "group": "Single-Document QA",
+  "n": 171906,
+  "bin": 131072,
+  "cluster": "lb346"
+ },
+ {
+  "id": "lb350",
+  "suite": "lb",
+  "group": "Code Repository Understanding",
+  "n": 755253,
+  "bin": 1000000,
+  "cluster": "lb350"
+ },
+ {
+  "id": "lb351",
+  "suite": "lb",
+  "group": "Multi-Document QA",
+  "n": 221576,
+  "bin": 262144,
+  "cluster": "lb351"
+ },
+ {
+  "id": "lb360",
+  "suite": "lb",
+  "group": "Long Structured Data Understanding",
+  "n": 315757,
+  "bin": 262144,
+  "cluster": "lb360"
+ },
+ {
+  "id": "lb361",
+  "suite": "lb",
+  "group": "Multi-Document QA",
+  "n": 215294,
+  "bin": 262144,
+  "cluster": "lb361"
+ },
+ {
+  "id": "lb374",
+  "suite": "lb",
+  "group": "Long In-context Learning",
+  "n": 166059,
+  "bin": 131072,
+  "cluster": "lb374"
+ },
+ {
+  "id": "lb376",
+  "suite": "lb",
+  "group": "Long In-context Learning",
+  "n": 230701,
+  "bin": 262144,
+  "cluster": "lb376"
+ },
+ {
+  "id": "lb381",
+  "suite": "lb",
+  "group": "Multi-Document QA",
+  "n": 141880,
+  "bin": 131072,
+  "cluster": "lb381"
+ },
+ {
+  "id": "lb384",
+  "suite": "lb",
+  "group": "Long In-context Learning",
+  "n": 272389,
+  "bin": 262144,
+  "cluster": "lb384"
+ },
+ {
+  "id": "lb385",
+  "suite": "lb",
+  "group": "Single-Document QA",
+  "n": 187737,
+  "bin": 262144,
+  "cluster": "lb385"
+ },
+ {
+  "id": "lb388",
+  "suite": "lb",
+  "group": "Single-Document QA",
+  "n": 164373,
+  "bin": 131072,
+  "cluster": "lb388"
+ },
+ {
+  "id": "lb392",
+  "suite": "lb",
+  "group": "Long In-context Learning",
+  "n": 272383,
+  "bin": 262144,
+  "cluster": "lb392"
+ },
+ {
+  "id": "lb394",
+  "suite": "lb",
+  "group": "Multi-Document QA",
+  "n": 372276,
+  "bin": 524288,
+  "cluster": "lb394"
+ },
+ {
+  "id": "lb395",
+  "suite": "lb",
+  "group": "Long In-context Learning",
+  "n": 994055,
+  "bin": 1000000,
+  "cluster": "lb395"
+ },
+ {
+  "id": "lb405",
+  "suite": "lb",
+  "group": "Multi-Document QA",
+  "n": 870494,
+  "bin": 1000000,
+  "cluster": "lb405"
+ },
+ {
+  "id": "lb406",
+  "suite": "lb",
+  "group": "Single-Document QA",
+  "n": 182229,
+  "bin": 131072,
+  "cluster": "lb406"
+ },
+ {
+  "id": "lb409",
+  "suite": "lb",
+  "group": "Single-Document QA",
+  "n": 201719,
+  "bin": 262144,
+  "cluster": "lb409"
+ },
+ {
+  "id": "lb410",
+  "suite": "lb",
+  "group": "Multi-Document QA",
+  "n": 335749,
+  "bin": 262144,
+  "cluster": "lb410"
+ },
+ {
+  "id": "lb411",
+  "suite": "lb",
+  "group": "Single-Document QA",
+  "n": 149085,
+  "bin": 131072,
+  "cluster": "lb411"
+ },
+ {
+  "id": "lb413",
+  "suite": "lb",
+  "group": "Multi-Document QA",
+  "n": 130043,
+  "bin": 131072,
+  "cluster": "lb413"
+ },
+ {
+  "id": "lb417",
+  "suite": "lb",
+  "group": "Multi-Document QA",
+  "n": 218948,
+  "bin": 262144,
+  "cluster": "lb417"
+ },
+ {
+  "id": "lb419",
+  "suite": "lb",
+  "group": "Code Repository Understanding",
+  "n": 185466,
+  "bin": 262144,
+  "cluster": "lb419"
+ },
+ {
+  "id": "lb423",
+  "suite": "lb",
+  "group": "Multi-Document QA",
+  "n": 619265,
+  "bin": 524288,
+  "cluster": "lb423"
+ },
+ {
+  "id": "lb426",
+  "suite": "lb",
+  "group": "Single-Document QA",
+  "n": 172473,
+  "bin": 131072,
+  "cluster": "lb426"
+ },
+ {
+  "id": "lb429",
+  "suite": "lb",
+  "group": "Multi-Document QA",
+  "n": 171943,
+  "bin": 131072,
+  "cluster": "lb429"
+ },
+ {
+  "id": "lb430",
+  "suite": "lb",
+  "group": "Long In-context Learning",
+  "n": 151985,
+  "bin": 131072,
+  "cluster": "lb430"
+ },
+ {
+  "id": "lb432",
+  "suite": "lb",
+  "group": "Multi-Document QA",
+  "n": 188616,
+  "bin": 262144,
+  "cluster": "lb432"
+ },
+ {
+  "id": "lb442",
+  "suite": "lb",
+  "group": "Code Repository Understanding",
+  "n": 257925,
+  "bin": 262144,
+  "cluster": "lb442"
+ },
+ {
+  "id": "lb447",
+  "suite": "lb",
+  "group": "Code Repository Understanding",
+  "n": 879393,
+  "bin": 1000000,
+  "cluster": "lb447"
+ },
+ {
+  "id": "lb454",
+  "suite": "lb",
+  "group": "Single-Document QA",
+  "n": 189795,
+  "bin": 262144,
+  "cluster": "lb454"
+ },
+ {
+  "id": "lb455",
+  "suite": "lb",
+  "group": "Code Repository Understanding",
+  "n": 359996,
+  "bin": 262144,
+  "cluster": "lb455"
+ },
+ {
+  "id": "lb458",
+  "suite": "lb",
+  "group": "Single-Document QA",
+  "n": 195982,
+  "bin": 262144,
+  "cluster": "lb458"
+ },
+ {
+  "id": "lb459",
+  "suite": "lb",
+  "group": "Single-Document QA",
+  "n": 151455,
+  "bin": 131072,
+  "cluster": "lb459"
+ },
+ {
+  "id": "lb460",
+  "suite": "lb",
+  "group": "Long In-context Learning",
+  "n": 272346,
+  "bin": 262144,
+  "cluster": "lb460"
+ },
+ {
+  "id": "lb462",
+  "suite": "lb",
+  "group": "Code Repository Understanding",
+  "n": 419751,
+  "bin": 524288,
+  "cluster": "lb462"
+ },
+ {
+  "id": "lb467",
+  "suite": "lb",
+  "group": "Single-Document QA",
+  "n": 175452,
+  "bin": 131072,
+  "cluster": "lb467"
+ },
+ {
+  "id": "lb468",
+  "suite": "lb",
+  "group": "Single-Document QA",
+  "n": 311971,
+  "bin": 262144,
+  "cluster": "lb468"
+ },
+ {
+  "id": "lb470",
+  "suite": "lb",
+  "group": "Single-Document QA",
+  "n": 524003,
+  "bin": 524288,
+  "cluster": "lb470"
+ },
+ {
+  "id": "lb478",
+  "suite": "lb",
+  "group": "Long Structured Data Understanding",
+  "n": 162039,
+  "bin": 131072,
+  "cluster": "lb478"
+ },
+ {
+  "id": "lb480",
+  "suite": "lb",
+  "group": "Single-Document QA",
+  "n": 149236,
+  "bin": 131072,
+  "cluster": "lb480"
+ },
+ {
+  "id": "lb485",
+  "suite": "lb",
+  "group": "Long In-context Learning",
+  "n": 180345,
+  "bin": 131072,
+  "cluster": "lb485"
+ },
+ {
+  "id": "lb488",
+  "suite": "lb",
+  "group": "Single-Document QA",
+  "n": 181770,
+  "bin": 131072,
+  "cluster": "lb488"
+ },
+ {
+  "id": "lb491",
+  "suite": "lb",
+  "group": "Single-Document QA",
+  "n": 174653,
+  "bin": 131072,
+  "cluster": "lb491"
+ },
+ {
+  "id": "lb493",
+  "suite": "lb",
+  "group": "Multi-Document QA",
+  "n": 223367,
+  "bin": 262144,
+  "cluster": "lb493"
+ },
+ {
+  "id": "lb496",
+  "suite": "lb",
+  "group": "Long In-context Learning",
+  "n": 272343,
+  "bin": 262144,
+  "cluster": "lb496"
+ },
+ {
+  "id": "lb498",
+  "suite": "lb",
+  "group": "Long Structured Data Understanding",
+  "n": 353601,
+  "bin": 262144,
+  "cluster": "lb498"
+ },
+ {
+  "id": "lb501",
+  "suite": "lb",
+  "group": "Multi-Document QA",
+  "n": 216174,
+  "bin": 262144,
+  "cluster": "lb501"
+ },
+ {
+  "id": "lmm008",
+  "suite": "lm",
+  "group": "single-session-user",
+  "n": 1009738,
+  "bin": 1000000,
+  "cluster": "lmm008"
+ },
+ {
+  "id": "lmm011",
+  "suite": "lm",
+  "group": "single-session-user",
+  "n": 1009097,
+  "bin": 1000000,
+  "cluster": "lmm011"
+ },
+ {
+  "id": "lmm015",
+  "suite": "lm",
+  "group": "single-session-user",
+  "n": 1009493,
+  "bin": 1000000,
+  "cluster": "lmm015"
+ },
+ {
+  "id": "lmm017",
+  "suite": "lm",
+  "group": "single-session-user",
+  "n": 977530,
+  "bin": 1000000,
+  "cluster": "lmm017"
+ },
+ {
+  "id": "lmm025",
+  "suite": "lm",
+  "group": "single-session-user",
+  "n": 1008417,
+  "bin": 1000000,
+  "cluster": "lmm025"
+ },
+ {
+  "id": "lmm030",
+  "suite": "lm",
+  "group": "single-session-user",
+  "n": 1008099,
+  "bin": 1000000,
+  "cluster": "lmm030"
+ },
+ {
+  "id": "lmm042",
+  "suite": "lm",
+  "group": "single-session-user",
+  "n": 1009681,
+  "bin": 1000000,
+  "cluster": "lmm042"
+ },
+ {
+  "id": "lmm043",
+  "suite": "lm",
+  "group": "single-session-user",
+  "n": 1008430,
+  "bin": 1000000,
+  "cluster": "lmm043"
+ },
+ {
+  "id": "lmm047",
+  "suite": "lm",
+  "group": "single-session-user",
+  "n": 1009709,
+  "bin": 1000000,
+  "cluster": "lmm047"
+ },
+ {
+  "id": "lmm049",
+  "suite": "lm",
+  "group": "single-session-user",
+  "n": 1007392,
+  "bin": 1000000,
+  "cluster": "lmm049"
+ },
+ {
+  "id": "lmm050",
+  "suite": "lm",
+  "group": "single-session-user",
+  "n": 1006922,
+  "bin": 1000000,
+  "cluster": "lmm050"
+ },
+ {
+  "id": "lmm052",
+  "suite": "lm",
+  "group": "single-session-user",
+  "n": 1006704,
+  "bin": 1000000,
+  "cluster": "lmm052"
+ },
+ {
+  "id": "lmm056",
+  "suite": "lm",
+  "group": "single-session-user",
+  "n": 1009000,
+  "bin": 1000000,
+  "cluster": "lmm056"
+ },
+ {
+  "id": "lmm058",
+  "suite": "lm",
+  "group": "single-session-user",
+  "n": 1008175,
+  "bin": 1000000,
+  "cluster": "lmm058"
+ },
+ {
+  "id": "lmm065",
+  "suite": "lm",
+  "group": "abstention",
+  "n": 1009037,
+  "bin": 1000000,
+  "cluster": "lmm065"
+ },
+ {
+  "id": "lmm068",
+  "suite": "lm",
+  "group": "abstention",
+  "n": 1009328,
+  "bin": 1000000,
+  "cluster": "lmm068"
+ },
+ {
+  "id": "lmm071",
+  "suite": "lm",
+  "group": "multi-session",
+  "n": 1007675,
+  "bin": 1000000,
+  "cluster": "lmm071"
+ },
+ {
+  "id": "lmm086",
+  "suite": "lm",
+  "group": "multi-session",
+  "n": 1008029,
+  "bin": 1000000,
+  "cluster": "lmm086"
+ },
+ {
+  "id": "lmm102",
+  "suite": "lm",
+  "group": "multi-session",
+  "n": 1009116,
+  "bin": 1000000,
+  "cluster": "lmm102"
+ },
+ {
+  "id": "lmm103",
+  "suite": "lm",
+  "group": "multi-session",
+  "n": 1007083,
+  "bin": 1000000,
+  "cluster": "lmm103"
+ },
+ {
+  "id": "lmm109",
+  "suite": "lm",
+  "group": "multi-session",
+  "n": 1009125,
+  "bin": 1000000,
+  "cluster": "lmm109"
+ },
+ {
+  "id": "lmm115",
+  "suite": "lm",
+  "group": "multi-session",
+  "n": 1009942,
+  "bin": 1000000,
+  "cluster": "lmm115"
+ },
+ {
+  "id": "lmm116",
+  "suite": "lm",
+  "group": "multi-session",
+  "n": 1009163,
+  "bin": 1000000,
+  "cluster": "lmm116"
+ },
+ {
+  "id": "lmm126",
+  "suite": "lm",
+  "group": "abstention",
+  "n": 1009598,
+  "bin": 1000000,
+  "cluster": "lmm126"
+ },
+ {
+  "id": "lmm128",
+  "suite": "lm",
+  "group": "abstention",
+  "n": 1006918,
+  "bin": 1000000,
+  "cluster": "lmm128"
+ },
+ {
+  "id": "lmm131",
+  "suite": "lm",
+  "group": "abstention",
+  "n": 1009561,
+  "bin": 1000000,
+  "cluster": "lmm131"
+ },
+ {
+  "id": "lmm132",
+  "suite": "lm",
+  "group": "single-session-preference",
+  "n": 1008243,
+  "bin": 1000000,
+  "cluster": "lmm132"
+ },
+ {
+  "id": "lmm133",
+  "suite": "lm",
+  "group": "single-session-preference",
+  "n": 1009065,
+  "bin": 1000000,
+  "cluster": "lmm133"
+ },
+ {
+  "id": "lmm138",
+  "suite": "lm",
+  "group": "single-session-preference",
+  "n": 992569,
+  "bin": 1000000,
+  "cluster": "lmm138"
+ },
+ {
+  "id": "lmm139",
+  "suite": "lm",
+  "group": "single-session-preference",
+  "n": 1007119,
+  "bin": 1000000,
+  "cluster": "lmm139"
+ },
+ {
+  "id": "lmm141",
+  "suite": "lm",
+  "group": "single-session-preference",
+  "n": 1007974,
+  "bin": 1000000,
+  "cluster": "lmm141"
+ },
+ {
+  "id": "lmm143",
+  "suite": "lm",
+  "group": "single-session-preference",
+  "n": 1009587,
+  "bin": 1000000,
+  "cluster": "lmm143"
+ },
+ {
+  "id": "lmm144",
+  "suite": "lm",
+  "group": "single-session-preference",
+  "n": 1009210,
+  "bin": 1000000,
+  "cluster": "lmm144"
+ },
+ {
+  "id": "lmm147",
+  "suite": "lm",
+  "group": "single-session-preference",
+  "n": 1008012,
+  "bin": 1000000,
+  "cluster": "lmm147"
+ },
+ {
+  "id": "lmm149",
+  "suite": "lm",
+  "group": "single-session-preference",
+  "n": 1007532,
+  "bin": 1000000,
+  "cluster": "lmm149"
+ },
+ {
+  "id": "lmm150",
+  "suite": "lm",
+  "group": "single-session-preference",
+  "n": 1008524,
+  "bin": 1000000,
+  "cluster": "lmm150"
+ },
+ {
+  "id": "lmm151",
+  "suite": "lm",
+  "group": "single-session-preference",
+  "n": 1009547,
+  "bin": 1000000,
+  "cluster": "lmm151"
+ },
+ {
+  "id": "lmm152",
+  "suite": "lm",
+  "group": "single-session-preference",
+  "n": 1008723,
+  "bin": 1000000,
+  "cluster": "lmm152"
+ },
+ {
+  "id": "lmm158",
+  "suite": "lm",
+  "group": "single-session-preference",
+  "n": 1008864,
+  "bin": 1000000,
+  "cluster": "lmm158"
+ },
+ {
+  "id": "lmm160",
+  "suite": "lm",
+  "group": "single-session-preference",
+  "n": 1008136,
+  "bin": 1000000,
+  "cluster": "lmm160"
+ },
+ {
+  "id": "lmm175",
+  "suite": "lm",
+  "group": "multi-session",
+  "n": 1007792,
+  "bin": 1000000,
+  "cluster": "lmm175"
+ },
+ {
+  "id": "lmm178",
+  "suite": "lm",
+  "group": "multi-session",
+  "n": 1009376,
+  "bin": 1000000,
+  "cluster": "lmm178"
+ },
+ {
+  "id": "lmm179",
+  "suite": "lm",
+  "group": "multi-session",
+  "n": 1007932,
+  "bin": 1000000,
+  "cluster": "lmm179"
+ },
+ {
+  "id": "lmm185",
+  "suite": "lm",
+  "group": "multi-session",
+  "n": 1009992,
+  "bin": 1000000,
+  "cluster": "lmm185"
+ },
+ {
+  "id": "lmm190",
+  "suite": "lm",
+  "group": "multi-session",
+  "n": 1008602,
+  "bin": 1000000,
+  "cluster": "lmm190"
+ },
+ {
+  "id": "lmm195",
+  "suite": "lm",
+  "group": "multi-session",
+  "n": 1008807,
+  "bin": 1000000,
+  "cluster": "lmm195"
+ },
+ {
+  "id": "lmm196",
+  "suite": "lm",
+  "group": "multi-session",
+  "n": 1009970,
+  "bin": 1000000,
+  "cluster": "lmm196"
+ },
+ {
+  "id": "lmm226",
+  "suite": "lm",
+  "group": "multi-session",
+  "n": 1006390,
+  "bin": 1000000,
+  "cluster": "lmm226"
+ },
+ {
+  "id": "lmm229",
+  "suite": "lm",
+  "group": "abstention",
+  "n": 1007788,
+  "bin": 1000000,
+  "cluster": "lmm229"
+ },
+ {
+  "id": "lmm243",
+  "suite": "lm",
+  "group": "temporal-reasoning",
+  "n": 1009692,
+  "bin": 1000000,
+  "cluster": "lmm243"
+ },
+ {
+  "id": "lmm253",
+  "suite": "lm",
+  "group": "temporal-reasoning",
+  "n": 1007465,
+  "bin": 1000000,
+  "cluster": "lmm253"
+ },
+ {
+  "id": "lmm255",
+  "suite": "lm",
+  "group": "temporal-reasoning",
+  "n": 1008847,
+  "bin": 1000000,
+  "cluster": "lmm255"
+ },
+ {
+  "id": "lmm256",
+  "suite": "lm",
+  "group": "temporal-reasoning",
+  "n": 1008525,
+  "bin": 1000000,
+  "cluster": "lmm256"
+ },
+ {
+  "id": "lmm258",
+  "suite": "lm",
+  "group": "temporal-reasoning",
+  "n": 1009267,
+  "bin": 1000000,
+  "cluster": "lmm258"
+ },
+ {
+  "id": "lmm262",
+  "suite": "lm",
+  "group": "temporal-reasoning",
+  "n": 1007987,
+  "bin": 1000000,
+  "cluster": "lmm262"
+ },
+ {
+  "id": "lmm270",
+  "suite": "lm",
+  "group": "temporal-reasoning",
+  "n": 1007910,
+  "bin": 1000000,
+  "cluster": "lmm270"
+ },
+ {
+  "id": "lmm275",
+  "suite": "lm",
+  "group": "temporal-reasoning",
+  "n": 1009978,
+  "bin": 1000000,
+  "cluster": "lmm275"
+ },
+ {
+  "id": "lmm285",
+  "suite": "lm",
+  "group": "temporal-reasoning",
+  "n": 1006845,
+  "bin": 1000000,
+  "cluster": "lmm285"
+ },
+ {
+  "id": "lmm314",
+  "suite": "lm",
+  "group": "temporal-reasoning",
+  "n": 1008068,
+  "bin": 1000000,
+  "cluster": "lmm314"
+ },
+ {
+  "id": "lmm324",
+  "suite": "lm",
+  "group": "temporal-reasoning",
+  "n": 1009525,
+  "bin": 1000000,
+  "cluster": "lmm324"
+ },
+ {
+  "id": "lmm337",
+  "suite": "lm",
+  "group": "temporal-reasoning",
+  "n": 1009589,
+  "bin": 1000000,
+  "cluster": "lmm337"
+ },
+ {
+  "id": "lmm346",
+  "suite": "lm",
+  "group": "temporal-reasoning",
+  "n": 1009846,
+  "bin": 1000000,
+  "cluster": "lmm346"
+ },
+ {
+  "id": "lmm347",
+  "suite": "lm",
+  "group": "temporal-reasoning",
+  "n": 1009138,
+  "bin": 1000000,
+  "cluster": "lmm347"
+ },
+ {
+  "id": "lmm348",
+  "suite": "lm",
+  "group": "temporal-reasoning",
+  "n": 1006709,
+  "bin": 1000000,
+  "cluster": "lmm348"
+ },
+ {
+  "id": "lmm360",
+  "suite": "lm",
+  "group": "abstention",
+  "n": 1009514,
+  "bin": 1000000,
+  "cluster": "lmm360"
+ },
+ {
+  "id": "lmm361",
+  "suite": "lm",
+  "group": "abstention",
+  "n": 1001730,
+  "bin": 1000000,
+  "cluster": "lmm361"
+ },
+ {
+  "id": "lmm363",
+  "suite": "lm",
+  "group": "abstention",
+  "n": 1008768,
+  "bin": 1000000,
+  "cluster": "lmm363"
+ },
+ {
+  "id": "lmm364",
+  "suite": "lm",
+  "group": "abstention",
+  "n": 1008889,
+  "bin": 1000000,
+  "cluster": "lmm364"
+ },
+ {
+  "id": "lmm378",
+  "suite": "lm",
+  "group": "knowledge-update",
+  "n": 1004251,
+  "bin": 1000000,
+  "cluster": "lmm378"
+ },
+ {
+  "id": "lmm382",
+  "suite": "lm",
+  "group": "knowledge-update",
+  "n": 1009082,
+  "bin": 1000000,
+  "cluster": "lmm382"
+ },
+ {
+  "id": "lmm383",
+  "suite": "lm",
+  "group": "knowledge-update",
+  "n": 1008115,
+  "bin": 1000000,
+  "cluster": "lmm383"
+ },
+ {
+  "id": "lmm390",
+  "suite": "lm",
+  "group": "knowledge-update",
+  "n": 1007805,
+  "bin": 1000000,
+  "cluster": "lmm390"
+ },
+ {
+  "id": "lmm393",
+  "suite": "lm",
+  "group": "knowledge-update",
+  "n": 1008125,
+  "bin": 1000000,
+  "cluster": "lmm393"
+ },
+ {
+  "id": "lmm398",
+  "suite": "lm",
+  "group": "knowledge-update",
+  "n": 1009870,
+  "bin": 1000000,
+  "cluster": "lmm398"
+ },
+ {
+  "id": "lmm399",
+  "suite": "lm",
+  "group": "knowledge-update",
+  "n": 1008976,
+  "bin": 1000000,
+  "cluster": "lmm399"
+ },
+ {
+  "id": "lmm404",
+  "suite": "lm",
+  "group": "knowledge-update",
+  "n": 1009622,
+  "bin": 1000000,
+  "cluster": "lmm404"
+ },
+ {
+  "id": "lmm405",
+  "suite": "lm",
+  "group": "knowledge-update",
+  "n": 1008820,
+  "bin": 1000000,
+  "cluster": "lmm405"
+ },
+ {
+  "id": "lmm416",
+  "suite": "lm",
+  "group": "knowledge-update",
+  "n": 1009484,
+  "bin": 1000000,
+  "cluster": "lmm416"
+ },
+ {
+  "id": "lmm421",
+  "suite": "lm",
+  "group": "knowledge-update",
+  "n": 1006763,
+  "bin": 1000000,
+  "cluster": "lmm421"
+ },
+ {
+  "id": "lmm422",
+  "suite": "lm",
+  "group": "knowledge-update",
+  "n": 1007858,
+  "bin": 1000000,
+  "cluster": "lmm422"
+ },
+ {
+  "id": "lmm424",
+  "suite": "lm",
+  "group": "knowledge-update",
+  "n": 1007796,
+  "bin": 1000000,
+  "cluster": "lmm424"
+ },
+ {
+  "id": "lmm436",
+  "suite": "lm",
+  "group": "abstention",
+  "n": 1009029,
+  "bin": 1000000,
+  "cluster": "lmm436"
+ },
+ {
+  "id": "lmm438",
+  "suite": "lm",
+  "group": "abstention",
+  "n": 1009220,
+  "bin": 1000000,
+  "cluster": "lmm438"
+ },
+ {
+  "id": "lmm439",
+  "suite": "lm",
+  "group": "abstention",
+  "n": 1008625,
+  "bin": 1000000,
+  "cluster": "lmm439"
+ },
+ {
+  "id": "lmm441",
+  "suite": "lm",
+  "group": "abstention",
+  "n": 1006370,
+  "bin": 1000000,
+  "cluster": "lmm441"
+ },
+ {
+  "id": "lmm442",
+  "suite": "lm",
+  "group": "knowledge-update",
+  "n": 1006873,
+  "bin": 1000000,
+  "cluster": "lmm442"
+ },
+ {
+  "id": "lmm445",
+  "suite": "lm",
+  "group": "single-session-assistant",
+  "n": 1009260,
+  "bin": 1000000,
+  "cluster": "lmm445"
+ },
+ {
+  "id": "lmm448",
+  "suite": "lm",
+  "group": "single-session-assistant",
+  "n": 1009665,
+  "bin": 1000000,
+  "cluster": "lmm448"
+ },
+ {
+  "id": "lmm449",
+  "suite": "lm",
+  "group": "single-session-assistant",
+  "n": 1007540,
+  "bin": 1000000,
+  "cluster": "lmm449"
+ },
+ {
+  "id": "lmm456",
+  "suite": "lm",
+  "group": "single-session-assistant",
+  "n": 1009009,
+  "bin": 1000000,
+  "cluster": "lmm456"
+ },
+ {
+  "id": "lmm465",
+  "suite": "lm",
+  "group": "single-session-assistant",
+  "n": 1008938,
+  "bin": 1000000,
+  "cluster": "lmm465"
+ },
+ {
+  "id": "lmm469",
+  "suite": "lm",
+  "group": "single-session-assistant",
+  "n": 1007231,
+  "bin": 1000000,
+  "cluster": "lmm469"
+ },
+ {
+  "id": "lmm476",
+  "suite": "lm",
+  "group": "single-session-assistant",
+  "n": 1007912,
+  "bin": 1000000,
+  "cluster": "lmm476"
+ },
+ {
+  "id": "lmm479",
+  "suite": "lm",
+  "group": "single-session-assistant",
+  "n": 1009948,
+  "bin": 1000000,
+  "cluster": "lmm479"
+ },
+ {
+  "id": "lmm481",
+  "suite": "lm",
+  "group": "single-session-assistant",
+  "n": 1009241,
+  "bin": 1000000,
+  "cluster": "lmm481"
+ },
+ {
+  "id": "lmm482",
+  "suite": "lm",
+  "group": "single-session-assistant",
+  "n": 1003045,
+  "bin": 1000000,
+  "cluster": "lmm482"
+ },
+ {
+  "id": "lmm483",
+  "suite": "lm",
+  "group": "single-session-assistant",
+  "n": 1008302,
+  "bin": 1000000,
+  "cluster": "lmm483"
+ },
+ {
+  "id": "lmm491",
+  "suite": "lm",
+  "group": "single-session-assistant",
+  "n": 1009096,
+  "bin": 1000000,
+  "cluster": "lmm491"
+ },
+ {
+  "id": "lmm495",
+  "suite": "lm",
+  "group": "single-session-assistant",
+  "n": 1007746,
+  "bin": 1000000,
+  "cluster": "lmm495"
+ },
+ {
+  "id": "lmm498",
+  "suite": "lm",
+  "group": "single-session-assistant",
+  "n": 1008011,
+  "bin": 1000000,
+  "cluster": "lmm498"
+ },
+ {
+  "id": "mr0_000",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 149896,
+  "bin": 131072,
+  "cluster": "mr0_000"
+ },
+ {
+  "id": "mr0_001",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 160228,
+  "bin": 131072,
+  "cluster": "mr0_001"
+ },
+ {
+  "id": "mr0_002",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 225749,
+  "bin": 262144,
+  "cluster": "mr0_002"
+ },
+ {
+  "id": "mr0_003",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 232232,
+  "bin": 262144,
+  "cluster": "mr0_003"
+ },
+ {
+  "id": "mr0_004",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 235975,
+  "bin": 262144,
+  "cluster": "mr0_004"
+ },
+ {
+  "id": "mr0_005",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 214385,
+  "bin": 262144,
+  "cluster": "mr0_005"
+ },
+ {
+  "id": "mr0_006",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 166865,
+  "bin": 131072,
+  "cluster": "mr0_006"
+ },
+ {
+  "id": "mr0_007",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 143522,
+  "bin": 131072,
+  "cluster": "mr0_007"
+ },
+ {
+  "id": "mr0_008",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 183619,
+  "bin": 131072,
+  "cluster": "mr0_008"
+ },
+ {
+  "id": "mr0_009",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 190611,
+  "bin": 262144,
+  "cluster": "mr0_009"
+ },
+ {
+  "id": "mr0_010",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 188139,
+  "bin": 262144,
+  "cluster": "mr0_010"
+ },
+ {
+  "id": "mr0_011",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 183421,
+  "bin": 131072,
+  "cluster": "mr0_011"
+ },
+ {
+  "id": "mr0_012",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 213700,
+  "bin": 262144,
+  "cluster": "mr0_012"
+ },
+ {
+  "id": "mr0_013",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 181996,
+  "bin": 131072,
+  "cluster": "mr0_013"
+ },
+ {
+  "id": "mr0_014",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 160291,
+  "bin": 131072,
+  "cluster": "mr0_014"
+ },
+ {
+  "id": "mr0_015",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 198739,
+  "bin": 262144,
+  "cluster": "mr0_015"
+ },
+ {
+  "id": "mr0_016",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 227620,
+  "bin": 262144,
+  "cluster": "mr0_016"
+ },
+ {
+  "id": "mr0_017",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 202080,
+  "bin": 262144,
+  "cluster": "mr0_017"
+ },
+ {
+  "id": "mr0_018",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 222935,
+  "bin": 262144,
+  "cluster": "mr0_018"
+ },
+ {
+  "id": "mr0_019",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 187619,
+  "bin": 262144,
+  "cluster": "mr0_019"
+ },
+ {
+  "id": "mr0_020",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 149923,
+  "bin": 131072,
+  "cluster": "mr0_020"
+ },
+ {
+  "id": "mr0_021",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 227343,
+  "bin": 262144,
+  "cluster": "mr0_021"
+ },
+ {
+  "id": "mr0_022",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 204504,
+  "bin": 262144,
+  "cluster": "mr0_022"
+ },
+ {
+  "id": "mr0_023",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 262716,
+  "bin": 262144,
+  "cluster": "mr0_023"
+ },
+ {
+  "id": "mr0_024",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 214023,
+  "bin": 262144,
+  "cluster": "mr0_024"
+ },
+ {
+  "id": "mr0_025",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 205078,
+  "bin": 262144,
+  "cluster": "mr0_025"
+ },
+ {
+  "id": "mr0_026",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 209113,
+  "bin": 262144,
+  "cluster": "mr0_026"
+ },
+ {
+  "id": "mr0_027",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 173459,
+  "bin": 131072,
+  "cluster": "mr0_027"
+ },
+ {
+  "id": "mr0_028",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 213259,
+  "bin": 262144,
+  "cluster": "mr0_028"
+ },
+ {
+  "id": "mr0_029",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 171751,
+  "bin": 131072,
+  "cluster": "mr0_029"
+ },
+ {
+  "id": "mr0_030",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 206887,
+  "bin": 262144,
+  "cluster": "mr0_030"
+ },
+ {
+  "id": "mr0_031",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 199141,
+  "bin": 262144,
+  "cluster": "mr0_031"
+ },
+ {
+  "id": "mr0_032",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 138820,
+  "bin": 131072,
+  "cluster": "mr0_032"
+ },
+ {
+  "id": "mr0_033",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 149526,
+  "bin": 131072,
+  "cluster": "mr0_033"
+ },
+ {
+  "id": "mr0_034",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 178481,
+  "bin": 131072,
+  "cluster": "mr0_034"
+ },
+ {
+  "id": "mr0_035",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 179916,
+  "bin": 131072,
+  "cluster": "mr0_035"
+ },
+ {
+  "id": "mr0_036",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 246834,
+  "bin": 262144,
+  "cluster": "mr0_036"
+ },
+ {
+  "id": "mr0_037",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 179610,
+  "bin": 131072,
+  "cluster": "mr0_037"
+ },
+ {
+  "id": "mr0_038",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 186942,
+  "bin": 262144,
+  "cluster": "mr0_038"
+ },
+ {
+  "id": "mr0_039",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 213814,
+  "bin": 262144,
+  "cluster": "mr0_039"
+ },
+ {
+  "id": "mr0_040",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 266595,
+  "bin": 262144,
+  "cluster": "mr0_040"
+ },
+ {
+  "id": "mr0_041",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 229545,
+  "bin": 262144,
+  "cluster": "mr0_041"
+ },
+ {
+  "id": "mr0_042",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 226330,
+  "bin": 262144,
+  "cluster": "mr0_042"
+ },
+ {
+  "id": "mr0_043",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 242700,
+  "bin": 262144,
+  "cluster": "mr0_043"
+ },
+ {
+  "id": "mr0_044",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 201786,
+  "bin": 262144,
+  "cluster": "mr0_044"
+ },
+ {
+  "id": "mr0_045",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 141504,
+  "bin": 131072,
+  "cluster": "mr0_045"
+ },
+ {
+  "id": "mr0_046",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 183063,
+  "bin": 131072,
+  "cluster": "mr0_046"
+ },
+ {
+  "id": "mr0_047",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 230757,
+  "bin": 262144,
+  "cluster": "mr0_047"
+ },
+ {
+  "id": "mr0_048",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 146462,
+  "bin": 131072,
+  "cluster": "mr0_048"
+ },
+ {
+  "id": "mr0_049",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 247440,
+  "bin": 262144,
+  "cluster": "mr0_049"
+ },
+ {
+  "id": "mr0_050",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 165647,
+  "bin": 131072,
+  "cluster": "mr0_050"
+ },
+ {
+  "id": "mr0_051",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 263144,
+  "bin": 262144,
+  "cluster": "mr0_051"
+ },
+ {
+  "id": "mr0_052",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 194977,
+  "bin": 262144,
+  "cluster": "mr0_052"
+ },
+ {
+  "id": "mr0_053",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 216501,
+  "bin": 262144,
+  "cluster": "mr0_053"
+ },
+ {
+  "id": "mr0_054",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 230180,
+  "bin": 262144,
+  "cluster": "mr0_054"
+ },
+ {
+  "id": "mr0_055",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 188384,
+  "bin": 262144,
+  "cluster": "mr0_055"
+ },
+ {
+  "id": "mr0_056",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 142939,
+  "bin": 131072,
+  "cluster": "mr0_056"
+ },
+ {
+  "id": "mr0_057",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 143297,
+  "bin": 131072,
+  "cluster": "mr0_057"
+ },
+ {
+  "id": "mr0_058",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 266123,
+  "bin": 262144,
+  "cluster": "mr0_058"
+ },
+ {
+  "id": "mr0_059",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 253195,
+  "bin": 262144,
+  "cluster": "mr0_059"
+ },
+ {
+  "id": "mr0_060",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 185989,
+  "bin": 262144,
+  "cluster": "mr0_060"
+ },
+ {
+  "id": "mr0_061",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 265859,
+  "bin": 262144,
+  "cluster": "mr0_061"
+ },
+ {
+  "id": "mr0_062",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 211685,
+  "bin": 262144,
+  "cluster": "mr0_062"
+ },
+ {
+  "id": "mr0_063",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 255133,
+  "bin": 262144,
+  "cluster": "mr0_063"
+ },
+ {
+  "id": "mr0_064",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 144741,
+  "bin": 131072,
+  "cluster": "mr0_064"
+ },
+ {
+  "id": "mr0_065",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 245553,
+  "bin": 262144,
+  "cluster": "mr0_065"
+ },
+ {
+  "id": "mr0_066",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 252391,
+  "bin": 262144,
+  "cluster": "mr0_066"
+ },
+ {
+  "id": "mr0_067",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 253809,
+  "bin": 262144,
+  "cluster": "mr0_067"
+ },
+ {
+  "id": "mr0_068",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 187162,
+  "bin": 262144,
+  "cluster": "mr0_068"
+ },
+ {
+  "id": "mr0_069",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 266528,
+  "bin": 262144,
+  "cluster": "mr0_069"
+ },
+ {
+  "id": "mr0_070",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 145121,
+  "bin": 131072,
+  "cluster": "mr0_070"
+ },
+ {
+  "id": "mr0_071",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 138199,
+  "bin": 131072,
+  "cluster": "mr0_071"
+ },
+ {
+  "id": "mr0_072",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 199249,
+  "bin": 262144,
+  "cluster": "mr0_072"
+ },
+ {
+  "id": "mr0_073",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 210841,
+  "bin": 262144,
+  "cluster": "mr0_073"
+ },
+ {
+  "id": "mr0_074",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 157421,
+  "bin": 131072,
+  "cluster": "mr0_074"
+ },
+ {
+  "id": "mr0_075",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 196337,
+  "bin": 262144,
+  "cluster": "mr0_075"
+ },
+ {
+  "id": "mr0_076",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 184354,
+  "bin": 131072,
+  "cluster": "mr0_076"
+ },
+ {
+  "id": "mr0_077",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 229521,
+  "bin": 262144,
+  "cluster": "mr0_077"
+ },
+ {
+  "id": "mr0_078",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 136646,
+  "bin": 131072,
+  "cluster": "mr0_078"
+ },
+ {
+  "id": "mr0_079",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 195120,
+  "bin": 262144,
+  "cluster": "mr0_079"
+ },
+ {
+  "id": "mr0_080",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 207619,
+  "bin": 262144,
+  "cluster": "mr0_080"
+ },
+ {
+  "id": "mr0_081",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 209792,
+  "bin": 262144,
+  "cluster": "mr0_081"
+ },
+ {
+  "id": "mr0_082",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 154591,
+  "bin": 131072,
+  "cluster": "mr0_082"
+ },
+ {
+  "id": "mr0_083",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 238437,
+  "bin": 262144,
+  "cluster": "mr0_083"
+ },
+ {
+  "id": "mr0_084",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 181056,
+  "bin": 131072,
+  "cluster": "mr0_084"
+ },
+ {
+  "id": "mr0_085",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 230402,
+  "bin": 262144,
+  "cluster": "mr0_085"
+ },
+ {
+  "id": "mr0_086",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 217847,
+  "bin": 262144,
+  "cluster": "mr0_086"
+ },
+ {
+  "id": "mr0_087",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 143914,
+  "bin": 131072,
+  "cluster": "mr0_087"
+ },
+ {
+  "id": "mr0_088",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 144624,
+  "bin": 131072,
+  "cluster": "mr0_088"
+ },
+ {
+  "id": "mr0_089",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 162754,
+  "bin": 131072,
+  "cluster": "mr0_089"
+ },
+ {
+  "id": "mr0_090",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 247654,
+  "bin": 262144,
+  "cluster": "mr0_090"
+ },
+ {
+  "id": "mr0_091",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 230667,
+  "bin": 262144,
+  "cluster": "mr0_091"
+ },
+ {
+  "id": "mr0_092",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 224824,
+  "bin": 262144,
+  "cluster": "mr0_092"
+ },
+ {
+  "id": "mr0_093",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 198450,
+  "bin": 262144,
+  "cluster": "mr0_093"
+ },
+ {
+  "id": "mr0_094",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 150655,
+  "bin": 131072,
+  "cluster": "mr0_094"
+ },
+ {
+  "id": "mr0_095",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 223585,
+  "bin": 262144,
+  "cluster": "mr0_095"
+ },
+ {
+  "id": "mr0_096",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 174488,
+  "bin": 131072,
+  "cluster": "mr0_096"
+ },
+ {
+  "id": "mr0_097",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 265342,
+  "bin": 262144,
+  "cluster": "mr0_097"
+ },
+ {
+  "id": "mr0_098",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 244156,
+  "bin": 262144,
+  "cluster": "mr0_098"
+ },
+ {
+  "id": "mr0_099",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 202262,
+  "bin": 262144,
+  "cluster": "mr0_099"
+ },
+ {
+  "id": "mr0_200",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 374006,
+  "bin": 524288,
+  "cluster": "mr0_200"
+ },
+ {
+  "id": "mr0_201",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 525818,
+  "bin": 524288,
+  "cluster": "mr0_201"
+ },
+ {
+  "id": "mr0_202",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 443839,
+  "bin": 524288,
+  "cluster": "mr0_202"
+ },
+ {
+  "id": "mr0_203",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 482222,
+  "bin": 524288,
+  "cluster": "mr0_203"
+ },
+ {
+  "id": "mr0_204",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 415535,
+  "bin": 524288,
+  "cluster": "mr0_204"
+ },
+ {
+  "id": "mr0_205",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 339106,
+  "bin": 262144,
+  "cluster": "mr0_205"
+ },
+ {
+  "id": "mr0_206",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 331310,
+  "bin": 262144,
+  "cluster": "mr0_206"
+ },
+ {
+  "id": "mr0_207",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 320143,
+  "bin": 262144,
+  "cluster": "mr0_207"
+ },
+ {
+  "id": "mr0_208",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 337435,
+  "bin": 262144,
+  "cluster": "mr0_208"
+ },
+ {
+  "id": "mr0_209",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 330390,
+  "bin": 262144,
+  "cluster": "mr0_209"
+ },
+ {
+  "id": "mr0_210",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 279608,
+  "bin": 262144,
+  "cluster": "mr0_210"
+ },
+ {
+  "id": "mr0_211",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 520965,
+  "bin": 524288,
+  "cluster": "mr0_211"
+ },
+ {
+  "id": "mr0_212",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 440791,
+  "bin": 524288,
+  "cluster": "mr0_212"
+ },
+ {
+  "id": "mr0_213",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 301861,
+  "bin": 262144,
+  "cluster": "mr0_213"
+ },
+ {
+  "id": "mr0_214",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 487975,
+  "bin": 524288,
+  "cluster": "mr0_214"
+ },
+ {
+  "id": "mr0_215",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 439585,
+  "bin": 524288,
+  "cluster": "mr0_215"
+ },
+ {
+  "id": "mr0_216",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 456357,
+  "bin": 524288,
+  "cluster": "mr0_216"
+ },
+ {
+  "id": "mr0_217",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 347169,
+  "bin": 262144,
+  "cluster": "mr0_217"
+ },
+ {
+  "id": "mr0_218",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 378172,
+  "bin": 524288,
+  "cluster": "mr0_218"
+ },
+ {
+  "id": "mr0_219",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 399354,
+  "bin": 524288,
+  "cluster": "mr0_219"
+ },
+ {
+  "id": "mr0_220",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 370299,
+  "bin": 262144,
+  "cluster": "mr0_220"
+ },
+ {
+  "id": "mr0_221",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 446291,
+  "bin": 524288,
+  "cluster": "mr0_221"
+ },
+ {
+  "id": "mr0_222",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 531175,
+  "bin": 524288,
+  "cluster": "mr0_222"
+ },
+ {
+  "id": "mr0_223",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 374888,
+  "bin": 524288,
+  "cluster": "mr0_223"
+ },
+ {
+  "id": "mr0_224",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 276907,
+  "bin": 262144,
+  "cluster": "mr0_224"
+ },
+ {
+  "id": "mr0_225",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 368617,
+  "bin": 262144,
+  "cluster": "mr0_225"
+ },
+ {
+  "id": "mr0_226",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 474995,
+  "bin": 524288,
+  "cluster": "mr0_226"
+ },
+ {
+  "id": "mr0_227",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 396662,
+  "bin": 524288,
+  "cluster": "mr0_227"
+ },
+ {
+  "id": "mr0_228",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 498370,
+  "bin": 524288,
+  "cluster": "mr0_228"
+ },
+ {
+  "id": "mr0_229",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 373628,
+  "bin": 524288,
+  "cluster": "mr0_229"
+ },
+ {
+  "id": "mr0_230",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 322263,
+  "bin": 262144,
+  "cluster": "mr0_230"
+ },
+ {
+  "id": "mr0_231",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 417114,
+  "bin": 524288,
+  "cluster": "mr0_231"
+ },
+ {
+  "id": "mr0_232",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 356115,
+  "bin": 262144,
+  "cluster": "mr0_232"
+ },
+ {
+  "id": "mr0_233",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 401964,
+  "bin": 524288,
+  "cluster": "mr0_233"
+ },
+ {
+  "id": "mr0_234",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 532096,
+  "bin": 524288,
+  "cluster": "mr0_234"
+ },
+ {
+  "id": "mr0_235",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 493454,
+  "bin": 524288,
+  "cluster": "mr0_235"
+ },
+ {
+  "id": "mr0_236",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 344709,
+  "bin": 262144,
+  "cluster": "mr0_236"
+ },
+ {
+  "id": "mr0_237",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 472301,
+  "bin": 524288,
+  "cluster": "mr0_237"
+ },
+ {
+  "id": "mr0_238",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 486416,
+  "bin": 524288,
+  "cluster": "mr0_238"
+ },
+ {
+  "id": "mr0_239",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 448340,
+  "bin": 524288,
+  "cluster": "mr0_239"
+ },
+ {
+  "id": "mr0_240",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 400168,
+  "bin": 524288,
+  "cluster": "mr0_240"
+ },
+ {
+  "id": "mr0_241",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 396712,
+  "bin": 524288,
+  "cluster": "mr0_241"
+ },
+ {
+  "id": "mr0_242",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 299679,
+  "bin": 262144,
+  "cluster": "mr0_242"
+ },
+ {
+  "id": "mr0_243",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 352527,
+  "bin": 262144,
+  "cluster": "mr0_243"
+ },
+ {
+  "id": "mr0_244",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 298448,
+  "bin": 262144,
+  "cluster": "mr0_244"
+ },
+ {
+  "id": "mr0_245",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 319080,
+  "bin": 262144,
+  "cluster": "mr0_245"
+ },
+ {
+  "id": "mr0_246",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 347813,
+  "bin": 262144,
+  "cluster": "mr0_246"
+ },
+ {
+  "id": "mr0_247",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 468742,
+  "bin": 524288,
+  "cluster": "mr0_247"
+ },
+ {
+  "id": "mr0_248",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 531367,
+  "bin": 524288,
+  "cluster": "mr0_248"
+ },
+ {
+  "id": "mr0_249",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 350602,
+  "bin": 262144,
+  "cluster": "mr0_249"
+ },
+ {
+  "id": "mr0_250",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 313459,
+  "bin": 262144,
+  "cluster": "mr0_250"
+ },
+ {
+  "id": "mr0_251",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 363196,
+  "bin": 262144,
+  "cluster": "mr0_251"
+ },
+ {
+  "id": "mr0_252",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 348005,
+  "bin": 262144,
+  "cluster": "mr0_252"
+ },
+ {
+  "id": "mr0_253",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 364433,
+  "bin": 262144,
+  "cluster": "mr0_253"
+ },
+ {
+  "id": "mr0_254",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 451704,
+  "bin": 524288,
+  "cluster": "mr0_254"
+ },
+ {
+  "id": "mr0_255",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 331503,
+  "bin": 262144,
+  "cluster": "mr0_255"
+ },
+ {
+  "id": "mr0_256",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 294928,
+  "bin": 262144,
+  "cluster": "mr0_256"
+ },
+ {
+  "id": "mr0_257",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 476221,
+  "bin": 524288,
+  "cluster": "mr0_257"
+ },
+ {
+  "id": "mr0_258",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 510618,
+  "bin": 524288,
+  "cluster": "mr0_258"
+ },
+ {
+  "id": "mr0_259",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 334081,
+  "bin": 262144,
+  "cluster": "mr0_259"
+ },
+ {
+  "id": "mr0_260",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 382405,
+  "bin": 524288,
+  "cluster": "mr0_260"
+ },
+ {
+  "id": "mr0_261",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 468681,
+  "bin": 524288,
+  "cluster": "mr0_261"
+ },
+ {
+  "id": "mr0_262",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 316620,
+  "bin": 262144,
+  "cluster": "mr0_262"
+ },
+ {
+  "id": "mr0_263",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 507189,
+  "bin": 524288,
+  "cluster": "mr0_263"
+ },
+ {
+  "id": "mr0_264",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 401512,
+  "bin": 524288,
+  "cluster": "mr0_264"
+ },
+ {
+  "id": "mr0_265",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 293758,
+  "bin": 262144,
+  "cluster": "mr0_265"
+ },
+ {
+  "id": "mr0_266",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 287107,
+  "bin": 262144,
+  "cluster": "mr0_266"
+ },
+ {
+  "id": "mr0_267",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 363903,
+  "bin": 262144,
+  "cluster": "mr0_267"
+ },
+ {
+  "id": "mr0_268",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 446533,
+  "bin": 524288,
+  "cluster": "mr0_268"
+ },
+ {
+  "id": "mr0_269",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 375302,
+  "bin": 524288,
+  "cluster": "mr0_269"
+ },
+ {
+  "id": "mr0_270",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 316175,
+  "bin": 262144,
+  "cluster": "mr0_270"
+ },
+ {
+  "id": "mr0_271",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 497630,
+  "bin": 524288,
+  "cluster": "mr0_271"
+ },
+ {
+  "id": "mr0_272",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 291162,
+  "bin": 262144,
+  "cluster": "mr0_272"
+ },
+ {
+  "id": "mr0_273",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 439263,
+  "bin": 524288,
+  "cluster": "mr0_273"
+ },
+ {
+  "id": "mr0_274",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 369183,
+  "bin": 262144,
+  "cluster": "mr0_274"
+ },
+ {
+  "id": "mr0_275",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 523986,
+  "bin": 524288,
+  "cluster": "mr0_275"
+ },
+ {
+  "id": "mr0_276",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 355596,
+  "bin": 262144,
+  "cluster": "mr0_276"
+ },
+ {
+  "id": "mr0_277",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 327875,
+  "bin": 262144,
+  "cluster": "mr0_277"
+ },
+ {
+  "id": "mr0_278",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 274781,
+  "bin": 262144,
+  "cluster": "mr0_278"
+ },
+ {
+  "id": "mr0_279",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 314258,
+  "bin": 262144,
+  "cluster": "mr0_279"
+ },
+ {
+  "id": "mr0_280",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 273191,
+  "bin": 262144,
+  "cluster": "mr0_280"
+ },
+ {
+  "id": "mr0_281",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 452651,
+  "bin": 524288,
+  "cluster": "mr0_281"
+ },
+ {
+  "id": "mr0_282",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 287968,
+  "bin": 262144,
+  "cluster": "mr0_282"
+ },
+ {
+  "id": "mr0_283",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 474409,
+  "bin": 524288,
+  "cluster": "mr0_283"
+ },
+ {
+  "id": "mr0_284",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 361938,
+  "bin": 262144,
+  "cluster": "mr0_284"
+ },
+ {
+  "id": "mr0_285",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 435060,
+  "bin": 524288,
+  "cluster": "mr0_285"
+ },
+ {
+  "id": "mr0_286",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 302278,
+  "bin": 262144,
+  "cluster": "mr0_286"
+ },
+ {
+  "id": "mr0_287",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 365020,
+  "bin": 262144,
+  "cluster": "mr0_287"
+ },
+ {
+  "id": "mr0_288",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 344125,
+  "bin": 262144,
+  "cluster": "mr0_288"
+ },
+ {
+  "id": "mr0_289",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 531258,
+  "bin": 524288,
+  "cluster": "mr0_289"
+ },
+ {
+  "id": "mr0_290",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 372421,
+  "bin": 524288,
+  "cluster": "mr0_290"
+ },
+ {
+  "id": "mr0_291",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 482124,
+  "bin": 524288,
+  "cluster": "mr0_291"
+ },
+ {
+  "id": "mr0_292",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 494003,
+  "bin": 524288,
+  "cluster": "mr0_292"
+ },
+ {
+  "id": "mr0_293",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 347734,
+  "bin": 262144,
+  "cluster": "mr0_293"
+ },
+ {
+  "id": "mr0_294",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 324410,
+  "bin": 262144,
+  "cluster": "mr0_294"
+ },
+ {
+  "id": "mr0_295",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 403373,
+  "bin": 524288,
+  "cluster": "mr0_295"
+ },
+ {
+  "id": "mr0_296",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 484707,
+  "bin": 524288,
+  "cluster": "mr0_296"
+ },
+ {
+  "id": "mr0_297",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 508803,
+  "bin": 524288,
+  "cluster": "mr0_297"
+ },
+ {
+  "id": "mr0_298",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 278865,
+  "bin": 262144,
+  "cluster": "mr0_298"
+ },
+ {
+  "id": "mr0_299",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 470370,
+  "bin": 524288,
+  "cluster": "mr0_299"
+ },
+ {
+  "id": "mr1_100",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 863735,
+  "bin": 1000000,
+  "cluster": "mr1_100"
+ },
+ {
+  "id": "mr1_101",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 825658,
+  "bin": 1000000,
+  "cluster": "mr1_101"
+ },
+ {
+  "id": "mr1_102",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 587977,
+  "bin": 524288,
+  "cluster": "mr1_102"
+ },
+ {
+  "id": "mr1_103",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 913017,
+  "bin": 1000000,
+  "cluster": "mr1_103"
+ },
+ {
+  "id": "mr1_104",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 773701,
+  "bin": 1000000,
+  "cluster": "mr1_104"
+ },
+ {
+  "id": "mr1_105",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 559621,
+  "bin": 524288,
+  "cluster": "mr1_105"
+ },
+ {
+  "id": "mr1_106",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 972892,
+  "bin": 1000000,
+  "cluster": "mr1_106"
+ },
+ {
+  "id": "mr1_107",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 967662,
+  "bin": 1000000,
+  "cluster": "mr1_107"
+ },
+ {
+  "id": "mr1_108",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 611789,
+  "bin": 524288,
+  "cluster": "mr1_108"
+ },
+ {
+  "id": "mr1_109",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 749196,
+  "bin": 1000000,
+  "cluster": "mr1_109"
+ },
+ {
+  "id": "mr1_112",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 559121,
+  "bin": 524288,
+  "cluster": "mr1_112"
+ },
+ {
+  "id": "mr1_113",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 840211,
+  "bin": 1000000,
+  "cluster": "mr1_113"
+ },
+ {
+  "id": "mr1_114",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 623032,
+  "bin": 524288,
+  "cluster": "mr1_114"
+ },
+ {
+  "id": "mr1_115",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 755758,
+  "bin": 1000000,
+  "cluster": "mr1_115"
+ },
+ {
+  "id": "mr1_116",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 568740,
+  "bin": 524288,
+  "cluster": "mr1_116"
+ },
+ {
+  "id": "mr1_117",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 759905,
+  "bin": 1000000,
+  "cluster": "mr1_117"
+ },
+ {
+  "id": "mr1_119",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 920412,
+  "bin": 1000000,
+  "cluster": "mr1_119"
+ },
+ {
+  "id": "mr1_121",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 811020,
+  "bin": 1000000,
+  "cluster": "mr1_121"
+ },
+ {
+  "id": "mr1_122",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 950887,
+  "bin": 1000000,
+  "cluster": "mr1_122"
+ },
+ {
+  "id": "mr1_123",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 663090,
+  "bin": 524288,
+  "cluster": "mr1_123"
+ },
+ {
+  "id": "mr1_124",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 892644,
+  "bin": 1000000,
+  "cluster": "mr1_124"
+ },
+ {
+  "id": "mr1_125",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 811340,
+  "bin": 1000000,
+  "cluster": "mr1_125"
+ },
+ {
+  "id": "mr1_126",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 702711,
+  "bin": 524288,
+  "cluster": "mr1_126"
+ },
+ {
+  "id": "mr1_127",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 733081,
+  "bin": 1000000,
+  "cluster": "mr1_127"
+ },
+ {
+  "id": "mr1_128",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 964239,
+  "bin": 1000000,
+  "cluster": "mr1_128"
+ },
+ {
+  "id": "mr1_129",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 794150,
+  "bin": 1000000,
+  "cluster": "mr1_129"
+ },
+ {
+  "id": "mr1_131",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 604502,
+  "bin": 524288,
+  "cluster": "mr1_131"
+ },
+ {
+  "id": "mr1_132",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 668036,
+  "bin": 524288,
+  "cluster": "mr1_132"
+ },
+ {
+  "id": "mr1_133",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 734632,
+  "bin": 1000000,
+  "cluster": "mr1_133"
+ },
+ {
+  "id": "mr1_134",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 688972,
+  "bin": 524288,
+  "cluster": "mr1_134"
+ },
+ {
+  "id": "mr1_136",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 867268,
+  "bin": 1000000,
+  "cluster": "mr1_136"
+ },
+ {
+  "id": "mr1_138",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 608850,
+  "bin": 524288,
+  "cluster": "mr1_138"
+ },
+ {
+  "id": "mr1_139",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 778143,
+  "bin": 1000000,
+  "cluster": "mr1_139"
+ },
+ {
+  "id": "mr1_140",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 694916,
+  "bin": 524288,
+  "cluster": "mr1_140"
+ },
+ {
+  "id": "mr1_141",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 971094,
+  "bin": 1000000,
+  "cluster": "mr1_141"
+ },
+ {
+  "id": "mr1_142",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 769959,
+  "bin": 1000000,
+  "cluster": "mr1_142"
+ },
+ {
+  "id": "mr1_143",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 660056,
+  "bin": 524288,
+  "cluster": "mr1_143"
+ },
+ {
+  "id": "mr1_144",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 553660,
+  "bin": 524288,
+  "cluster": "mr1_144"
+ },
+ {
+  "id": "mr1_145",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 677267,
+  "bin": 524288,
+  "cluster": "mr1_145"
+ },
+ {
+  "id": "mr1_146",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 825551,
+  "bin": 1000000,
+  "cluster": "mr1_146"
+ },
+ {
+  "id": "mr1_147",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 669114,
+  "bin": 524288,
+  "cluster": "mr1_147"
+ },
+ {
+  "id": "mr1_148",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 740144,
+  "bin": 1000000,
+  "cluster": "mr1_148"
+ },
+ {
+  "id": "mr1_149",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 978709,
+  "bin": 1000000,
+  "cluster": "mr1_149"
+ },
+ {
+  "id": "mr1_150",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 857430,
+  "bin": 1000000,
+  "cluster": "mr1_150"
+ },
+ {
+  "id": "mr1_151",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 618138,
+  "bin": 524288,
+  "cluster": "mr1_151"
+ },
+ {
+  "id": "mr1_153",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 691847,
+  "bin": 524288,
+  "cluster": "mr1_153"
+ },
+ {
+  "id": "mr1_154",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 816231,
+  "bin": 1000000,
+  "cluster": "mr1_154"
+ },
+ {
+  "id": "mr1_155",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 903740,
+  "bin": 1000000,
+  "cluster": "mr1_155"
+ },
+ {
+  "id": "mr1_156",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 944057,
+  "bin": 1000000,
+  "cluster": "mr1_156"
+ },
+ {
+  "id": "mr1_158",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 621633,
+  "bin": 524288,
+  "cluster": "mr1_158"
+ },
+ {
+  "id": "mr1_159",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 922073,
+  "bin": 1000000,
+  "cluster": "mr1_159"
+ },
+ {
+  "id": "mr1_160",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 763607,
+  "bin": 1000000,
+  "cluster": "mr1_160"
+ },
+ {
+  "id": "mr1_162",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 940799,
+  "bin": 1000000,
+  "cluster": "mr1_162"
+ },
+ {
+  "id": "mr1_163",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 956850,
+  "bin": 1000000,
+  "cluster": "mr1_163"
+ },
+ {
+  "id": "mr1_166",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 714755,
+  "bin": 524288,
+  "cluster": "mr1_166"
+ },
+ {
+  "id": "mr1_167",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 734205,
+  "bin": 1000000,
+  "cluster": "mr1_167"
+ },
+ {
+  "id": "mr1_168",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 946207,
+  "bin": 1000000,
+  "cluster": "mr1_168"
+ },
+ {
+  "id": "mr1_169",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 713372,
+  "bin": 524288,
+  "cluster": "mr1_169"
+ },
+ {
+  "id": "mr1_170",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 751528,
+  "bin": 1000000,
+  "cluster": "mr1_170"
+ },
+ {
+  "id": "mr1_173",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 796590,
+  "bin": 1000000,
+  "cluster": "mr1_173"
+ },
+ {
+  "id": "mr1_174",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 751804,
+  "bin": 1000000,
+  "cluster": "mr1_174"
+ },
+ {
+  "id": "mr1_175",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 887769,
+  "bin": 1000000,
+  "cluster": "mr1_175"
+ },
+ {
+  "id": "mr1_177",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 652799,
+  "bin": 524288,
+  "cluster": "mr1_177"
+ },
+ {
+  "id": "mr1_181",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 857205,
+  "bin": 1000000,
+  "cluster": "mr1_181"
+ },
+ {
+  "id": "mr1_182",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 948515,
+  "bin": 1000000,
+  "cluster": "mr1_182"
+ },
+ {
+  "id": "mr1_183",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 615261,
+  "bin": 524288,
+  "cluster": "mr1_183"
+ },
+ {
+  "id": "mr1_184",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 608995,
+  "bin": 524288,
+  "cluster": "mr1_184"
+ },
+ {
+  "id": "mr1_185",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 796625,
+  "bin": 1000000,
+  "cluster": "mr1_185"
+ },
+ {
+  "id": "mr1_186",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 801121,
+  "bin": 1000000,
+  "cluster": "mr1_186"
+ },
+ {
+  "id": "mr1_188",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 902110,
+  "bin": 1000000,
+  "cluster": "mr1_188"
+ },
+ {
+  "id": "mr1_189",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 927971,
+  "bin": 1000000,
+  "cluster": "mr1_189"
+ },
+ {
+  "id": "mr1_190",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 583986,
+  "bin": 524288,
+  "cluster": "mr1_190"
+ },
+ {
+  "id": "mr1_192",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 708068,
+  "bin": 524288,
+  "cluster": "mr1_192"
+ },
+ {
+  "id": "mr1_193",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 921694,
+  "bin": 1000000,
+  "cluster": "mr1_193"
+ },
+ {
+  "id": "mr1_194",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 787267,
+  "bin": 1000000,
+  "cluster": "mr1_194"
+ },
+ {
+  "id": "mr1_196",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 905747,
+  "bin": 1000000,
+  "cluster": "mr1_196"
+ },
+ {
+  "id": "mr1_197",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 741853,
+  "bin": 1000000,
+  "cluster": "mr1_197"
+ },
+ {
+  "id": "mr1_198",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 650312,
+  "bin": 524288,
+  "cluster": "mr1_198"
+ },
+ {
+  "id": "mr1_199",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 553177,
+  "bin": 524288,
+  "cluster": "mr1_199"
+ },
+ {
+  "id": "mr1_226",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 133228,
+  "bin": 131072,
+  "cluster": "mr1_226"
+ },
+ {
+  "id": "mr1_229",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 130943,
+  "bin": 131072,
+  "cluster": "mr1_229"
+ },
+ {
+  "id": "mr1_235",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 132110,
+  "bin": 131072,
+  "cluster": "mr1_235"
+ },
+ {
+  "id": "mr1_244",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 133292,
+  "bin": 131072,
+  "cluster": "mr1_244"
+ },
+ {
+  "id": "mr1_277",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 129288,
+  "bin": 131072,
+  "cluster": "mr1_277"
+ },
+ {
+  "id": "mr1_285",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 131166,
+  "bin": 131072,
+  "cluster": "mr1_285"
+ },
+ {
+  "id": "mr1_287",
+  "suite": "mr",
+  "group": "8-needle",
+  "n": 131669,
+  "bin": 131072,
+  "cluster": "mr1_287"
+ }
+]

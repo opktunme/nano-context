@@ -1,0 +1,265 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[letterpaper,left=0.92in,right=0.92in,top=0.91in,bottom=0.87in,headheight=23pt,headsep=11pt,footskip=27pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,graphicx,booktabs,tabularx,fancyhdr,xcolor}
+\usepackage[hyphens]{url}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{142B3E}
+\definecolor{teal}{HTML}{00766F}
+\definecolor{slate}{HTML}{475D71}
+\definecolor{rulegray}{HTML}{CDDBE0}
+\hypersetup{colorlinks=true,urlcolor=teal,citecolor=teal,linkcolor=teal,pdfauthor={Omar Parvez Khan},pdftitle={Where the Memory Goes: Context Selection and Mixed-Precision Attention on Mistral Nano}}
+\urlstyle{same}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\emergencystretch}{1.6em}
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.15}
+\raggedbottom
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{slate}Where the Memory Goes}
+\fancyhead[R]{\small\sffamily\color{slate}Long-context inference on Mistral Nano}
+\fancyfoot[L]{\footnotesize\sffamily\color{slate}Context selection and mixed-precision attention}
+\fancyfoot[R]{\sffamily\color{teal}\thepage}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rulegray}\leaders\hrule height .6pt\hfill}}
+\newcommand{\sect}[1]{\refstepcounter{section}\par\addvspace{6pt}{\Large\bfseries\sffamily\color{ink}\textcolor{teal}{\thesection}\quad #1\par}\nobreak}
+\newcommand{\subh}[1]{\par\addvspace{4pt}{\large\sffamily\bfseries\color{ink}#1\par}\nobreak}
+\newcommand{\lead}[1]{{\bfseries #1}\enspace}
+\newcommand{\fig}[3]{\par\addvspace{5pt}\noindent\includegraphics[width=#1\linewidth]{#2.pdf}\par\nobreak\refstepcounter{figure}{\small\sffamily\color{slate}\textbf{Figure \thefigure.}\enspace #3\par}\addvspace{5pt}}
+\newcommand{\tcap}[1]{\refstepcounter{table}{\small\sffamily\color{slate}\textbf{Table \thetable.}\enspace #1\par}\nobreak}
+\newcommand{\papername}{Where the Memory Goes}
+\newcommand{\paperauthor}{Omar Parvez Khan}
+\title{Where the Memory Goes: Context Selection and Mixed-Precision Attention on Mistral Nano}
+\author{Omar Parvez Khan}
+\date{}
+\begin{document}
+\thispagestyle{empty}
+\color{ink}
+{\sffamily\fontsize{26}{29}\selectfont\bfseries \papername\par}
+{\sffamily\fontsize{17}{21}\selectfont Context Selection and Mixed-Precision Attention\\on Mistral Nano\par}
+\vspace{3pt}
+{\sffamily\color{slate}\paperauthor\par}
+\vspace{4pt}
+{\color{teal}\hrule height 1.15pt}
+\vspace{6pt}
+\subh{Abstract}
+A shorter prompt and a lower-precision key--value (KV) cache can both reduce the cost of a long history. How much does each contribute? We compare four inference configurations of a frozen Mistral Nano checkpoint on 947 cases from 647 underlying questions. The method we call Direct selects passages for each query, recomputes their representations and reads mixed FP8 and four-bit pages inside sparse attention. Among 257 cases in the nominal one-million-token range, median occupied context state at completion fell from 5,245 to 419 MB, a 92.0\% reduction. Replaying the same selection with native FP8 already reduced the median to 525 MB. At fixed selected input and output lengths, packing saved a further 19.7\% at the median. Direct improved BABILong accuracy and eight-needle MRCR similarity, but reduced LongBench v2 accuracy by 9.32 percentage points. A simpler selector with a comparable FP8 prompt budget had higher aggregate point estimates on all four tasks. The results support selection as the main source of savings on this workload and identify a cost in previously correct answers. They do not establish quality parity or a tenfold reduction in total GPU memory.
+
+\sect{The question behind a smaller cache}
+A deployment may have a million tokens available to consult while only a fraction of them occupy the model's current working context. The difference matters. An omitted fact can be fetched on a later turn, yet it cannot inform the current answer. We measure how frequently that trade pays off for a single request. We report active bytes separately from reserved memory and test the effect of spending freed device space on model weights in a separate desktop experiment.
+
+\fig{1}{memory}{Occupied context state at completion and the proportion of cases with at least a tenfold reduction relative to Stock at both prompt and completion. Each point pools the cases in its source-length group. Direct and Equal FP8 nearly overlap. The groups contain different task mixtures.}
+
+\newpage
+\sect{What the reader changes}
+\lead{Base model.} We use Mistral's NemoChonk-Nano-95B-A7B-Preview with unchanged weights \cite{nano}. The model combines recurrent Gated Delta Product updates with eight sparse attention layers. In these layers a learned indexer can select up to 2,048 positions for each query \cite{sglang}. We keep this indexer. Passage selection acts before the model sees the prompt. Page precision determines how the model stores and reads the positions that remain.
+
+\subh{Selecting and replaying history}
+We retain the source as a zlib-compressed UTF-8 archive in host memory. For a document we form records of 320 tokens. For conversations we use message boundaries and session dates where available. The ranker sees the question and source text. It has no answer key. It scores stemmed terms, adds downweighted semantic neighbors from a shared vocabulary of 80,000 GloVe vectors \cite{glove}, and adjusts for role and adjacent turns.
+
+For $N$ records and query stem $w$ appearing in $d_w$ records, its exact-match weight is
+\[
+ a(w)=1+\min\{5,\log((1+N)/(1+d_w))\}.
+\]
+The ranker counts each query term at most once per record. It adds the best semantic match for unmatched stems, gives a bonus to multiple exact matches and normalizes for record length. A greedy pass rewards uncovered query terms and discounts repeatedly selected sessions. It can attach the prior question to an assistant reply. Long records may be excerpted. We concatenate the chosen material in source order and recompute it under the resulting positions. This changes the context surrounding each token, even when its own text survives.
+
+The selection allowance interpolates linearly through 9,500, 23,500, 47,000 and 95,000 tokens at source lengths 131,072, 262,144, 524,288 and 1,000,000. Below the first point we scale proportionally and above the last we cap the allowance. Formatting and candidate availability affect final lengths. The smaller server has 104,448 positions including generation.
+
+\subh{Reading mixed pages}
+Direct groups positions into pages of 64. We accumulate each selected segment's score in proportion to its overlap with each page. Let $c=\max(0,\lfloor \hat n/64\rfloor-2)$ for the estimated selected length $\hat n$. Page zero, pages from $c$ onward and up to $\lceil c/4\rceil$ highest-ranked interior pages are eligible for FP8. We assign FP8 to the first 512 eligible pages in sequence order. Later pages use the packed format once this quota is exhausted.
+
+Each layer stores a 256-element key and value. We scale each 128-element half using a power-of-two scale and round to FP8. A packed page then quantizes groups of 32 scaled values with a four-bit code, a half-precision minimum and a half-precision step. For a group with minimum $l$ and maximum $u$, the step is $(u-l)/15$. A constant group uses zero codes. The attention kernel fetches only the indexed tiles, checks the format tag and reconstructs values during the dot products and weighted sum. No full expanded KV copy is needed.
+
+\newpage
+\sect{Study design}
+We evaluate the same questions with a full-history baseline and three readers. All use the same checkpoint, high reasoning effort, greedy decoding, seed 42 and an 8,192-token completion limit including reasoning. Stock serves up to 1,048,576 positions. SGLang runs one replica per NVIDIA B300 on two eight-GPU hosts, with one active generation per GPU and prefix flushing between cases. Six stalled attempts required recovery. We count one completed response per assignment and exclude startup and failed attempts from response timings.
+
+\tcap{Primary comparisons. Matched holds the selected text fixed. Equal holds an estimated initial byte ceiling fixed and reruns selection.}
+{\small
+\begin{tabularx}{\linewidth}{@{}l l X@{}}
+\toprule
+Reader & KV storage & Input and purpose \\
+\midrule
+Stock & Native FP8 & Full source. Reference for performance and state size.\\
+Direct & Mixed FP8 / four-bit & Selected text. Measures the combined system.\\
+Matched FP8 & Native FP8 & Direct's exact input. Isolates the change in reader implementation and precision at fixed text.\\
+Equal FP8 & Native FP8 & Reselects to fit Direct's prompt budget in whole native pages. Tests a simpler implementation.\\
+\bottomrule
+\end{tabularx}\par}
+\subh{Public data and scoring}
+The frozen panel contains 947 cases from 647 question IDs. Datasets were known to the project. We selected cases by source metadata before comparing outcomes. These are internal evaluations of public subsets. We report each task separately.
+
+\lead{BABILong \cite{babi}.} We take the first ten examples of QA1--10 at each of four nominal lengths. Each underlying question recurs four times. We use the authors' comparator and report a sensitivity analysis for one substring collision.
+
+\lead{OpenAI MRCR \cite{mrcr}.} We include 286 eight-needle histories with estimated inputs of 128,000--1,000,000 tokens from a previously cached pool. That pool had excluded 21 of 800 histories for context headroom. Stock receives the messages with roles. Selected readers get an ordered transcript and the final query. Missing the required prefix scores zero. Otherwise we remove the prefix once and compute the official string similarity with the response first.
+
+\lead{LongBench v2 \cite{lb}.} We keep all 161 of 503 items with estimated lengths of 128,000--1,035,000 tokens. We use the zero-shot prompt and strict answer extractor. A bare choice letter without the required phrase fails.
+
+\lead{LongMemEval M \cite{lm}.} We sample 100 histories across seven strata. We shorten 93 to fit, preserving labeled evidence sessions during construction only. A separate Nano judge grades anonymized nonblank responses against the rubric. Adaptation and same-family judging make this a proxy evaluation.
+
+\lead{Analysis.} We use paired percentile intervals from 10,000 bootstrap samples of question IDs, retaining all lengths of each sampled ID. We score blanks as failures. We specified a three-point score deficit margin and 95\% retention of Stock successes before scoring. The plan was frozen locally without public registration. Secondary comparisons are exploratory.
+
+\newpage
+\sect{Quality and answer retention}
+\fig{1}{benchmarks}{Scores across all source lengths, calculated separately for each subset. Equal FP8 is the highest-scoring selected reader on three tasks. Matched FP8 leads on MRCR. Only Stock uses the complete history.}
+A gain in mean score can hide the loss of answers that the original reader got right. We define retention as the fraction of Stock successes also solved by Direct. For MRCR only, this secondary test uses similarity $\geq 0.99$. A new win cannot offset a loss in this metric.
+
+\fig{1}{retention}{Left, paired score changes and 95\% question-cluster bootstrap intervals. Right, conditional retention, with the 95\% target marked by the dashed line. The asterisk indicates adapted LongMemEval M.}
+The Direct minus Stock intervals are $[18.50,28.50]$ points on BABILong, $[22.09,35.48]$ on MRCR, $[-17.39,-1.24]$ on LongBench v2 and $[37,58]$ on adapted LongMemEval. No retention point estimate reached 95\%. Requiring tenfold savings at both endpoints as well reduced the retained counts to 149, 13, 56 and 26, respectively.
+
+\newpage
+\sect{Where the memory savings come from}
+\subh{Accounting for a request}
+We use decimal MB and GB at two endpoints. The first covers the prompt. The second also charges all generated positions, including reasoning and the final token even if it was never stored. Let $P$ be the number of occupied 64-position pages rounded up and $H$ the number of those pages in FP8. Each of eight layers uses 512 bytes per FP8 key--value pair or 320 bytes per packed pair including affine metadata. Each adds 16 scale bytes and 132 sparse-index bytes per position. Thus one native position costs 5,280 bytes and a packed position costs 3,744. We charge
+\[
+ M = 28{,}409{,}856 + 64\big[5{,}280H+3{,}744(P-H)\big]+A+R+W ,
+\]
+where the fixed term is one recurrent slot. $A$ is the host archive, $R$ covers the routing tables, format tags, counters and policy, and $W$ is split-reduction workspace, each where applicable. This sums device and host state. It excludes weights, unused capacity, shared word vectors, transient host ranking memory and other runtime overhead.
+
+\tcap{Median occupied MB at completion. Gain is the median of per-case Stock/Direct ratios. The final column counts cases with at least $10\times$ at both endpoints.}
+{\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrr@{}}
+\toprule
+Source & Cases & Stock & Direct & Matched & Equal & Gain & Both \\
+\midrule
+128K & 201 & 744.8 & 82.6 & 90.5 & 79.5 & $10.04\times$ & 107\\
+256K & 277 & 1,367.6 & 132.6 & 153.2 & 126.8 & $10.17\times$ & 153\\
+512K & 212 & 2,691.6 & 220.2 & 269.8 & 217.0 & $12.04\times$ & 203\\
+1M & 257 & 5,244.5 & 418.5 & 524.9 & 409.7 & $12.56\times$ & 257\\
+\bottomrule
+\end{tabular*}\par}
+\subh{Length and precision answer different questions}
+At nominal 1M, the median input fell from 986,620 tokens to 92,560 with Direct and Matched. Native FP8 on this selected input already reduced median state by about 90\%. Equal used 97.9\% of Direct's initial byte budget at the median and processed 71,226 tokens. Direct kept more text, but Equal had higher point estimates on all four tasks over the full panel. Only the BABILong difference had a paired interval excluding zero, at $+3.25$ points $[0.75,5.75]$ in Equal's favor.
+
+Actual completions differ. To isolate storage, we also price Direct's selected input and observed completion at native precision, holding both lengths fixed. In the 1M group this gives a median size ratio of 1.245, equivalent to 19.7\% fewer bytes with packing. Under this calculation 149 of 257 would have met the tenfold target at both endpoints with native storage. In actual runs Matched passed 156 of 257 and Direct passed all 257.
+
+\lead{Scope of the million-token result.} The nominal group spans 728,974--1,018,766 input tokens. It contains 100 BABILong, 50 MRCR, seven LongBench and 100 adapted LongMemEval cases. Of the 99 inputs actually reaching one million, 98 were adapted LongMemEval. Median occupied state over those 99 cases fell from 5,359.1 to 422.2 MB. This narrow mix limits generalization.
+
+\newpage
+\sect{Failure analysis and serving costs}
+\subh{Why some answers disappear}
+\lead{LongBench v2.} Direct lost 29 of Stock's 101 correct answers and gained 14. Single-document QA fell from 36/51 to 24/51. In 20 of the 29 losses the generation reached the token cap without a visible answer. Among the 111 pairs where neither reader hit the cap, the observed gap was $-0.90$ points. This post hoc subset depends on both outcomes. It cannot establish parity or show how longer generations would score.
+
+\lead{MRCR.} An answer-key audit after inference found the complete target passage in 267 of the 286 selected inputs. Direct reached 0.99 similarity in 139 of these and zero of the 19 omissions. Even when the evidence was present, 128 cases missed that threshold. Literal matches rose from 33/286 for Stock to 100/286 for Direct. Selection errors alone cannot explain every miss.
+
+\lead{Scoring checks.} The BABILong comparator can treat \emph{none} as containing \emph{one}. Distinguishing these labels changed Stock from 42.75\% to 45.25\% and Direct from 66.25\% to 71.00\%. We retain the original scoring rule in the main analysis. Strict and permissive readings of the LongMemEval judge agreed on the aggregate Stock and Direct scores.
+
+\subh{Latency and generated tokens}
+\tcap{Nominal 1M group, 257 requests per configuration. Medians include measured selection time once where applicable. Energy sums board measurements across requests and excludes host work.}
+{\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Reader & Input tokens & First token (s) & Reply (s) & Board energy (Wh)\\
+\midrule
+Stock & 986,620 & 40.20 & 42.12 & 2,911\\
+Direct & 92,560 & 4.85 & 18.19 & 822\\
+Matched FP8 & 92,560 & 2.22 & 10.39 & 602\\
+Equal FP8 & 71,226 & 1.78 & 5.53 & 473\\
+\bottomrule
+\end{tabular*}\par}
+The first generated token may belong to reasoning. Among the 145 pairs producing visible answers on both sides, median time to first visible output was 41.99 seconds for Stock and 9.38 for Direct. Initial archive construction, model loading, prefix flushing and grading are excluded.
+
+Direct finished sooner on 202/257 items. Its median completion length was 3,097 tokens against 341 for Stock. On the 154 pairs with at least 128 generated tokens each, median decode rates after the first token were 229 and 327 tokens/s respectively. Shorter time to the first token can coexist with slower decoding. Differences in output length, memory reservations and software paths prevent interpreting these observations as a tenfold compute reduction.
+
+\lead{Reserved capacity.} The packed test pool reserved 554.55 MB including workspace for controls that could run entirely at FP8. Charging this whole pool plus a recurrent slot, shared vectors and request state against Stock's occupied bytes reduces the median ratio to $8.48\times$ at 1M, with no tenfold passes. This asymmetric sensitivity check illustrates why occupied bytes alone cannot specify the GPU required.
+
+\newpage
+\sect{Can spare VRAM make generation faster?}
+The B300 experiment does not isolate the effect of keeping extra weights on a device. We test that mechanism separately with a local XTLLM Vulkan derivative \cite{xtllm} on a 16 GB Radeon RX 6900 XT, a Ryzen 5 3600 and 96 GB of RAM. This runtime keeps experts in host memory and caches a subset on the GPU. We hold inputs fixed, allocate and touch buffers for larger context budgets, then vary how many experts can occupy the card.
+
+\fig{1}{desktop}{Median generated tokens per second after the first token. Thin marks span measured minima and maxima. Both experiments use short prompts. Labels describe reserved capacity. Compare rows within each panel.}
+\lead{Optimized replay.} A four-position speculative decoder used the original short-context attention path. Extra Vulkan allocations brought context pressure to 2,771.6 MB for a 524,288-token source budget and 193.8 MB for Direct's projected selection. We held the draft pool at 66 slots. Across 28 main expert layers the average enabled slots per layer rose from 48 to 75, or 4.49 to 7.02 GB. We excluded one warm-up per configuration and interleaved four measured replays each of three short prompts. Each replay timed 345 generated tokens in 143 verification passes. Saved reference token sequences matched throughout.
+
+Reducing the reservation while keeping 48 slots gave the same 48.58 tokens/s to two decimals. Using the additional space raised the median to 57.70 tokens/s ($+18.8\%$). The runtime's estimated transfer payload fell from 371.9 to 282.0 MiB per token. These counters price expert records and do not measure bus traffic directly. The 57.81 tokens/s under the Equal FP8 reservation is consistent with the same weight capacity.
+
+\lead{Single-token decoder.} The long-context port physically allocated the three layouts for a one-million-token source and a 128-token reply allowance. Each trial consumed the same 128-token prompt, timing the following 28 decode steps. All accessed pages on this trace were FP8. With 18 versus 70 enabled slots per layer, expert hits increased from 45.15\% to 72.27\%. Direct rose from 25.27 to 31.56 tokens/s ($+24.9\%$). We excluded three warm-ups and used six Stock trials and three per selected setting. All 21 output sequences agreed.
+
+\lead{Interpretation.} The desktop data isolate weight residency under memory pressure. Neither test processes the entire reserved history. They do not measure a filled million-token context, establish end-to-end long-context speed, or distinguish Direct from Equal at identical weight capacity.
+
+\newpage
+\sect{Prior work, controls and limitations}
+\lead{Selection and compression.} LongLLMLingua \cite{longllm} uses the question to guide prompt compression. NoteBank \cite{note} studies retrieval and replay for recurrent models. Our selection stage also changes the input before inference. It does not preserve an addressable KV record for every source token. This distinction precludes directly comparing our end-to-end ratios to methods that retain the whole sequence.
+
+KIVI \cite{kivi} studies asymmetric low-bit KV quantization. MiKV \cite{mikv} assigns precision by importance. Minima-KV \cite{minima} directly attends over mixed-format pages while retaining the sequence. Zhang et al.\ \cite{more} explicitly study how token count trades against precision at a fixed budget. Device memory competition between experts and cached context is also an existing systems question \cite{hbm}. Our contribution is a controlled case study that traces these choices to memory, answer retention and a separate desktop weight-residency experiment on one hybrid checkpoint.
+
+\lead{Page placement and numerical checks.} A shuffled control keeps the selected text, anchors and number of protected interior pages. All four suite-level intervals comparing it with Direct include zero. We find no consistent benefit from using passage relevance to place the FP8 pages. For 1, 32, 256 and 2,048 query rows the mixed read differed from an explicit decode of the same stored data by 0.105--0.327\% relative $\ell_2$ error. This tests arithmetic after quantization. The kernel took 2.6--18.7 times as long as native reads from already expanded storage, excluding reconstruction on the native path.
+
+\lead{Uncertainty.} Even with greedy decoding, 8/55 long cases changed binary outcome on a same-GPU repeat and 11/55 changed on a different GPU. Our intervals quantify variation from resampling questions only. They omit run-to-run uncertainty, model-family grading bias and prior exposure to the datasets. Transcript formatting, position changes and omissions confound comparisons against full history. Blank answers count as failures. One request per GPU cannot characterize concurrent serving or KV reuse across independent users.
+
+\lead{Reproducibility.} The study uses checkpoint revision \texttt{8b1fcd46eae2} and SGLang image digest prefix \texttt{ecabd4554328}. The companion repository includes measurements for 6,398 completed calls including controls and repeats, statistical replay code, the selector, kernel source and desktop timing records. Offline verification checks the arithmetic. It cannot independently reconstruct responses or replicate measurements without external inputs and hardware.
+
+\sect{Conclusion}
+At long source lengths, a query can be answered using much less active state by replaying selected text. The same-budget native FP8 reader is the simplest strong baseline in these experiments. Packing is useful when more input must remain available at fixed storage. Long-document accuracy and the loss of previously correct answers remain reasons to test selection against a full reader on the intended workload.
+
+{\small\lead{AI assistance.} AI tools assisted with experimental design, implementation, execution, statistical analysis, figure production and drafting under the author's direction.}
+
+
+\newpage
+{\Large\bfseries\sffamily\color{ink}\textcolor{teal}{A}\quad Results by source length\par}
+Length groups refer to the full source. BABILong uses the dataset split names. For the remaining tasks we use the nearest length on a log scale from the estimated full prompt. The model can receive substantially fewer input tokens under selection. The same 100 BABILong questions appear at all four lengths. Other groups contain different samples, so their trends mix length and item difficulty.
+
+\tcap{All primary readers by task and nominal source length. MRCR reports prefix-checked mean similarity multiplied by 100. Other values are accuracy in percent. LongMemEval M is the adapted subset.}
+{\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrr@{}}
+\toprule
+Task & Source & Cases & Stock & Direct & Matched FP8 & Equal FP8\\
+\midrule
+BABILong & 128K & 100 & 61.00 & 71.00 & 73.00 & 71.00\\
+ & 256K & 100 & 54.00 & 72.00 & 70.00 & 72.00\\
+ & 512K & 100 & 33.00 & 71.00 & 73.00 & 71.00\\
+ & 1M & 100 & 23.00 & 51.00 & 52.00 & 64.00\\
+\midrule
+MRCR & 128K & 42 & 48.47 & 68.52 & 66.79 & 71.00\\
+ & 256K & 112 & 22.53 & 61.22 & 63.93 & 58.67\\
+ & 512K & 82 & 17.59 & 42.48 & 48.71 & 51.49\\
+ & 1M & 50 & 11.44 & 32.29 & 30.47 & 31.03\\
+\midrule
+LongBench v2 & 128K & 59 & 74.58 & 59.32 & 57.63 & 62.71\\
+ & 256K & 65 & 55.38 & 47.69 & 43.08 & 46.15\\
+ & 512K & 30 & 63.33 & 53.33 & 63.33 & 63.33\\
+ & 1M & 7 & 28.57 & 57.14 & 57.14 & 57.14\\
+\midrule
+LongMemEval M & 1M & 100 & 28.00 & 76.00 & 79.00 & 81.00\\
+\bottomrule
+\end{tabular*}\par}
+The seven longest LongBench items illustrate why pooling can mislead. Direct solved four and Stock solved two. At the other lengths Stock solved 99 of 154 and Direct solved 82. The full 161-item result is the primary comparison.
+
+\subh{Secondary contrasts}
+\tcap{Direct minus each control in score points, with paired 95\% intervals. Shuffle randomly reassigns the same number of protected interior pages. No adjustment for multiple testing.}
+{\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrr@{}}
+\toprule
+Task & Direct minus Equal FP8 & Direct minus Shuffle\\
+\midrule
+BABILong & $-3.25\ [-5.75,-0.75]$ & $-1.00\ [-3.25,1.25]$\\
+MRCR & $-1.73\ [-7.59,4.18]$ & $-0.84\ [-6.44,5.00]$\\
+LongBench v2 & $-2.48\ [-7.45,2.48]$ & $-0.62\ [-5.59,4.35]$\\
+LongMemEval M & $-5.00\ [-12.00,2.00]$ & $-6.00\ [-14.00,2.00]$\\
+\bottomrule
+\end{tabular*}\par}
+Across all lengths the tenfold storage criterion held at both endpoints for 720/947 cases under Direct and 755/947 under Equal FP8. A favorable memory ratio and a higher average score can coexist with missing evidence and lost answers. Reporting both paired metrics exposes that trade.
+\newpage
+\begingroup
+\renewcommand{\refname}{\sffamily\color{ink}References}
+\small
+\begin{thebibliography}{99}
+\setlength{\itemsep}{5pt}
+\bibitem{nano} Mistral AI. \emph{NemoChonk-Nano-95B-A7B-Preview}. Model card and checkpoint. \url{https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview}
+\bibitem{sglang} SGLang team. \emph{SGLang Now Supports Mistral 5}. Engineering description of recurrent and sparse attention layers. \url{https://www.sglang.io/blog/mistral-5-support}
+\bibitem{glove} Jeffrey Pennington, Richard Socher and Christopher D. Manning. GloVe: Global Vectors for Word Representation. \emph{EMNLP}, 2014. \url{https://aclanthology.org/D14-1162/}
+\bibitem{babi} Yuri Kuratov et al. BABILong: Testing the Limits of LLMs with Long Context Reasoning-in-a-Haystack. 2024. \url{https://arxiv.org/abs/2406.10149}
+\bibitem{mrcr} OpenAI. \emph{MRCR}. Eight-needle conversations and reference scoring implementation. \url{https://huggingface.co/datasets/openai/mrcr}
+\bibitem{lb} Yushi Bai et al. LongBench v2: Towards Deeper Understanding and Reasoning on Realistic Long-context Multitasks. 2024. \url{https://arxiv.org/abs/2412.15204}
+\bibitem{lm} Di Wu et al. LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory. 2024. \url{https://arxiv.org/abs/2410.10813}
+\bibitem{xtllm} XTLLM contributors. \emph{XTLLM}. Local LLM inference software. \url{https://github.com/opktunme/XTLLM}
+\bibitem{longllm} Huiqiang Jiang et al. LongLLMLingua: Accelerating and Enhancing LLMs in Long Context Scenarios via Prompt Compression. 2023. \url{https://arxiv.org/abs/2310.06839}
+\bibitem{note} Li Nanbo et al. History Replays Itself: Unleashing Long-Context Capability in Linear Attention. 2026. \url{https://arxiv.org/abs/2610.15715}
+\bibitem{kivi} Zirui Liu et al. KIVI: A Tuning-Free Asymmetric 2bit Quantization for KV Cache. 2024. \url{https://arxiv.org/abs/2402.02750}
+\bibitem{mikv} June Yong Yang et al. No Token Left Behind: Reliable KV Cache Compression via Importance-Aware Mixed Precision Quantization. 2024. \url{https://arxiv.org/abs/2402.18096}
+\bibitem{minima} Sergii Kozyrev and Davyd Maiboroda. Minima-KV: Retention-Preserving KV Cache Compression with Mixed-Format Paged Attention. 2026. \url{https://arxiv.org/abs/2608.23834}
+\bibitem{more} Jiebin Zhang et al. More Tokens, Lower Precision: Towards the Optimal Token-Precision Trade-off in KV Cache Compression. \emph{Findings of EMNLP}, pp.\ 8092--8105, 2025. \url{https://aclanthology.org/2025.findings-emnlp.429/}
+\bibitem{hbm} Jinpyo Kim et al. Dynamic HBM Repartitioning for Multi-Turn MoE Serving. 2026. \url{https://arxiv.org/abs/2609.13537}
+\end{thebibliography}
+\endgroup
+\end{document}
