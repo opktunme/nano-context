@@ -66,3 +66,9 @@ With an optimized short-prompt decoder, allocating less space for context change
 The repository lets readers audit calculations and inspect the implementation. It omits model weights, original prompts, raw generations, private infrastructure and the full serving installation. It does not install or launch a Nano endpoint. Independent re-inference requires the original datasets, an appropriate runtime and separately obtained weights. See [study setup](study/README.md) and [benchmark sampling](study/benchmark.md).
 
 If you replicate a result, please report the checkpoint, serving engine, source and selected lengths, input format, output limit, scoring rule and whether memory counts occupied or reserved bytes. A full-history comparison and a native FP8 selection control are especially useful.
+
+## Reuse terms
+
+- **Original software** is available under the [MIT License](LICENSE).
+- **Paper, figures, explanatory text and original measurements** are available under [CC BY 4.0](LICENSE-RESEARCH.md). Please credit Omar Parvez Khan and indicate changes.
+- Third-party material remains subject to its own terms.

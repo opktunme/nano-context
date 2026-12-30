@@ -1,0 +1,19 @@
+{
+  "title": "Where the Memory Goes: Context Selection and Mixed-Precision Attention on Mistral Nano",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Khan, Omar Parvez"
+    }
+  ],
+  "access_right": "open",
+  "license": "mit",
+  "description": "<p>This software archive accompanies the study <em>Where the Memory Goes: Context Selection and Mixed-Precision Attention on Mistral Nano</em>. It includes the paper, source for selection and mixed-precision attention, original experimental measurements, and offline statistical verification scripts.</p><p>Across 257 cases near one million source tokens, median occupied context state at completion fell from 5,245 MB to 419 MB. Most of the reduction came from selecting text. Direct improved three aggregate task scores and reduced LongBench v2 accuracy by 9.32 points. The desktop measurements use short prompts under long-context memory reservations. Raw prompts, model outputs and weights are excluded.</p><p><strong>Licensing by component.</strong> The MIT license applies to the original software. The paper, figures, explanatory text and original experimental measurements are licensed separately under <a href=\"https://creativecommons.org/licenses/by/4.0/\">Creative Commons Attribution 4.0 International</a>. See LICENSE-RESEARCH.md. Third-party rights are unchanged.</p>",
+  "keywords": [
+    "long-context inference",
+    "KV cache",
+    "mixed precision",
+    "sparse attention",
+    "language models"
+  ]
+}
