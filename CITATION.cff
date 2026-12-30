@@ -8,6 +8,8 @@ authors:
   - family-names: "Khan"
     given-names: "Omar Parvez"
 version: "1.0.0"
+doi: "10.5281/zenodo.25785015"
+date-released: 2026-12-30
 keywords:
   - long-context inference
   - KV cache

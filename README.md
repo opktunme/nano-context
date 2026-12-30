@@ -3,6 +3,8 @@
 **Context selection and mixed-precision attention on Mistral Nano**  
 Omar Parvez Khan
 
+[Archived release v1.0.0](https://github.com/opktunme/nano-context/releases/tag/v1.0.0) · [DOI 10.5281/zenodo.25785015](https://doi.org/10.5281/zenodo.25785015)
+
 [Read the paper](PAPER.md) · [Download the PDF](paper/main.pdf) · [Inspect the methods](study/METHODS.md) · [Verify the data](study/README.md) · [Desktop experiment](desktop/README.md)
 
 How much memory do we save by choosing what to read, and how much by storing it in fewer bits?
